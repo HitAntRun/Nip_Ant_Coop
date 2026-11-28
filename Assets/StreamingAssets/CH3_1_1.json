@@ -8,6 +8,8 @@
   "location": "loc_HomeOut",
   "day": 7,
   "summary": "친구 집에 병문안을 갔더니, 친구의 상태가 안 좋아보여요. 몸 색깔이 옅어보이기도 하고, 무엇보다도 몸이 꽁꽁 묶여 있지 뭐예요. \n그러다 누군가 들어오는 것 같아서 저는 잽싸게 몸을 숨겼어요. 친구의 방에 들어온 건 처음 보는 어른 개미들이었어요. 어른들은 제가 알아들을 수 없는 이야기를 하더니, 친구를 ‘지하’로 데려간다고 했어요.",
+  "hideChapterHeader": false,
+  "hideLogButton": false,
   "nodes": [
     {
       "id": "n_1dfce5b1",
@@ -27,19 +29,29 @@
           "brightness": 1.0,
           "slot": "Left",
           "fadeIn": true,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_f6a1a3ff",
@@ -56,13 +68,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_3832a61c",
@@ -82,19 +102,29 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_2b744ae8",
@@ -114,19 +144,29 @@
           "brightness": 1.0,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_5e4e3dd4",
@@ -143,13 +183,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_e3a292c9",
@@ -169,7 +217,9 @@
           "brightness": 0.5,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "soldier",
@@ -177,19 +227,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_f470310e",
@@ -209,19 +269,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_cb668ffa",
@@ -241,7 +311,9 @@
           "brightness": 1.0,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "soldier",
@@ -249,19 +321,29 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_1f3760e5",
@@ -281,7 +363,9 @@
           "brightness": 0.5,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "soldier",
@@ -289,19 +373,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_4b3d36de",
@@ -318,13 +412,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_45b29ffa",
@@ -344,7 +446,9 @@
           "brightness": 1.0,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "soldier",
@@ -352,19 +456,29 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_b21d062e",
@@ -384,7 +498,9 @@
           "brightness": 0.5,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "soldier",
@@ -392,19 +508,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_34479ead",
@@ -424,19 +550,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_c6851e97",
@@ -456,7 +592,9 @@
           "brightness": 1.0,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "soldier",
@@ -464,19 +602,29 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_12c2f017",
@@ -496,7 +644,9 @@
           "brightness": 0.5,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "soldier",
@@ -504,19 +654,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_653d65b7",
@@ -533,13 +693,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_7cc0b3fb",
@@ -559,7 +727,9 @@
           "brightness": 1.0,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "soldier",
@@ -567,19 +737,29 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_601477ac",
@@ -599,7 +779,9 @@
           "brightness": 0.5,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "soldier",
@@ -607,19 +789,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_6b0cbb52",
@@ -639,7 +831,9 @@
           "brightness": 1.0,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "soldier",
@@ -647,19 +841,29 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_1f93eca8",
@@ -679,7 +883,9 @@
           "brightness": 0.5,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "soldier",
@@ -687,19 +893,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_26657b29",
@@ -719,19 +935,29 @@
           "brightness": 0.5,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": true,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_4a68eef6",
@@ -751,19 +977,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_13c3ca15",
@@ -783,19 +1019,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_5d689945",
@@ -812,13 +1058,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_bd42981a",
@@ -838,7 +1092,9 @@
           "brightness": 1.0,
           "slot": "Center",
           "fadeIn": false,
-          "flip": false
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "soldier",
@@ -846,19 +1102,29 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_a8836e5f",
@@ -878,7 +1144,9 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "senior",
@@ -886,19 +1154,29 @@
           "brightness": 0.5,
           "slot": "Center",
           "fadeIn": false,
-          "flip": false
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_5e4311ab",
@@ -918,19 +1196,29 @@
           "brightness": 1.0,
           "slot": "Off",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_fc7e6ee8",
@@ -950,7 +1238,9 @@
           "brightness": 1.0,
           "slot": "Center",
           "fadeIn": false,
-          "flip": false
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "soldier",
@@ -958,19 +1248,29 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_cd8a1571",
@@ -987,13 +1287,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_ec8ba732",
@@ -1010,13 +1318,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_28f0c9f2",
@@ -1033,13 +1349,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_47ffce09",
@@ -1059,19 +1383,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": true,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "loc_empty",
+      "day": 0,
       "mode": "",
       "bg": "BG_Black",
       "fadeBreak": true,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_e75a3546",
@@ -1091,19 +1425,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_5f5f21f8",
@@ -1120,13 +1464,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_3d046c4f",
@@ -1143,13 +1495,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_9a5da4a0",
@@ -1166,13 +1526,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_afeb5bcd",
@@ -1192,19 +1560,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": true,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "loc_HomeIn",
+      "day": 0,
       "mode": "",
       "bg": "BG_HomeIn",
       "fadeBreak": true,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_7ef46119",
@@ -1224,19 +1602,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_503ea1f7",
@@ -1253,13 +1641,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_a6c89cb4",
@@ -1279,19 +1675,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_346aa629",
@@ -1308,13 +1714,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_038f7679",
@@ -1334,19 +1748,29 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_19fab610",
@@ -1366,19 +1790,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_8f7c463a",
@@ -1395,13 +1829,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_0828ded7",
@@ -1421,19 +1863,29 @@
           "brightness": 1.0,
           "slot": "Off",
           "fadeIn": true,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_e2dca660",
@@ -1453,7 +1905,9 @@
           "brightness": 1.0,
           "slot": "Center",
           "fadeIn": true,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "sergeant2",
@@ -1461,19 +1915,29 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": true,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_4d8af9ab",
@@ -1493,7 +1957,9 @@
           "brightness": 0.5,
           "slot": "Center",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "sergeant2",
@@ -1501,19 +1967,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_d6a09752",
@@ -1533,7 +2009,9 @@
           "brightness": 1.0,
           "slot": "Center",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "sergeant2",
@@ -1541,19 +2019,29 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_d49cd7be",
@@ -1573,7 +2061,9 @@
           "brightness": 0.5,
           "slot": "Center",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "sergeant2",
@@ -1581,19 +2071,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_abcf3b39",
@@ -1613,7 +2113,9 @@
           "brightness": 1.0,
           "slot": "Center",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "sergeant2",
@@ -1621,19 +2123,29 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_c1579156",
@@ -1653,7 +2165,9 @@
           "brightness": 0.5,
           "slot": "Center",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "sergeant2",
@@ -1661,19 +2175,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_5470cc27",
@@ -1693,7 +2217,9 @@
           "brightness": 1.0,
           "slot": "Center",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "sergeant2",
@@ -1701,19 +2227,29 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_5dee7391",
@@ -1730,13 +2266,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_a3003084",
@@ -1756,7 +2300,9 @@
           "brightness": 0.5,
           "slot": "Center",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "sergeant2",
@@ -1764,19 +2310,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_9ab2a159",
@@ -1793,13 +2349,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_db37ae59",
@@ -1816,13 +2380,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_ed4cd3df",
@@ -1839,13 +2411,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_56209b50",
@@ -1865,7 +2445,9 @@
           "brightness": 1.0,
           "slot": "Center",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "sergeant2",
@@ -1873,19 +2455,29 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_ecb49beb",
@@ -1902,13 +2494,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_38b9c67b",
@@ -1928,7 +2528,9 @@
           "brightness": 0.5,
           "slot": "Center",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "sergeant2",
@@ -1936,19 +2538,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_074eb9f8",
@@ -1968,7 +2580,9 @@
           "brightness": 1.0,
           "slot": "Center",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "sergeant2",
@@ -1976,19 +2590,29 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_bd27b6b6",
@@ -2008,7 +2632,9 @@
           "brightness": 0.5,
           "slot": "Center",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "sergeant2",
@@ -2016,19 +2642,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_12f4460d",
@@ -2048,27 +2684,39 @@
           "brightness": 1.0,
           "slot": "Center",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "sergeant2",
           "sprite": "executive2-normal-64px",
           "brightness": 0.5,
-          "slot": "Center",
+          "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_c73b9ff6",
@@ -2088,7 +2736,9 @@
           "brightness": 0.5,
           "slot": "Center",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "sergeant2",
@@ -2096,19 +2746,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_b01f9f56",
@@ -2125,13 +2785,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_68788b64",
@@ -2151,7 +2819,9 @@
           "brightness": 1.0,
           "slot": "Off",
           "fadeIn": true,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         },
         {
           "id": "sergeant2",
@@ -2159,19 +2829,29 @@
           "brightness": 1.0,
           "slot": "Off",
           "fadeIn": true,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "BG_HomeIn_Empty",
       "fadeBreak": true,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_ebe91055",
@@ -2191,19 +2871,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_957b1c46",
@@ -2220,13 +2910,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_188ea09b",
@@ -2246,19 +2944,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_aa8ea643",
@@ -2278,19 +2986,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": ""
         }
       ],
       "shake": false,
       "bgm": "BGM_Story_School",
       "sfx": "",
+      "keepSfx": false,
       "location": "loc_Home",
+      "day": 0,
       "mode": "",
       "bg": "emils_home_ch1",
       "fadeBreak": true,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_c2f10504",
@@ -2307,13 +3025,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     },
     {
       "id": "n_20834f5c",
@@ -2330,15 +3056,28 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "",
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": ""
     }
   ],
   "bgm": "BGM_Morgue",
-  "skipLoading": false
+  "skipLoading": false,
+  "stageBranch": {
+    "checkStage": "",
+    "clearedStage": "",
+    "failedStage": ""
+  }
 }

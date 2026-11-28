@@ -8,6 +8,8 @@
   "location": "loc_GarbageDump",
   "day": 7,
   "summary": "",
+  "hideChapterHeader": false,
+  "hideLogButton": false,
   "nodes": [
     {
       "id": "n_fbc0821b",
@@ -27,19 +29,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": true,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_a74acd9f",
@@ -56,13 +68,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_d8591fce",
@@ -82,7 +102,9 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         },
         {
           "id": "ole",
@@ -90,19 +112,29 @@
           "brightness": 1.0,
           "slot": "Left",
           "fadeIn": false,
-          "flip": false
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_7d6401f6",
@@ -122,7 +154,9 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         },
         {
           "id": "ole",
@@ -130,19 +164,29 @@
           "brightness": 0.5,
           "slot": "Left",
           "fadeIn": false,
-          "flip": false
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_9cd53a84",
@@ -162,7 +206,9 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         },
         {
           "id": "ole",
@@ -170,19 +216,29 @@
           "brightness": 1.0,
           "slot": "Left",
           "fadeIn": false,
-          "flip": false
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_22cb0afb",
@@ -202,7 +258,9 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         },
         {
           "id": "ole",
@@ -210,19 +268,29 @@
           "brightness": 0.5,
           "slot": "Left",
           "fadeIn": false,
-          "flip": false
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_c4284402",
@@ -242,19 +310,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_7bbf2b41",
@@ -274,7 +352,9 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         },
         {
           "id": "ole",
@@ -282,19 +362,29 @@
           "brightness": 1.0,
           "slot": "Left",
           "fadeIn": false,
-          "flip": false
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_1773aea8",
@@ -311,13 +401,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "shotgun_shoot",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_c216569d",
@@ -334,13 +432,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_5a6fda92",
@@ -360,19 +466,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": "loc_Home",
+      "day": 0,
       "mode": "",
       "bg": "emils_home_ch1",
       "fadeBreak": true,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_87f44861",
@@ -389,13 +505,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_93751d38",
@@ -415,19 +539,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_24cf85d6",
@@ -444,15 +578,24 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     }
   ],
   "bgm": "BGM_GarbageDump",
-  "skipLoading": false
+  "skipLoading": false,
+  "stageBranch": null
 }

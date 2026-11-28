@@ -16342,7 +16342,6 @@ MonoBehaviour:
   shakeRoot: {fileID: 729629299}
   shakeDuration: 0.3
   shakeMagnitude: 15
-  wiggleDistance: 40
   wiggleCycleTime: 1
   fader: {fileID: 1848783818}
   characterGroup: {fileID: 1992163239}
