@@ -1,13 +1,15 @@
 {
   "storyId": "CH1_1",
   "startNodeId": "n_c035a044",
-  "background": "bg_classroom_ch1",
+  "background": "bg_classroom_ch1_edited",
   "nextScene": "SC_Ingame",
   "nextStage": "Tutorial",
   "chapterNumber": 1,
   "location": "loc_Classroom",
   "day": 3,
   "summary": "오늘도 평화로운 검은개미마을! 하지만 마을에는 슬픈 역사가 있어요. 개미력으로 162년 전, 사이가 좋던 흰개미마을과 전쟁을 벌인 이래로 쭉 휴전 상태인 것이지요. 먼저 잘못을 저지른 흰개미들은 검은개미들에게 아직까지도 사죄하지 않은, 아주 나쁜 개미들이에요.\n그런데 그것도 모자라서, 악랄한 그들이 또 계략을 꾸미나 봐요! 검은개미마을에 흰개미들이 몰래 침입해서는 마을의 질서를 해치려는 게 아니겠어요? 검은개미마을의 평화를 위해, <b>흰개미</b>를 발견하여 신고합시다. 신고를 많이 하면 학교에서 특별한 상도 준대요!",
+  "hideChapterHeader": false,
+  "hideLogButton": false,
   "nodes": [
     {
       "id": "n_c035a044",
@@ -27,7 +29,9 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": true,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         },
         {
           "id": "teacher",
@@ -35,19 +39,29 @@
           "brightness": 0.5,
           "slot": "Left",
           "fadeIn": true,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "chalk",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_449fd604",
@@ -64,13 +78,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_dfe2c587",
@@ -90,7 +112,9 @@
           "brightness": 1.0,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": null
         },
         {
           "id": "student1",
@@ -98,19 +122,29 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_51f60d28",
@@ -127,13 +161,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_4878ed94",
@@ -150,13 +192,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_085e7551",
@@ -173,13 +223,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_43c62c6f",
@@ -199,19 +257,29 @@
           "brightness": 1.0,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_93d30656",
@@ -228,13 +296,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_f65e763b",
@@ -254,7 +330,9 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         },
         {
           "id": "teacher",
@@ -262,19 +340,29 @@
           "brightness": 0.5,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_dbce2f9e",
@@ -291,13 +379,21 @@
       "shake": true,
       "bgm": "",
       "sfx": "camera_shake",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_859db57a",
@@ -317,7 +413,9 @@
           "brightness": 1.0,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": null
         },
         {
           "id": "student1",
@@ -325,19 +423,29 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_5187c593",
@@ -357,19 +465,29 @@
           "brightness": 1.0,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_ab2c5f72",
@@ -386,13 +504,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_1ef84324",
@@ -409,13 +535,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_f8acc9c1",
@@ -435,7 +569,9 @@
           "brightness": 0.5,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": null
         },
         {
           "id": "student1",
@@ -443,7 +579,9 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         },
         {
           "id": "student2",
@@ -451,19 +589,29 @@
           "brightness": 1.0,
           "slot": "Center",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_daff3ddc",
@@ -483,7 +631,9 @@
           "brightness": 1.0,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": null
         },
         {
           "id": "student2",
@@ -491,19 +641,29 @@
           "brightness": 0.5,
           "slot": "Center",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_b6f776e7",
@@ -520,13 +680,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_6969aa43",
@@ -543,13 +711,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_733a3f96",
@@ -566,13 +742,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_f0a1a2d4",
@@ -592,7 +776,9 @@
           "brightness": 0.5,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": null
         },
         {
           "id": "student1",
@@ -600,19 +786,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_a1154c28",
@@ -632,7 +828,9 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         },
         {
           "id": "student2",
@@ -640,19 +838,29 @@
           "brightness": 1.0,
           "slot": "Center",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_855ff2b4",
@@ -672,7 +880,9 @@
           "brightness": 1.0,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": null
         },
         {
           "id": "student2",
@@ -680,19 +890,29 @@
           "brightness": 0.5,
           "slot": "Center",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_b2b75d16",
@@ -709,13 +929,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_887322d4",
@@ -732,13 +960,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_74a5912f",
@@ -758,7 +994,9 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         },
         {
           "id": "teacher",
@@ -766,19 +1004,29 @@
           "brightness": 0.5,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_97f0bda3",
@@ -798,7 +1046,9 @@
           "brightness": 1.0,
           "slot": "Center",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         },
         {
           "id": "student1",
@@ -806,19 +1056,29 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_79dd699b",
@@ -838,7 +1098,9 @@
           "brightness": 1.0,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": null
         },
         {
           "id": "student2",
@@ -846,19 +1108,29 @@
           "brightness": 0.5,
           "slot": "Center",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_d56e4134",
@@ -875,13 +1147,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_a856c4c2",
@@ -901,7 +1181,9 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         },
         {
           "id": "teacher",
@@ -909,19 +1191,29 @@
           "brightness": 0.5,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_05347337",
@@ -941,7 +1233,9 @@
           "brightness": 1.0,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": null
         },
         {
           "id": "student1",
@@ -949,19 +1243,29 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_8426b29f",
@@ -978,13 +1282,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_2d151f73",
@@ -1004,19 +1316,29 @@
           "brightness": 1.0,
           "slot": "Left",
           "fadeIn": false,
-          "flip": true
+          "flip": true,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_e3a7ad40",
@@ -1033,13 +1355,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_cb82450d",
@@ -1059,7 +1389,9 @@
           "brightness": 1.0,
           "slot": "Off",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         },
         {
           "id": "student2",
@@ -1067,7 +1399,9 @@
           "brightness": 1.0,
           "slot": "Off",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         },
         {
           "id": "emil",
@@ -1075,19 +1409,29 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_9aa89bc9",
@@ -1107,19 +1451,29 @@
           "brightness": 0.5,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_f1e7fa62",
@@ -1139,7 +1493,9 @@
           "brightness": 1.0,
           "slot": "Right",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         },
         {
           "id": "teacher",
@@ -1147,19 +1503,29 @@
           "brightness": 1.0,
           "slot": "Off",
           "fadeIn": false,
-          "flip": false
+          "flip": false,
+          "wiggle": 0,
+          "wiggleTo": null
         }
       ],
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_280a809e",
@@ -1176,13 +1542,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_defc56de",
@@ -1199,13 +1573,21 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     },
     {
       "id": "n_50ae9ebe",
@@ -1222,15 +1604,24 @@
       "shake": false,
       "bgm": "",
       "sfx": "",
+      "keepSfx": false,
       "location": null,
+      "day": 0,
       "mode": "",
       "bg": "",
       "fadeBreak": false,
       "fade": false,
       "flash": false,
-      "hold": -1.0
+      "shutter": false,
+      "centerText": false,
+      "hold": -1.0,
+      "scroll": false,
+      "fullscreenBg": false,
+      "glitch": false,
+      "item": null
     }
   ],
   "bgm": "BGM_Story_School",
-  "skipLoading": false
+  "skipLoading": false,
+  "stageBranch": null
 }
