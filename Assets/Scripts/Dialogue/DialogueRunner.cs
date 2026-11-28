@@ -644,7 +644,7 @@ public class DialogueRunner : MonoBehaviour
         var br = data.stageBranch;
         if (br != null && !string.IsNullOrEmpty(br.checkStage))
         {
-            bool cleared = GameFlow.IsAllFound(br.checkStage);
+            bool cleared = GameFlow.TotalTermitesFound >= 15 && GameFlow.ReportAccuracy >= 0.6f;
             stage = cleared ? br.clearedStage : br.failedStage;
         }
 
