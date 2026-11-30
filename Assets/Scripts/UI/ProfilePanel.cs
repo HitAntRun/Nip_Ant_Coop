@@ -28,6 +28,9 @@ public class ProfilePanel : MonoBehaviour
     [SerializeField] private int debugWrong;
 #endif
 
+    [SerializeField] private EmilMonologue monologue;
+    [SerializeField] private EmilIdle emilIdle;
+
     [Header("Unlock")]
     [Tooltip("이 스테이지를 끝낸 뒤부터 Tab으로 열 수 있음")]
     [SerializeField] private string unlockAfterStage = "Stage1_1";
@@ -40,7 +43,16 @@ public class ProfilePanel : MonoBehaviour
 
     public static ProfilePanel instance;
     public bool IsOpen => isOpen;
-    public bool IsUnlocked => GameFlow.HasStageRecord(unlockAfterStage);
+    public bool IsUnlocked
+    {
+        get
+        {
+#if UNITY_EDITOR
+            if (useDebugValues) return true;
+#endif
+            return GameFlow.HasStageRecord(unlockAfterStage);
+        }
+    }
     private RectTransform rect;
     private CanvasGroup group;
     private float shownX;
@@ -170,6 +182,8 @@ public class ProfilePanel : MonoBehaviour
         tween = rect.DOAnchorPosX(shownX, duration)
             .SetEase(openEase, overshoot)
             .SetUpdate(true);
+        if (emilIdle) emilIdle.Play();
+        if (monologue) monologue.Play();
     }
 
     public void Close()
@@ -180,6 +194,8 @@ public class ProfilePanel : MonoBehaviour
         tween = rect.DOAnchorPosX(hiddenX, duration)
             .SetEase(closeEase, overshoot)
             .SetUpdate(true);
+        if (monologue) monologue.Stop();
+        if (emilIdle) emilIdle.Stop();
     }
 
     private void SetInteractable(bool on)
