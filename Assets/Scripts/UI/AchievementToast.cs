@@ -1,0 +1,104 @@
+using System.Collections.Generic;
+using DG.Tweening;
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+
+// 도전과제 달성 알림 (왼쪽 아래). Resources/AchievementToastCanvas 프리팹을 자동 생성해 모든 씬에서 유지
+public class AchievementToast : MonoBehaviour
+{
+    public static AchievementToast instance { get; private set; }
+
+    [SerializeField] private AchievementTable table;
+    [SerializeField] private RectTransform box;
+    [SerializeField] private CanvasGroup group;
+    [SerializeField] private Image icon;
+    [SerializeField] private TMP_Text label;
+    [SerializeField] private string formatKey = "ach_toast_format";
+    [SerializeField] private string formatFallback = "새 업적 : {0}";
+
+    [Header("Size")]
+    [SerializeField] private float rightPadding = 32f;   // 글자 끝 ~ 박스 오른쪽 끝
+    [SerializeField] private float minWidth = 250f;
+
+    [Header("Motion")]
+    [SerializeField] private float inTime = 0.35f;
+    [SerializeField] private float holdTime = 2.5f;
+    [SerializeField] private float outTime = 0.3f;
+    [SerializeField] private string sfxId = "";
+
+    private readonly Queue<string> queue = new Queue<string>();
+    private Vector2 shownPos;
+    private bool playing;
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
+    private static void Boot()
+    {
+        if (instance != null) return;
+        var prefab = Resources.Load<GameObject>("AchievementToastCanvas");
+        if (prefab != null) Instantiate(prefab);
+    }
+
+    void Awake()
+    {
+        if (instance != null) { Destroy(gameObject); return; }
+        instance = this;
+        DontDestroyOnLoad(gameObject);
+
+        shownPos = box.anchoredPosition;
+        box.anchoredPosition = HiddenPos();
+        group.alpha = 0f;
+        group.blocksRaycasts = false;
+        AchievementStore.OnUnlocked += Enqueue;
+    }
+
+    void OnDestroy()
+    {
+        if (instance == this) AchievementStore.OnUnlocked -= Enqueue;
+    }
+
+    // 아이콘이 박스 왼쪽으로 튀어나와 있어서 넉넉히 화면 밖으로
+    private Vector2 HiddenPos() => shownPos + Vector2.left * (box.sizeDelta.x + shownPos.x + 150f);
+
+    private void Enqueue(string id)
+    {
+        queue.Enqueue(id);
+        if (!playing) PlayNext();
+    }
+
+    private void PlayNext()
+    {
+        if (queue.Count == 0) { playing = false; return; }
+        playing = true;
+
+        var d = table != null ? table.Find(queue.Dequeue()) : null;
+        if (d == null) { PlayNext(); return; }
+
+        icon.sprite = d.icon;
+        label.text  = string.Format(Loc.Get(Loc.UI, formatKey, formatFallback), d.Name);
+        FitWidth();
+        if (!string.IsNullOrEmpty(sfxId)) SoundManager.instance?.PlayUiSfx(sfxId);
+
+        Vector2 hidden = HiddenPos();
+        box.anchoredPosition = hidden;
+        DOTween.Sequence()
+            .SetUpdate(true)
+            .Append(box.DOAnchorPos(shownPos, inTime).SetEase(Ease.OutBack))
+            .Join(group.DOFade(1f, inTime))
+            .AppendInterval(holdTime)
+            .Append(box.DOAnchorPos(hidden, outTime).SetEase(Ease.InQuad))
+            .Join(group.DOFade(0f, outTime))
+            .OnComplete(PlayNext);
+    }
+
+    // 업적명 길이에 맞춰 박스 폭 조절 (Title은 박스 왼쪽 기준으로 고정돼 있음)
+    private void FitWidth()
+    {
+        label.ForceMeshUpdate();
+        var lr = label.rectTransform;
+        float textW = label.GetPreferredValues(label.text).x;
+        lr.sizeDelta = new Vector2(textW, lr.sizeDelta.y);
+        float w = Mathf.Max(minWidth, lr.anchoredPosition.x + textW + rightPadding);
+        box.sizeDelta = new Vector2(w, box.sizeDelta.y);
+    }
+}

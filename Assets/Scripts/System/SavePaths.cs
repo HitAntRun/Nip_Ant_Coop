@@ -10,6 +10,7 @@ public static class SavePaths
     public static string LocalDir => Path.Combine(Application.persistentDataPath, LocalFolder);
 
     public static string Progress => Path.Combine(CloudDir, "progress.json");
+    public static string Achievements => Path.Combine(CloudDir, "achievements.json");
 
     public static void EnsureDirectories()
     {

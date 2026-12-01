@@ -80,6 +80,9 @@ public class AntCounter : MonoBehaviour
         PlayStamp();
         PlayFlip(endless ? found : Remaining);
 
+        if (GameFlow.CurrentStage != "Tutorial")
+            AchievementStore.Unlock("first_report");
+
         string stage = GameFlow.CurrentStage;
         int others = GameFlow.TotalTermitesFound - GameFlow.TermitesFoundIn(stage);
         Debug.Log($"[Termite] {stage}: {found}/{total} | 누적 {others + found}");
@@ -87,7 +90,11 @@ public class AntCounter : MonoBehaviour
         if (!endless && found >= total) OnAllFound();
     }
 
-    public void AddWrong() => wrong++;
+    public void AddWrong()
+    {
+        wrong++;
+        AchievementStore.Unlock("first_mistake");
+    }
 
     void OnAllFound()
     {
