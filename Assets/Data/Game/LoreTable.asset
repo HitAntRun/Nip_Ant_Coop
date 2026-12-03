@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c035b305caf1945ae8d77e18daa2a974, type: 3}
+  m_Name: LoreTable
+  m_EditorClassIdentifier: 
+  items:
+  - id: lore_01
+    unlockAfterStage: 
+    titleKey: lore_01_title
+    titleFallback: "흰개미의 탄생"
+    bodyKey: lore_01_body
+    bodyFallback: "[임시] 오래전, 빛이 닿지 않는 땅속 깊은 곳에서 하얀 몸을 가진 개미들이 태어났다.\n검은 개미들은 그들을 '흰개미'라 부르며 경계했다.\n흰개미들은 조용히, 그러나 끊임없이 무언가를 갉아먹으며 숨어 살았다."
+  - id: lore_02
+    unlockAfterStage: Stage1_1
+    titleKey: lore_02_title
+    titleFallback: "여왕개미의 탄생"
+    bodyKey: lore_02_body
+    bodyFallback: "[임시] 군락이 커지자 모든 개미를 다스릴 여왕이 필요해졌다.\n검은 여왕 개미는 높은 곳에서 군락 전체를 내려다보며 질서를 세웠다.\n그리고 같은 시기, 땅속 어딘가에서 또 다른 여왕이 눈을 떴다."
+  - id: lore_03
+    unlockAfterStage: Stage2_1
+    titleKey: lore_03_title
+    titleFallback: "감시의 탑"
+    bodyKey: lore_03_body
+    bodyFallback: "[임시] 여왕은 군락 한가운데에 탑을 세우고, 모든 개미가 서로를 지켜보게 했다.\n흰개미를 찾아 신고하는 것은 곧 충성의 증거가 되었다.\n누가 보고 있는지 아무도 알 수 없었다."
+  - id: lore_04
+    unlockAfterStage: Stage3_1
+    titleKey: lore_04_title
+    titleFallback: "지하통제구역"
+    bodyKey: lore_04_body
+    bodyFallback: "[임시] 군락의 가장 깊은 곳에는 허락받은 개미만 들어갈 수 있는 구역이 있다.\n그곳에서 무엇을 하는지 아는 개미는 거의 없다.\n돌아오지 않은 개미들에 대한 소문만이 떠돌 뿐이다."
