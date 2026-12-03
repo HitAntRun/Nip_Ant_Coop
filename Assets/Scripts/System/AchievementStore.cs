@@ -36,5 +36,14 @@ public static class AchievementStore
         unlocked = new HashSet<string>();
         SaveStorage.Delete(SavePaths.Achievements);
     }
+    
+    public static void UnlockAll(IEnumerable<string> ids)      // 테스트용: 전부 달성
+    {
+        EnsureLoaded();
+        foreach (var id in ids)
+            if (!string.IsNullOrEmpty(id)) unlocked.Add(id);
+        SavePaths.EnsureDirectories();
+        SaveStorage.Write(SavePaths.Achievements, new Data { unlocked = new List<string>(unlocked) });
+    }
 #endif
 }

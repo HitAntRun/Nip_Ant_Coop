@@ -14,122 +14,129 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   items:
   - id: first_report
-    icon: {fileID: 182227473, guid: 0310d955bc9c3489e83c3cab21081e46, type: 3}
+    icon: {fileID: 21300000, guid: 53a439b59a2e0498991347bd2f06a564, type: 3}
     nameKey: ach_first_report_name
-    nameFallback: "\uc124\ub808\ub294 \uccab \uc2e0\uace0"
+    nameFallback: "\uC124\uB808\uB294 \uCCAB \uC2E0\uACE0"
     tooltipKey: ach_first_report_tip
-    tooltipFallback: "\ud770\uac1c\ubbf8 \uccab \uc2e0\uace0 \uc2dc \ub2ec\uc131"
+    tooltipFallback: "\uD770\uAC1C\uBBF8 \uCCAB \uC2E0\uACE0 \uC2DC \uB2EC\uC131"
     tmiKey: ach_first_report_tmi
-    tmiFallback: "\uc26c\uc6b4\ub370?"
+    tmiFallback: "\uC26C\uC6B4\uB370?"
   - id: first_mistake
-    icon: {fileID: 182227473, guid: 0310d955bc9c3489e83c3cab21081e46, type: 3}
+    icon: {fileID: 742186037, guid: 0310d955bc9c3489e83c3cab21081e46, type: 3}
     nameKey: ach_first_mistake_name
-    nameFallback: "\uc2e4\uc218!"
+    nameFallback: "\uC2E4\uC218!"
     tooltipKey: ach_first_mistake_tip
-    tooltipFallback: "\uac80\uc740 \uac1c\ubbf8 \ud074\ub9ad\uc2dc \ub2ec\uc131"
+    tooltipFallback: "\uAC80\uC740 \uAC1C\uBBF8 \uD074\uB9AD\uC2DC \uB2EC\uC131"
     tmiKey: ach_first_mistake_tmi
-    tmiFallback: "\ud5c8\uc704 \uc2e0\uace0\ub294\u2026 \uc548\ub3fc!"
+    tmiFallback: "\uD5C8\uC704 \uC2E0\uACE0\uB294\u2026 \uC548\uB3FC!"
   - id: first_title
-    icon: {fileID: 182227473, guid: 0310d955bc9c3489e83c3cab21081e46, type: 3}
+    icon: {fileID: 21300000, guid: 40c3f6ccf4b8546cb9f4a78e137e6d93, type: 3}
     nameKey: ach_first_title_name
-    nameFallback: "\ub808\ubca8\uc5c5!"
+    nameFallback: "\uB808\uBCA8\uC5C5!"
     tooltipKey: ach_first_title_tip
-    tooltipFallback: "\uccab \uce6d\ud638 \ubcc0\uacbd\uc2dc \ub2ec\uc131"
+    tooltipFallback: "\uCCAB \uCE6D\uD638 \uBCC0\uACBD\uC2DC \uB2EC\uC131"
     tmiKey: ach_first_title_tmi
-    tmiFallback: "\ub290\ub08c \uc54c\uc558\uc5b4!"
+    tmiFallback: "\uB290\uB08C \uC54C\uC558\uC5B4!"
   - id: stage_perfect
-    icon: {fileID: 182227473, guid: 0310d955bc9c3489e83c3cab21081e46, type: 3}
+    icon: {fileID: 21300000, guid: 9f2de8202c22949208240af6234313b2, type: 3}
     nameKey: ach_stage_perfect_name
-    nameFallback: "\uc644\ubcbd\uc8fc\uc758\uc790"
+    nameFallback: "\uC644\uBCBD\uC8FC\uC758\uC790"
     tooltipKey: ach_stage_perfect_tip
-    tooltipFallback: "\ud55c \uc2a4\ud14c\uc774\uc9c0\uc5d0\uc11c \ud770\uac1c\ubbf8\ub97c \uc2e4\uc218 \uc5c6\uc774 \ubaa8\ub450 \ubc1c\uacac"
+    tooltipFallback: "\uD55C \uC2A4\uD14C\uC774\uC9C0\uC5D0\uC11C \uD770\uAC1C\uBBF8\uB97C
+      \uC2E4\uC218 \uC5C6\uC774 \uBAA8\uB450 \uBC1C\uACAC"
     tmiKey: ach_stage_perfect_tmi
-    tmiFallback: "\uc774\ubcf4\ub2e4 \uc644\ubcbd\ud560\uc218\ub294 \uc5c6\uc5b4!"
+    tmiFallback: "\uC774\uBCF4\uB2E4 \uC644\uBCBD\uD560\uC218\uB294 \uC5C6\uC5B4!"
   - id: title_suspicious
-    icon: {fileID: 182227473, guid: 0310d955bc9c3489e83c3cab21081e46, type: 3}
+    icon: {fileID: 21300000, guid: 01c863526899f4da2ae503422e76c779, type: 3}
     nameKey: ach_title_suspicious_name
-    nameFallback: "\uc758\uc2ec\ubcd1\uc790"
+    nameFallback: "\uC758\uC2EC\uBCD1\uC790"
     tooltipKey: ach_title_suspicious_tip
-    tooltipFallback: "\u2018\uc758\uc2ec\ubcd1\uc790\u2019 \uce6d\ud638 \ud68d\ub4dd"
+    tooltipFallback: "\u2018\uC758\uC2EC\uBCD1\uC790\u2019 \uCE6D\uD638 \uD68D\uB4DD"
     tmiKey: ach_title_suspicious_tmi
-    tmiFallback: "\uc758\uc2ec\uc774 \ub108\ubb34 \ub9ce\uc740 \uac83\ub3c4 \uc88b\uc9c0 \uc54a\uc740 \ub4ef\ud558\ub2e4\u2026"
+    tmiFallback: "\uC758\uC2EC\uC774 \uB108\uBB34 \uB9CE\uC740 \uAC83\uB3C4 \uC88B\uC9C0
+      \uC54A\uC740 \uB4EF\uD558\uB2E4\u2026"
   - id: chapter1_clear
-    icon: {fileID: 182227473, guid: 0310d955bc9c3489e83c3cab21081e46, type: 3}
+    icon: {fileID: 21300000, guid: c070eb01d0cd74f9ea7380461b85f48a, type: 3}
     nameKey: ach_chapter1_clear_name
-    nameFallback: "\uac10\uc2dc\uc758 \uc2dc\uc791"
+    nameFallback: "\uAC10\uC2DC\uC758 \uC2DC\uC791"
     tooltipKey: ach_chapter1_clear_tip
-    tooltipFallback: "\ucc55\ud130 1 \ud074\ub9ac\uc5b4"
+    tooltipFallback: "\uCC55\uD130 1 \uD074\uB9AC\uC5B4"
     tmiKey: ach_chapter1_clear_tmi
-    tmiFallback: "\uc2dc\uc791\uc774 \ubc18\uc774\ub2e4"
+    tmiFallback: "\uC2DC\uC791\uC774 \uBC18\uC774\uB2E4"
   - id: ending_any
-    icon: {fileID: 182227473, guid: 0310d955bc9c3489e83c3cab21081e46, type: 3}
+    icon: {fileID: 21300000, guid: 98a0c76a470e74d5b819ae184b85235a, type: 3}
     nameKey: ach_ending_any_name
-    nameFallback: "The End?"
+    nameFallback: The End?
     tooltipKey: ach_ending_any_tip
-    tooltipFallback: "\uc5d4\ub529 \ud558\ub098 \ud074\ub9ac\uc5b4"
+    tooltipFallback: "\uC5D4\uB529 \uD558\uB098 \uD074\uB9AC\uC5B4"
     tmiKey: ach_ending_any_tmi
-    tmiFallback: "\uc774\uac8c \ub05d\uc774 \uc544\ub2c8\ub77c\uba74\u2026?"
+    tmiFallback: "\uC774\uAC8C \uB05D\uC774 \uC544\uB2C8\uB77C\uBA74\u2026?"
   - id: ending_all
-    icon: {fileID: 182227473, guid: 0310d955bc9c3489e83c3cab21081e46, type: 3}
+    icon: {fileID: 21300000, guid: 818072d4dad864856be6ab3796d025aa, type: 3}
     nameKey: ach_ending_all_name
-    nameFallback: "\ub05d\uc758 \ub05d"
+    nameFallback: "\uB05D\uC758 \uB05D"
     tooltipKey: ach_ending_all_tip
-    tooltipFallback: "\ubaa8\ub4e0 \uc5d4\ub529 \ud074\ub9ac\uc5b4"
+    tooltipFallback: "\uBAA8\uB4E0 \uC5D4\uB529 \uD074\uB9AC\uC5B4"
     tmiKey: ach_ending_all_tmi
-    tmiFallback: "\ub2f9\uc2e0\uc774\ub77c\uba74\u2026?"
+    tmiFallback: "\uB2F9\uC2E0\uC774\uB77C\uBA74\u2026?"
   - id: cheetah
-    icon: {fileID: 182227473, guid: 0310d955bc9c3489e83c3cab21081e46, type: 3}
+    icon: {fileID: 21300000, guid: e43b9bb5561f2487689b6a42ea5afe56, type: 3}
     nameKey: ach_cheetah_name
-    nameFallback: "\uce58\ud0c0"
+    nameFallback: "\uCE58\uD0C0"
     tooltipKey: ach_cheetah_tip
-    tooltipFallback: "\ucc55\ud130 3\uc774\uc0c1\uc5d0\uc11c \uc2dc\uac04 \uc808\ubc18 \uc774\uc0c1 \ub0a8\uae30\uace0 \ud770\uac1c\ubbf8 \uc804\ubd80 \ubc1c\uacac"
+    tooltipFallback: "\uCC55\uD130 3\uC774\uC0C1\uC5D0\uC11C \uC2DC\uAC04 \uC808\uBC18
+      \uC774\uC0C1 \uB0A8\uAE30\uACE0 \uD770\uAC1C\uBBF8 \uC804\uBD80 \uBC1C\uACAC"
     tmiKey: ach_cheetah_tmi
-    tmiFallback: "\uc774\uac83\ubcf4\ub2e4 \ube60\ub97c \uc218 \uc788\uc744\uae4c?"
+    tmiFallback: "\uC774\uAC83\uBCF4\uB2E4 \uBE60\uB97C \uC218 \uC788\uC744\uAE4C?"
   - id: title_king
-    icon: {fileID: 182227473, guid: 0310d955bc9c3489e83c3cab21081e46, type: 3}
+    icon: {fileID: 21300000, guid: eb4140a012c024226b92ff8db1d0b99a, type: 3}
     nameKey: ach_title_king_name
-    nameFallback: "\uc2e0\uace0\uc655"
+    nameFallback: "\uC2E0\uACE0\uC655"
     tooltipKey: ach_title_king_tip
-    tooltipFallback: "\uce6d\ud638 \u2018\uc2e0\uace0\uc655\u2019 \uc5bb\uae30"
+    tooltipFallback: "\uCE6D\uD638 \u2018\uC2E0\uACE0\uC655\u2019 \uC5BB\uAE30"
     tmiKey: ach_title_king_tmi
-    tmiFallback: "\ub0b4\uac00 \ubc14\ub85c \uc655!"
+    tmiFallback: "\uB0B4\uAC00 \uBC14\uB85C \uC655!"
   - id: close_call
-    icon: {fileID: 182227473, guid: 0310d955bc9c3489e83c3cab21081e46, type: 3}
+    icon: {fileID: 21300000, guid: 6b1a19829bfb54da89668ca9fb229e9f, type: 3}
     nameKey: ach_close_call_name
-    nameFallback: "\uc704\uae30\uc77c\ubc1c"
+    nameFallback: "\uC704\uAE30\uC77C\uBC1C"
     tooltipKey: ach_close_call_tip
-    tooltipFallback: "\ub0a8\uc740 \uc2dc\uac04 15\ucd08 \uc774\ub0b4\uc5d0 \ud770\uac1c\ubbf8 \uc804\ubd80 \ubc1c\uacac"
+    tooltipFallback: "\uB0A8\uC740 \uC2DC\uAC04 15\uCD08 \uC774\uB0B4\uC5D0 \uD770\uAC1C\uBBF8
+      \uC804\uBD80 \uBC1C\uACAC"
     tmiKey: ach_close_call_tmi
-    tmiFallback: "\uc2a4\ub9b4\uc774 \ub118\uce5c\ub2e4"
+    tmiFallback: "\uC2A4\uB9B4\uC774 \uB118\uCE5C\uB2E4"
   - id: nobody_there
-    icon: {fileID: 182227473, guid: 0310d955bc9c3489e83c3cab21081e46, type: 3}
+    icon: {fileID: 21300000, guid: d0d834905272541c7ad0e61fddcc8447, type: 3}
     nameKey: ach_nobody_there_name
-    nameFallback: "\uc544\ubb34\ub3c4 \uc5c6\uc5c8\ub2e4"
+    nameFallback: "\uC544\uBB34\uB3C4 \uC5C6\uC5C8\uB2E4"
     tooltipKey: ach_nobody_there_tip
-    tooltipFallback: "\ud770\uac1c\ubbf8\ub97c \ud558\ub098\ub3c4 \uc2e0\uace0\ud558\uc9c0 \uc54a\uace0 \uc2dc\uac04 \uc885\ub8cc"
+    tooltipFallback: "\uD770\uAC1C\uBBF8\uB97C \uD558\uB098\uB3C4 \uC2E0\uACE0\uD558\uC9C0
+      \uC54A\uACE0 \uC2DC\uAC04 \uC885\uB8CC"
     tmiKey: ach_nobody_there_tmi
-    tmiFallback: "\ubabb \ubcf8 \uac78\uae4c, \uc548 \ubcf8 \uac78\uae4c."
+    tmiFallback: "\uBABB \uBCF8 \uAC78\uAE4C, \uC548 \uBCF8 \uAC78\uAE4C."
   - id: curious
-    icon: {fileID: 182227473, guid: 0310d955bc9c3489e83c3cab21081e46, type: 3}
+    icon: {fileID: 21300000, guid: 25328c3f14b704bc49ec47643cd9990f, type: 3}
     nameKey: ach_curious_name
-    nameFallback: "\ud638\uae30\uc2ec \ub300\ub9c8\uc655"
+    nameFallback: "\uD638\uAE30\uC2EC \uB300\uB9C8\uC655"
     tooltipKey: ach_curious_tip
-    tooltipFallback: "\ubb3c\uccb4\uc640 \uccab \uc0c1\ud638\uc791\uc6a9 \uc2dc \ub2ec\uc131"
+    tooltipFallback: "\uBB3C\uCCB4\uC640 \uCCAB \uC0C1\uD638\uC791\uC6A9 \uC2DC \uB2EC\uC131"
     tmiKey: ach_curious_tmi
-    tmiFallback: "\ubb50\ub4e0 \uac74\ub4dc\ub824 \ubd10\uc57c \ud558\uc9c0 \uc54a\uaca0\uc5b4?"
+    tmiFallback: "\uBB50\uB4E0 \uAC74\uB4DC\uB824 \uBD10\uC57C \uD558\uC9C0 \uC54A\uACA0\uC5B4?"
   - id: slayer
-    icon: {fileID: 182227473, guid: 0310d955bc9c3489e83c3cab21081e46, type: 3}
+    icon: {fileID: 21300000, guid: 289d34d7c88f54138b7507a33c68d7ca, type: 3}
     nameKey: ach_slayer_name
-    nameFallback: "\ud559\uc0b4\uc790"
+    nameFallback: "\uD559\uC0B4\uC790"
     tooltipKey: ach_slayer_tip
-    tooltipFallback: "\ucc55\ud130 5\uc5d0\uc11c \ud770\uac1c\ubbf8 10\ub9c8\ub9ac \uc774\uc0c1 \uba85\uc911"
+    tooltipFallback: "\uCC55\uD130 5\uC5D0\uC11C \uD770\uAC1C\uBBF8 10\uB9C8\uB9AC
+      \uC774\uC0C1 \uBA85\uC911"
     tmiKey: ach_slayer_tmi
-    tmiFallback: "\ub098\ub294 \ub2e8\uc9c0\u2026"
+    tmiFallback: "\uB098\uB294 \uB2E8\uC9C0\u2026"
   - id: quick_eye
-    icon: {fileID: 182227473, guid: 0310d955bc9c3489e83c3cab21081e46, type: 3}
+    icon: {fileID: 21300000, guid: 59165963abc914c2da875eadb614797a, type: 3}
     nameKey: ach_quick_eye_name
-    nameFallback: "\uc7ac\ube60\ub978 \ub208"
+    nameFallback: "\uC7AC\uBE60\uB978 \uB208"
     tooltipKey: ach_quick_eye_tip
-    tooltipFallback: "\uc704\uce58 \ubcc0\uacbd\ud55c \ud770\uac1c\ubbf8 10\ucd08\uc548\uc5d0 \uc7ac\ubc1c\uacac"
+    tooltipFallback: "\uC704\uCE58 \uBCC0\uACBD\uD55C \uD770\uAC1C\uBBF8 10\uCD08\uC548\uC5D0
+      \uC7AC\uBC1C\uACAC"
     tmiKey: ach_quick_eye_tmi
-    tmiFallback: "\ub0b4\uac00 \ub354 \ube68\ub77c!"
+    tmiFallback: "\uB0B4\uAC00 \uB354 \uBE68\uB77C!"

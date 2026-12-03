@@ -28,6 +28,13 @@ public class AchievementTab : MonoBehaviour
 #if UNITY_EDITOR
     [ContextMenu("Test/첫 번째 도전과제 달성")]
     void TestUnlockFirst() { AchievementStore.Unlock(table.items[0].id); OnEnable(); }
+    
+    [ContextMenu("Test/전부 달성")]
+    void TestUnlockAll()
+    {
+        AchievementStore.UnlockAll(System.Array.ConvertAll(table.items, a => a.id));
+        OnEnable();
+    }
 
     [ContextMenu("Test/전부 초기화")]
     void TestReset() { AchievementStore.ResetAll(); OnEnable(); }
