@@ -8,10 +8,23 @@ public class Termite : MonoBehaviour
     [SerializeField] private float holdBeforeFade = 1f;
     [SerializeField] private float fadeDuration   = 0.5f;
 
+    [Header("Escape (도망 흰개미 대시 연출)")]
+    [SerializeField] private Sprite escapeSilhouette;
+    public Sprite EscapeSilhouette => escapeSilhouette;
+
     private TermiteSpawnInfo info;
     private AntMonologue monologue;
     private bool dying;
     public bool IsDying => dying;
+    public bool IsUntargetable
+    {
+        get
+        {
+            if (dying) return true;
+            var ev = GetComponent<EvasiveTermite>();
+            return ev != null && ev.IsEscaping;
+        }
+    }
     public event System.Action<Termite> Reported;
 
     void Awake() => monologue = GetComponent<AntMonologue>();
@@ -28,6 +41,10 @@ public class Termite : MonoBehaviour
 
         if (info != null && info.isReal)
         {
+            // 도망 흰개미: 남은 도망 횟수가 있으면 이번 클릭은 도망만 하고 카운트하지 않음
+            var evasive = GetComponent<EvasiveTermite>();
+            if (evasive != null && evasive.TryEscape()) return;
+
             dying = true;
 
             foreach (var c in GetComponentsInChildren<Collider>(true))

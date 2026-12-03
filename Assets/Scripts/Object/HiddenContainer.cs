@@ -43,6 +43,12 @@ public class HiddenContainer : MonoBehaviour
         t.gameObject.SetActive(false);
     }
 
+    /// 숨겨둔 흰개미가 상자 밖으로 도망갈 때 참조 해제
+    public void Release(Termite t)
+    {
+        if (hidden == t) hidden = null;
+    }
+
     public void Open()
     {
         if (IsOpen) return;

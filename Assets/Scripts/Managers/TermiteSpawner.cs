@@ -68,6 +68,13 @@ public class TermiteSpawner : MonoBehaviour
             var termite = t.GetComponent<Termite>();
             if(termite != null) termite.Init(info);
             if (inBox && termite != null) box.SetHidden(termite);
+
+            if (termite != null && info.isReal && info.escapePositions != null && info.escapePositions.Count > 0)
+            {
+                var ev = t.GetComponent<EvasiveTermite>();
+                if (ev == null) ev = t.AddComponent<EvasiveTermite>();
+                ev.Init(info.escapePositions, cubeTransform, info.scale, inBox ? box : null, termite.EscapeSilhouette);
+            }
             
             if (isBlack && !inBox)
             {

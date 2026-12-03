@@ -216,7 +216,7 @@ public class InputManager : MonoBehaviour
 
         foreach (var t in FindObjectsByType<Termite>(FindObjectsSortMode.None))
         {
-            if (t.IsDying) continue;
+            if (t.IsUntargetable) continue;
 
             var col = t.GetComponentInChildren<Collider>();
             Vector3 worldPos = col != null ? col.bounds.center : t.transform.position;
@@ -242,7 +242,7 @@ public class InputManager : MonoBehaviour
 
         foreach (var t in FindObjectsByType<Termite>(FindObjectsSortMode.None))
         {
-            if (t.IsDying) continue;
+            if (t.IsUntargetable) continue;
 
             var col = t.GetComponentInChildren<Collider>();
             Vector3 worldPos = col != null ? col.bounds.center : t.transform.position;

@@ -11,6 +11,8 @@ public class TermiteSpawnInfo
     public float scale = 1f;
     public bool isReal = true;
     public string containerId = "";
+
+    public List<Vector3> escapePositions = new List<Vector3>();
 }
 
 [System.Serializable]

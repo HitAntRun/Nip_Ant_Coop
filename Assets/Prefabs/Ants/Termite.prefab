@@ -403,6 +403,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   holdBeforeFade: 1
   fadeDuration: 0.5
+  escapeSilhouette: {fileID: 21300000, guid: 3d0b409b12c74018b271f69689a6f975, type: 3}
 --- !u!65 &3531532226730633678
 BoxCollider:
   m_ObjectHideFlags: 0

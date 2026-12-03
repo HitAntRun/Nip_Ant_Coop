@@ -20,138 +20,161 @@ MonoBehaviour:
     scale: 0.5
     isReal: 1
     containerId: leaf_01
+    escapePositions: []
   - antType: 0
     localPosition: {x: -12.058, y: 0.398, z: 8.124}
     surfaceNormal: {x: 0, y: 1, z: 0}
     scale: 1
     isReal: 1
     containerId: 
+    escapePositions: []
   - antType: 0
     localPosition: {x: -9.491, y: 0.553, z: -14.045}
     surfaceNormal: {x: 0, y: 1, z: 0}
     scale: 1
     isReal: 1
     containerId: 
+    escapePositions: []
   - antType: 0
     localPosition: {x: -8.322, y: 0.411, z: 7.974}
     surfaceNormal: {x: 0, y: 1, z: 0}
     scale: 0.5
     isReal: 1
     containerId: 
+    escapePositions: []
   - antType: 0
     localPosition: {x: 5.496, y: -1.564, z: 7.683}
     surfaceNormal: {x: 0, y: 1, z: 0}
     scale: 1
     isReal: 1
     containerId: 
+    escapePositions: []
   - antType: 0
     localPosition: {x: 8.453, y: 2.432, z: -10.65}
     surfaceNormal: {x: 0, y: 1, z: 0}
     scale: 1
     isReal: 1
     containerId: 
+    escapePositions: []
   - antType: 0
     localPosition: {x: -11.523, y: 4.31, z: 0.271}
     surfaceNormal: {x: 0, y: 1, z: 0}
     scale: 1
     isReal: 1
     containerId: 
+    escapePositions: []
   - antType: 1
     localPosition: {x: -14.8, y: 8.77, z: -0.3}
     surfaceNormal: {x: 0, y: 1, z: 0}
     scale: 2
     isReal: 0
     containerId: 
+    escapePositions: []
   - antType: 1
     localPosition: {x: -15.36, y: 6.76, z: -4.39}
     surfaceNormal: {x: 0, y: 1, z: 0}
     scale: 2
     isReal: 0
     containerId: 
+    escapePositions: []
   - antType: 1
     localPosition: {x: -10.71, y: 4.7, z: -4.25}
     surfaceNormal: {x: 0, y: 1, z: 0}
     scale: 2
     isReal: 0
     containerId: 
+    escapePositions: []
   - antType: 1
     localPosition: {x: -7.65, y: 2.81, z: 0.67}
     surfaceNormal: {x: 0, y: 1, z: 0}
     scale: 2
     isReal: 0
     containerId: 
+    escapePositions: []
   - antType: 1
     localPosition: {x: -7.07, y: 0.81, z: -7.76}
     surfaceNormal: {x: 0, y: 1, z: 0}
     scale: 2
     isReal: 0
     containerId: 
+    escapePositions: []
   - antType: 1
     localPosition: {x: -10.366, y: 4.84, z: -10.441}
     surfaceNormal: {x: 0, y: 1, z: 0}
     scale: 2
     isReal: 0
     containerId: 
+    escapePositions: []
   - antType: 1
     localPosition: {x: -2.45, y: 6.75, z: -12.04}
     surfaceNormal: {x: 0, y: 1, z: 0}
     scale: 2
     isReal: 0
     containerId: 
+    escapePositions: []
   - antType: 1
     localPosition: {x: -0.56, y: 6.91, z: -13.56}
     surfaceNormal: {x: 0, y: 1, z: 0}
     scale: 2
     isReal: 0
     containerId: 
+    escapePositions: []
   - antType: 1
     localPosition: {x: 15.23, y: 4.73, z: -4.9}
     surfaceNormal: {x: 0, y: 1, z: 0}
     scale: 2
     isReal: 0
     containerId: 
+    escapePositions: []
   - antType: 1
     localPosition: {x: 0.27, y: -0.39, z: -0.53}
     surfaceNormal: {x: 0, y: 1, z: 0}
     scale: 0.7
     isReal: 0
     containerId: leaf_04
+    escapePositions: []
   - antType: 1
     localPosition: {x: -1.58, y: 0.96, z: 1.43}
     surfaceNormal: {x: 0, y: 1, z: 0}
     scale: 2
     isReal: 0
     containerId: 
+    escapePositions: []
   - antType: 1
     localPosition: {x: 5.69, y: 0.82, z: -1.94}
     surfaceNormal: {x: 0, y: 1, z: 0}
     scale: 2
     isReal: 0
     containerId: 
+    escapePositions: []
   - antType: 1
     localPosition: {x: 5.473, y: 0.738, z: -5.634}
     surfaceNormal: {x: 0, y: 1, z: 0}
     scale: 2
     isReal: 0
     containerId: 
+    escapePositions: []
   - antType: 1
     localPosition: {x: 11.53, y: 0.76, z: 14.3}
     surfaceNormal: {x: 0, y: 1, z: 0}
     scale: 2
     isReal: 0
     containerId: 
+    escapePositions: []
   - antType: 1
     localPosition: {x: 3.38, y: 0.75, z: 10.5}
     surfaceNormal: {x: 0, y: 1, z: 0}
     scale: 2
     isReal: 0
     containerId: 
+    escapePositions: []
   - antType: 1
     localPosition: {x: -2.088, y: 2.73, z: 10.261}
     surfaceNormal: {x: 0, y: 1, z: 0}
     scale: 2
     isReal: 0
     containerId: 
+    escapePositions: []
   endlessRespawn: 0
   endless:
     initialCount: 20
