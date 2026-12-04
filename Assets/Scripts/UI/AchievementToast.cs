@@ -44,6 +44,7 @@ public class AchievementToast : MonoBehaviour
         if (instance != null) { Destroy(gameObject); return; }
         instance = this;
         DontDestroyOnLoad(gameObject);
+        AchievementStore.SetTable(table);                      // All clear 판정용
 
         shownPos = box.anchoredPosition;
         box.anchoredPosition = HiddenPos();

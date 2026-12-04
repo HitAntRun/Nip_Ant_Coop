@@ -45,6 +45,9 @@ public class Termite : MonoBehaviour
             var evasive = GetComponent<EvasiveTermite>();
             if (evasive != null && evasive.TryEscape()) return;
 
+            if (evasive != null && evasive.ReappearTime >= 0f)
+                AchievementRules.OnEvasiveCaught(Time.time - evasive.ReappearTime);
+
             dying = true;
 
             foreach (var c in GetComponentsInChildren<Collider>(true))

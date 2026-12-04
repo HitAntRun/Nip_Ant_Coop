@@ -3883,6 +3883,7 @@ MonoBehaviour:
   countCard: {fileID: 1740856001}
   countText: {fileID: 2078826693}
   countFormat: '{0}'
+  titleTable: {fileID: 11400000, guid: 2ae6d59f045e4423a7dc1d0f4bf0a80a, type: 2}
 --- !u!4 &383519975
 Transform:
   m_ObjectHideFlags: 0

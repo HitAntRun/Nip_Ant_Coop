@@ -93,6 +93,7 @@ public class EndingCredits : MonoBehaviour
     private RectTransform theEndRow;
     private TMP_Text theText, endText, centerText;
     private TMP_Text[] labels, values;
+    private CanvasGroup contentGroup;
 
     private static bool IsEnglish
     {
@@ -119,9 +120,11 @@ public class EndingCredits : MonoBehaviour
         topSpacer.preferredHeight = Mathf.Max(0f, canvasRect.rect.height * 0.5f - theEndRow.rect.height * 0.5f);
         LayoutRebuilder.ForceRebuildLayoutImmediate(content);
         content.anchoredPosition = Vector2.zero;
+        contentGroup.alpha = 1f;
 
         // 1. The → End
         yield return new WaitForSeconds(startDelay);
+        AchievementRules.OnCreditsStarted(GameFlow.LastStoryStage);   // The End? / 끝의 끝
         theText.alpha = 1f;
         yield return new WaitForSeconds(theToEndDelay);
         endText.alpha = 1f;
@@ -271,7 +274,11 @@ public class EndingCredits : MonoBehaviour
     {
         var canvasGo = new GameObject("CreditsCanvas", typeof(RectTransform), typeof(Canvas), typeof(CanvasScaler));
         canvasGo.transform.SetParent(transform, false);
-        canvasGo.GetComponent<Canvas>().renderMode = RenderMode.ScreenSpaceOverlay;
+
+        var canvas = canvasGo.GetComponent<Canvas>();
+        canvas.renderMode = RenderMode.ScreenSpaceOverlay;
+        canvas.sortingOrder = -10;
+
         var scaler = canvasGo.GetComponent<CanvasScaler>();
         scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
         scaler.referenceResolution = new Vector2(1920f, 1080f);
@@ -289,6 +296,8 @@ public class EndingCredits : MonoBehaviour
     {
         // 스크롤 콘텐츠 (위쪽 가운데 기준)
         content = NewRect("ScrollContent", canvasRect);
+        contentGroup = content.gameObject.AddComponent<CanvasGroup>();
+        contentGroup.alpha = 0f;
         content.anchorMin = content.anchorMax = new Vector2(0.5f, 1f);
         content.pivot = new Vector2(0.5f, 1f);
         content.sizeDelta = new Vector2(1600f, 0f);

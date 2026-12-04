@@ -219,6 +219,7 @@ public class DialogueRunner : MonoBehaviour
         if (data.chapterNumber > 0)
         {
             GameFlow.ChapterNumber = data.chapterNumber;
+            AchievementRules.OnStoryLoaded(data.chapterNumber);
             GameFlow.ChapterStoryId = data.storyId;
         }
         if (!string.IsNullOrEmpty(data.location)) GameFlow.Location = data.location;
@@ -727,6 +728,7 @@ public class DialogueRunner : MonoBehaviour
         }
 
         if (current.choices != null && current.choices.Count > 0) return;
+        if (typing != null) { StopCoroutine(typing); typing = null; }
         Next();
     }
     
@@ -740,7 +742,8 @@ public class DialogueRunner : MonoBehaviour
 
     void Next()
     {
-        if (current == null || !current.keepSfx)
+        if (current == null) return;
+        if (!current.keepSfx)
             SoundManager.instance?.StopAllSfx();
         if (current.next == null) { EndDialogue(); return; }
         current = data.nodes.FirstOrDefault(n => n.id == current.next);
@@ -888,6 +891,8 @@ public class DialogueRunner : MonoBehaviour
         HideItem(true);
         if (ending) return;
         ending = true;
+        if (typing != null) { StopCoroutine(typing); typing = null; }
+        isTyping = false;
         current = null;
         StartCoroutine(OutroRoutine());
     }

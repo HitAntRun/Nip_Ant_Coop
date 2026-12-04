@@ -46,8 +46,7 @@ public class StageFlow : MonoBehaviour
             GameFlow.RecordWrong(GameFlow.CurrentStage, AntCounter.instance.Wrong);
             GameFlow.RecordTotal(GameFlow.CurrentStage, AntCounter.instance.Total);
         }
-            
-        
+        AchievementRules.OnStageFinished(AntCounter.instance, GameTimer.instance);
         SaveManager.Save(force: true);
         
         StartCoroutine(Routine(r));

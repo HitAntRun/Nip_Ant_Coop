@@ -16,6 +16,8 @@ public class AntCounter : MonoBehaviour
     [SerializeField] private RectTransform countCard;
     [SerializeField] private TMP_Text countText;
     [SerializeField] private string countFormat = "{0}";
+    [SerializeField] private TitleTable titleTable;
+
 
     private float stampStartScale = 2.2f;
     private float stampStartAngle = -25f;
@@ -80,8 +82,7 @@ public class AntCounter : MonoBehaviour
         PlayStamp();
         PlayFlip(endless ? found : Remaining);
 
-        if (GameFlow.CurrentStage != "Tutorial")
-            AchievementStore.Unlock("first_report");
+        AchievementRules.OnTermiteFound(this, titleTable);
 
         string stage = GameFlow.CurrentStage;
         int others = GameFlow.TotalTermitesFound - GameFlow.TermitesFoundIn(stage);
@@ -93,7 +94,7 @@ public class AntCounter : MonoBehaviour
     public void AddWrong()
     {
         wrong++;
-        AchievementStore.Unlock("first_mistake");
+        AchievementRules.OnWrongReport(this, titleTable);
     }
 
     void OnAllFound()

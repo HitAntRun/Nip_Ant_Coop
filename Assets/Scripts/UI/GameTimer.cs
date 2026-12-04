@@ -32,6 +32,21 @@ public class GameTimer : MonoBehaviour
     private bool unlimited;
     private float elapsed;
     public float Elapsed => elapsed;
+    
+    public static GameTimer instance { get; private set; }
+    public float Remaining => remaining;
+    public float TotalTime => totalTime;
+
+    private void Awake()
+    {
+        instance = this;
+    }
+
+    private void OnDestroy()
+    {
+        if(instance == this)
+            instance = null;
+    }
 
     void Start()
     {

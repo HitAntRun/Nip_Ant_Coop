@@ -13,6 +13,9 @@ public static class GameFlow
     public static int TotalTermitesFound => termitesFound.Values.Sum();
     public static int TotalWrongReports => wrongReports.Values.Sum();
     
+    public static int WrongReportsIn(string stageId)
+        => wrongReports.TryGetValue(stageId, out var n) ? n : 0;
+    
     static string currentStage = "Prologue";
     static int day = 1;
 

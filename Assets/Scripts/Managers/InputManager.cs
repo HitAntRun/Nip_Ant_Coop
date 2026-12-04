@@ -187,6 +187,7 @@ public class InputManager : MonoBehaviour
                     { inner.Judge(); return; }
                 }
             }
+            AchievementRules.OnObjectInteract();
             box.Toggle();
             return;
         }

@@ -17,6 +17,7 @@ public class EvasiveTermite : MonoBehaviour
     private Sprite silhouette;
 
     public bool IsEscaping { get; private set; }
+    public float ReappearTime { get; private set; } = -1f;   // 마지막으로 다시 나타난 시각 (재빠른 눈 업적용)
     public bool HasEscapeLeft => hops != null && index < hops.Count;
 
     public void Init(List<Vector3> positions, Transform root, float scale, HiddenContainer container, Sprite dashSilhouette)
@@ -67,6 +68,7 @@ public class EvasiveTermite : MonoBehaviour
         yield return new WaitForSeconds(reappearDelay);
         SetVisible(true);
         SetColliders(true);
+        ReappearTime = Time.time;
         IsEscaping = false;
     }
 
