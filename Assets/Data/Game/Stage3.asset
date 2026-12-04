@@ -34,7 +34,8 @@ MonoBehaviour:
     scale: 1
     isReal: 1
     containerId: 
-    escapePositions: []
+    escapePositions:
+    - {x: 16.985, y: 0.519, z: 14.358}
   - antType: 0
     localPosition: {x: -8.322, y: 0.411, z: 7.974}
     surfaceNormal: {x: 0, y: 1, z: 0}
