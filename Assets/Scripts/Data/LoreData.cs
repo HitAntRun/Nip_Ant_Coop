@@ -4,15 +4,27 @@ using UnityEngine;
 public class LoreData
 {
     public string id;
-    public string unlockAfterStage;
 
-    public string titleKey;
-    public string titleFallback;
-    public string bodyKey;
-    [TextArea(3, 10)] public string bodyFallback;
+    [Header("공식본")]
+    public string offTitleKey;
+    public string offTitleFallback;
+    public string offBodyKey;
+    [Tooltip("[[A:…]] CrackA로 풀림 / [[B:…]] CrackB로 풀림 / [[X:…]] 공식본에서는 끝까지 가려짐")]
+    [TextArea(5, 20)] public string offBodyFallback;
 
-    public string Title => Loc.Get(Loc.UI, titleKey, titleFallback);
-    public string Body  => Loc.Get(Loc.UI, bodyKey,  bodyFallback);
-    public bool IsUnlocked =>
-        string.IsNullOrEmpty(unlockAfterStage) || GameFlow.HasStageRecord(unlockAfterStage);
+    [Header("원문")]
+    public string orgTitleKey;
+    public string orgTitleFallback;
+    public string orgBodyKey;
+    [TextArea(5, 20)] public string orgBodyFallback;
+
+    public string OffTitle  => Loc.Get(Loc.UI, offTitleKey,  offTitleFallback);
+    public string OffBody   => Loc.Get(Loc.UI, offBodyKey,   offBodyFallback);
+    public string OrgTitle  => Loc.Get(Loc.UI, orgTitleKey,  orgTitleFallback);
+    public string OrgBody   => Loc.Get(Loc.UI, orgBodyKey,   orgBodyFallback);
+
+    public string Title(LoreView v)  => v == LoreView.Original ? OrgTitle  : OffTitle;
+
+    public string Body(LoreView v) =>
+        v == LoreView.Original ? OrgBody : LoreText.Render(OffBody, LoreStore.Flags(id));
 }

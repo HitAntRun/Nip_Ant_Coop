@@ -79,5 +79,7 @@ public static class AchievementRules
         Unlock("ending_any");
         if (AchievementStore.HasSeenEnding("End_A") && AchievementStore.HasSeenEnding("End_B"))
             Unlock("ending_all");
+
+        LoreRules.OnEndingSeen(endingId);
     }
 }

@@ -175,6 +175,7 @@ public class ProfilePanel : MonoBehaviour
 
     public void Open()
     {
+        LoreRules.Fire(LoreRules.ProfileUnlocked);
         Refresh();
         isOpen = true;
         tween?.Kill();

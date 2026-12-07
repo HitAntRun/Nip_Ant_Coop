@@ -128,6 +128,8 @@ MonoBehaviour:
   holdTime: 2.5
   outTime: 0.3
   sfxId: 
+  loreTable: {fileID: 11400000, guid: 05e7f9b79939243bca1161b2c7d9fc1a, type: 2}
+  loreIcon: {fileID: 2016535201, guid: 0310d955bc9c3489e83c3cab21081e46, type: 3}
 --- !u!1 &3010920101080206446
 GameObject:
   m_ObjectHideFlags: 0

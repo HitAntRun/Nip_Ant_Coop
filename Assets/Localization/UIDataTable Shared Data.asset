@@ -595,6 +595,150 @@ MonoBehaviour:
     m_Key: emil_mono_2
     m_Metadata:
       m_Items: []
+  - m_Id: 22517269341921281
+    m_Key: lore_01_off_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921282
+    m_Key: lore_01_off_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921283
+    m_Key: lore_01_org_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921284
+    m_Key: lore_01_org_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921285
+    m_Key: lore_02_off_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921286
+    m_Key: lore_02_off_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921287
+    m_Key: lore_02_org_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921288
+    m_Key: lore_02_org_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921289
+    m_Key: lore_03_off_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921290
+    m_Key: lore_03_off_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921291
+    m_Key: lore_03_org_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921292
+    m_Key: lore_03_org_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921293
+    m_Key: lore_04_off_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921294
+    m_Key: lore_04_off_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921295
+    m_Key: lore_04_org_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921296
+    m_Key: lore_04_org_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921297
+    m_Key: lore_05_off_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921298
+    m_Key: lore_05_off_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921299
+    m_Key: lore_05_org_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921300
+    m_Key: lore_05_org_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921301
+    m_Key: lore_06_off_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921302
+    m_Key: lore_06_off_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921303
+    m_Key: lore_06_org_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921304
+    m_Key: lore_06_org_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921305
+    m_Key: lore_07_off_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921306
+    m_Key: lore_07_off_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921307
+    m_Key: lore_07_org_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921308
+    m_Key: lore_07_org_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921309
+    m_Key: lore_08_off_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921310
+    m_Key: lore_08_off_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921311
+    m_Key: lore_08_org_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921312
+    m_Key: lore_08_org_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921313
+    m_Key: lore_toast_new
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921314
+    m_Key: lore_toast_update
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921315
+    m_Key: lore_toast_bulk_new
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921316
+    m_Key: lore_toast_bulk_update
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

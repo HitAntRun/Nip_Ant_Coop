@@ -74,6 +74,7 @@ public class ProfileGuide : MonoBehaviour
 
         IsShowing = true;
         RefreshText();
+        LoreRules.Fire(LoreRules.ProfileUnlocked);
 
         root.blocksRaycasts = true;   // 안내 중 스킵·백로그 버튼 클릭 막기
         yield return root.DOFade(1f, fadeDuration).SetUpdate(true).SetLink(gameObject).WaitForCompletion();

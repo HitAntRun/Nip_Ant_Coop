@@ -639,6 +639,8 @@ public class DialogueRunner : MonoBehaviour
 
         if(data == null) yield break;
 
+        LoreRules.OnStoryFinished(data.storyId);
+
         string stage = string.IsNullOrEmpty(chosenNextStage) ? data.nextStage : chosenNextStage;
         string scene = string.IsNullOrEmpty(chosenNextScene) ? data.nextScene : chosenNextScene;
         

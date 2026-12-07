@@ -27,7 +27,20 @@ public class AchievementToast : MonoBehaviour
     [SerializeField] private float outTime = 0.3f;
     [SerializeField] private string sfxId = "";
 
-    private readonly Queue<string> queue = new Queue<string>();
+    [Header("Lore")]
+    [SerializeField] private LoreTable loreTable;
+    [SerializeField] private Sprite loreIcon;
+    [SerializeField] private int loreBulkThreshold = 3;
+    [SerializeField] private string loreNewKey = "lore_toast_new";
+    [SerializeField] private string loreNewFallback = "새 세계관 : {0}";
+    [SerializeField] private string loreUpdateKey = "lore_toast_update";
+    [SerializeField] private string loreUpdateFallback = "세계관 갱신 : {0}";
+    [SerializeField] private string loreBulkNewKey = "lore_toast_bulk_new";
+    [SerializeField] private string loreBulkNewFallback = "새 세계관 {0}건";
+    [SerializeField] private string loreBulkUpdateKey = "lore_toast_bulk_update";
+    [SerializeField] private string loreBulkUpdateFallback = "세계관 {0}건 갱신";
+
+    private readonly Queue<(string text, Sprite icon)> queue = new Queue<(string, Sprite)>();
     private Vector2 shownPos;
     private bool playing;
 
@@ -50,12 +63,16 @@ public class AchievementToast : MonoBehaviour
         box.anchoredPosition = HiddenPos();
         group.alpha = 0f;
         group.blocksRaycasts = false;
+        icon.preserveAspect = true;
         AchievementStore.OnUnlocked += Enqueue;
+        LoreRules.OnUnlocked += EnqueueLore;
     }
 
     void OnDestroy()
     {
-        if (instance == this) AchievementStore.OnUnlocked -= Enqueue;
+        if (instance != this) return;
+        AchievementStore.OnUnlocked -= Enqueue;
+        LoreRules.OnUnlocked -= EnqueueLore;
     }
 
     // 아이콘이 박스 왼쪽으로 튀어나와 있어서 넉넉히 화면 밖으로
@@ -63,8 +80,41 @@ public class AchievementToast : MonoBehaviour
 
     private void Enqueue(string id)
     {
-        queue.Enqueue(id);
+        var d = table != null ? table.Find(id) : null;
+        if (d == null) return;
+        EnqueueText(string.Format(Loc.Get(Loc.UI, formatKey, formatFallback), d.Name), d.icon);
+    }
+
+    public void EnqueueText(string text, Sprite sprite)
+    {
+        queue.Enqueue((text, sprite));
         if (!playing) PlayNext();
+    }
+
+    private void EnqueueLore(string trigger, IReadOnlyList<LoreRules.Change> changes)
+    {
+        if (changes == null || changes.Count == 0) return;
+
+        if (changes.Count >= loreBulkThreshold)
+        {
+            bool allNew = true;
+            foreach (var c in changes)
+                if (c.flag != LoreFlag.Official) { allNew = false; break; }
+            string fmt = allNew ? Loc.Get(Loc.UI, loreBulkNewKey, loreBulkNewFallback)
+                                : Loc.Get(Loc.UI, loreBulkUpdateKey, loreBulkUpdateFallback);
+            EnqueueText(string.Format(fmt, changes.Count), loreIcon);
+            return;
+        }
+
+        foreach (var c in changes)
+        {
+            var d = loreTable != null ? loreTable.Find(c.loreId) : null;
+            if (d == null) continue;
+            string title = d.Title(LoreStore.ViewOf(c.loreId));
+            string fmt = c.flag == LoreFlag.Official ? Loc.Get(Loc.UI, loreNewKey, loreNewFallback)
+                                                     : Loc.Get(Loc.UI, loreUpdateKey, loreUpdateFallback);
+            EnqueueText(string.Format(fmt, title), loreIcon);
+        }
     }
 
     private void PlayNext()
@@ -72,11 +122,10 @@ public class AchievementToast : MonoBehaviour
         if (queue.Count == 0) { playing = false; return; }
         playing = true;
 
-        var d = table != null ? table.Find(queue.Dequeue()) : null;
-        if (d == null) { PlayNext(); return; }
-
-        icon.sprite = d.icon;
-        label.text  = string.Format(Loc.Get(Loc.UI, formatKey, formatFallback), d.Name);
+        var (text, sprite) = queue.Dequeue();
+        icon.sprite  = sprite;
+        icon.enabled = sprite != null;
+        label.text   = text;
         FitWidth();
         if (!string.IsNullOrEmpty(sfxId)) SoundManager.instance?.PlayUiSfx(sfxId);
 
