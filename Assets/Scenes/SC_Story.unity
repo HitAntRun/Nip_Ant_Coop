@@ -19554,7 +19554,7 @@ MonoBehaviour:
   autoBlackBackdrop: 1
   useCutsceneDrift: 1
   driftAmplitude: 6
-  driftRotation: 0.25
+  driftRotation: 0
   driftSpeed: 0.4
   driftOverscale: 1.03
   shutterFx: {fileID: 615449249}
