@@ -1,5 +1,7 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.UI;
 
 public class InputManager : MonoBehaviour
 {
@@ -78,9 +80,7 @@ public class InputManager : MonoBehaviour
             }
             else
             {
-                bool overUI = EventSystem.current != null
-                              && EventSystem.current.IsPointerOverGameObject();
-                if (NextPressed()|| (Input.GetMouseButtonDown(0) && !overUI))
+                if (NextPressed() || (Input.GetMouseButtonDown(0) && !PointerOverInteractableUI()))
                     _dialogue.OnClick();
             }
             return;
@@ -132,6 +132,25 @@ public class InputManager : MonoBehaviour
             else if (tut != null && tut.enabled)
                 tut.ShowHint(HintFor(tut.CurrentTrigger));
         }
+    }
+
+    // 클릭 지점에 버튼 등 실제로 누를 수 있는 UI(Selectable)가 있을 때만 true.
+    // 컷씬 이미지·텍스트·캐릭터 같은 연출용 그래픽은 대사 진행 클릭을 막지 않는다.
+    static readonly List<RaycastResult> _uiHits = new List<RaycastResult>();
+
+    static bool PointerOverInteractableUI()
+    {
+        var es = EventSystem.current;
+        if (es == null) return false;
+
+        var ped = new PointerEventData(es) { position = Input.mousePosition };
+        _uiHits.Clear();
+        es.RaycastAll(ped, _uiHits);
+
+        foreach (var h in _uiHits)
+            if (h.gameObject != null && h.gameObject.GetComponentInParent<Selectable>() != null)
+                return true;
+        return false;
     }
 
     bool Allowed(TutorialController.Trigger t)
