@@ -59,6 +59,13 @@ public static class AchievementStore
         return seenEndings.Contains(endingId);
     }
 
+    // 엔딩을 하나라도 본 적 있는지 (2회차부터 튜토리얼 건너뛰기에 사용)
+    public static bool HasSeenAnyEnding()
+    {
+        EnsureLoaded();
+        return seenEndings.Count > 0;
+    }
+
     public static void MarkEndingSeen(string endingId)
     {
         EnsureLoaded();

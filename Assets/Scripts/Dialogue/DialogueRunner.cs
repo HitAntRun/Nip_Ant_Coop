@@ -651,6 +651,10 @@ public class DialogueRunner : MonoBehaviour
             stage = cleared ? br.clearedStage : br.failedStage;
         }
 
+        // 엔딩을 한 번이라도 봤다면 튜토리얼을 건너뛰고 바로 Stage1_1로
+        if (stage == "Tutorial" && AchievementStore.HasSeenAnyEnding())
+            stage = "Stage1_1";
+
         if (!string.IsNullOrEmpty(scene))
         {
             if (data.skipLoading) SceneRouter.LoadDirect(scene, stage);
