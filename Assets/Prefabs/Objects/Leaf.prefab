@@ -166,6 +166,10 @@ MonoBehaviour:
   popDuration: 0.25
   backLayer: {fileID: 0}
   frontLayer: {fileID: 0}
+  shakeTarget: {fileID: 5312390605599527538}
+  shakeStrength: 0.3
+  shakeDuration: 0.35
+  shakeInterval: {x: 1.2, y: 2.2}
 --- !u!114 &3910080211498326014
 MonoBehaviour:
   m_ObjectHideFlags: 0

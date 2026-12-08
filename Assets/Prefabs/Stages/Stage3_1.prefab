@@ -659,6 +659,10 @@ MonoBehaviour:
   popDuration: 0.25
   backLayer: {fileID: 0}
   frontLayer: {fileID: 0}
+  shakeTarget: {fileID: 0}
+  shakeStrength: 0.3
+  shakeDuration: 0.35
+  shakeInterval: {x: 1.2, y: 2.2}
 --- !u!114 &3661050726101284929
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -766,6 +770,10 @@ MonoBehaviour:
   popDuration: 0.25
   backLayer: {fileID: 0}
   frontLayer: {fileID: 0}
+  shakeTarget: {fileID: 0}
+  shakeStrength: 0.3
+  shakeDuration: 0.35
+  shakeInterval: {x: 1.2, y: 2.2}
 --- !u!114 &5323356959660785105
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -927,6 +935,10 @@ MonoBehaviour:
   popDuration: 0.25
   backLayer: {fileID: 0}
   frontLayer: {fileID: 0}
+  shakeTarget: {fileID: 0}
+  shakeStrength: 0.3
+  shakeDuration: 0.35
+  shakeInterval: {x: 1.2, y: 2.2}
 --- !u!114 &5350060066568820331
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1646,6 +1658,10 @@ MonoBehaviour:
   popDuration: 0.25
   backLayer: {fileID: 0}
   frontLayer: {fileID: 0}
+  shakeTarget: {fileID: 0}
+  shakeStrength: 0.3
+  shakeDuration: 0.35
+  shakeInterval: {x: 1.2, y: 2.2}
 --- !u!114 &2706266790499013198
 MonoBehaviour:
   m_ObjectHideFlags: 0

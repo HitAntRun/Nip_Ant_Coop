@@ -1244,6 +1244,10 @@ MonoBehaviour:
   popDuration: 0.25
   backLayer: {fileID: 0}
   frontLayer: {fileID: 0}
+  shakeTarget: {fileID: 0}
+  shakeAngle: 4
+  shakeDuration: 0.35
+  shakeInterval: {x: 1.2, y: 2.2}
 --- !u!1 &7292551710757468103
 GameObject:
   m_ObjectHideFlags: 0

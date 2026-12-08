@@ -36,6 +36,8 @@ public class GameTimer : MonoBehaviour
     public static GameTimer instance { get; private set; }
     public float Remaining => remaining;
     public float TotalTime => totalTime;
+    public bool IsUnlimited => unlimited;
+    public float WarningThreshold => warningThreshold;
 
     private void Awake()
     {
