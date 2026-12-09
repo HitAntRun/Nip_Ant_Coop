@@ -747,6 +747,46 @@ MonoBehaviour:
     m_Localized: "{0} Lore Entries Updated"
     m_Metadata:
       m_Items: []
+  - m_Id: 22517269341921317
+    m_Localized: "The termite moved somewhere else!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921318
+    m_Localized: "Huh? Something just dashed past!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921319
+    m_Localized: "We're running out of time!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921320
+    m_Localized: "We need to hurry!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921321
+    m_Localized: "Just one more...!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921322
+    m_Localized: "This is the last one!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921323
+    m_Localized: "At this rate, I'll be the one under suspicion."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921324
+    m_Localized: "Wait, let's calm down."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921325
+    m_Localized: "I don't think it's around here.."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921326
+    m_Localized: "It might be hiding behind something!"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

@@ -81,6 +81,7 @@ public class AntCounter : MonoBehaviour
         found++;
         PlayStamp();
         PlayFlip(endless ? found : Remaining);
+        EmilAlert.instance?.NotifyFound(Remaining, endless);
 
         AchievementRules.OnTermiteFound(this, titleTable);
 
@@ -95,6 +96,7 @@ public class AntCounter : MonoBehaviour
     {
         wrong++;
         AchievementRules.OnWrongReport(this, titleTable);
+        EmilAlert.instance?.NotifyWrong();
     }
 
     void OnAllFound()

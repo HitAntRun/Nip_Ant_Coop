@@ -64,6 +64,7 @@ public class EvasiveTermite : MonoBehaviour
         Vector3 toScreen = cam != null ? cam.WorldToScreenPoint(Center()) : Vector3.zero;
 
         yield return TermiteDashFx.Get(silhouette).Play(toScreen.x >= fromScreen.x);
+        EmilAlert.instance?.Say(EmilAlertType.TermiteEscaped);
 
         yield return new WaitForSeconds(reappearDelay);
         SetVisible(true);

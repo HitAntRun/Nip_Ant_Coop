@@ -30,6 +30,7 @@ public class GameTimer : MonoBehaviour
     private float remaining;
     private bool running;
     private bool unlimited;
+    private bool lowTimeSaid;
     private float elapsed;
     public float Elapsed => elapsed;
     
@@ -101,6 +102,13 @@ public class GameTimer : MonoBehaviour
         timeText.text = string.Format("{0:00}:{1:00}", min, sec);
         
         bool show = !unlimited && remaining <= warningThreshold;
+        
+        if (show && running && !lowTimeSaid)
+        {
+            lowTimeSaid = true;
+            EmilAlert.instance?.Say(EmilAlertType.TimeLow);
+        }
+        
         SetClockAlarm(show);
         
         // 경고 구간(20초→0초) 동안 BGM이 점점 빨라짐

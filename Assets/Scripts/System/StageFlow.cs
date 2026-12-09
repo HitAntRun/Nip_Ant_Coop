@@ -39,6 +39,7 @@ public class StageFlow : MonoBehaviour
             return;
 
         ended = true;
+        EmilAlert.instance?.Clear(); 
 
         if (AntCounter.instance != null)
         {
