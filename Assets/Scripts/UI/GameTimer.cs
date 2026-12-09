@@ -31,6 +31,7 @@ public class GameTimer : MonoBehaviour
     private bool running;
     private bool unlimited;
     private bool lowTimeSaid;
+    private bool stageStartSaid;
     private float elapsed;
     public float Elapsed => elapsed;
     
@@ -91,7 +92,13 @@ public class GameTimer : MonoBehaviour
     
     public void Begin()
     {
-        if (!unlimited) running = true;
+        if (unlimited) return;
+        if (!stageStartSaid)
+        {
+            stageStartSaid = true;
+            EmilAlert.instance?.Say(EmilAlertType.StageStart);
+        }
+        running = true;
     }
 
     void UpdateUI()

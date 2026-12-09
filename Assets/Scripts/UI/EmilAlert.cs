@@ -31,7 +31,7 @@ public class EmilAlert : MonoBehaviour
     [SerializeField] private float longSearchTime = 15f;   // 이 시간 동안 못 찾으면 LongSearch
     [SerializeField] private int wrongStreakCount = 3;     // 연속 잘못 신고 횟수
 
-    private readonly Queue<(string text, Sprite face)> queue = new Queue<(string, Sprite)>();
+    private readonly Queue<(string text, Sprite face, float hold)> queue = new Queue<(string, Sprite, float)>();
     private readonly Dictionary<EmilAlertType, float> lastTime = new Dictionary<EmilAlertType, float>();
     private Vector2 shownPos;
     private Sequence seq;
@@ -88,7 +88,7 @@ public class EmilAlert : MonoBehaviour
     public void Say(EmilAlertType type)
     {
         if (IsBlocked || data == null) return;
-        var e = data.Find(type);
+        var e = data.Find(type, GameFlow.CurrentStage);
         if (e == null || e.keys.Count == 0) return;
 
         // 같은 종류가 cooldown 안에 또 오면 무시 (도망 연속 클릭 등)
@@ -97,7 +97,7 @@ public class EmilAlert : MonoBehaviour
 
         int i = Random.Range(0, e.keys.Count);
         string fb = i < e.fallbacks.Count ? e.fallbacks[i] : "";
-        queue.Enqueue((Loc.Get(Loc.UI, e.keys[i], fb), e.face));
+        queue.Enqueue((Loc.Get(Loc.UI, e.keys[i], fb), e.face, e.hold > 0f ? e.hold : holdTime));
         while (queue.Count > maxQueue) queue.Dequeue();   // 밀리면 오래된 것부터 버림
 
         if (!playing) PlayNext();
@@ -126,7 +126,7 @@ public class EmilAlert : MonoBehaviour
         if (queue.Count == 0 || IsBlocked) { playing = false; return; }
         playing = true;
 
-        var (text, sprite) = queue.Dequeue();
+        var (text, sprite, hold) = queue.Dequeue();
         if (face != null) { face.sprite = sprite; face.enabled = sprite != null; }
         label.text = text;
         label.maxVisibleCharacters = 0;
@@ -144,7 +144,7 @@ public class EmilAlert : MonoBehaviour
             .Append(DOVirtual.Float(0f, 1f, Mathf.Max(0.01f, count * charInterval),
                     k => label.maxVisibleCharacters = Mathf.CeilToInt(k * count))
                 .SetEase(Ease.Linear))
-            .AppendInterval(holdTime)
+            .AppendInterval(hold)
             .Append(box.DOAnchorPos(hidden, outTime).SetEase(Ease.InQuad))
             .Join(group.DOFade(0f, outTime))
             .OnComplete(PlayNext);

@@ -787,6 +787,54 @@ MonoBehaviour:
     m_Localized: "It might be hiding behind something!"
     m_Metadata:
       m_Items: []
+  - m_Id: 22517269341921327
+    m_Localized: "Termites hiding in our village too\u2026?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921328
+    m_Localized: "Everything looks normal\u2026 where are they hiding?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921329
+    m_Localized: "Are they after our food?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921330
+    m_Localized: "I'll report every last one of them again!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921331
+    m_Localized: "They came all the way down here!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921332
+    m_Localized: "The termites here feel extra quick\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921333
+    m_Localized: "This gives me chills\u2026 let's find them and get out!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921334
+    m_Localized: "What on earth happened here\u2026?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921335
+    m_Localized: "There are way too many termites!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921336
+    m_Localized: "I have to report them, quickly\u2026?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921337
+    m_Localized: "Is this really okay\u2026?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921338
+    m_Localized: "Huff\u2026. huff"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

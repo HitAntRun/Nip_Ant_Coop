@@ -812,6 +812,54 @@ MonoBehaviour:
     m_Localized: "\ubb3c\uac74 \ub4a4\uc5d0 \uc228\uc5b4\uc788\uc744\uc9c0 \ubab0\ub77c!"
     m_Metadata:
       m_Items: []
+  - m_Id: 22517269341921327
+    m_Localized: "\ub9c8\uc744\uc5d0\ub3c4 \ud770\uac1c\ubbf8\uac00 \uc228\uc5b4\uc788\ub2e4\uace0\u2026?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921328
+    m_Localized: "\ud3c9\uc18c\ub791 \ub611\uac19\uc544 \ubcf4\uc774\ub294\ub370\u2026 \uc5b4\ub514 \uc228\uc740 \uac70\uc9c0?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921329
+    m_Localized: "\uc6b0\ub9ac \uc2dd\ub7c9\uc744 \ub178\ub9ac\ub294\uac74\uac00?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921330
+    m_Localized: "\uc774\ubc88\uc5d0\ub3c4 \ub2e4 \uc2e0\uace0\ud574\uc8fc\uaca0\uc5b4!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921331
+    m_Localized: "\uc774\ub7f0 \uae4a\uc740 \uacf3\uae4c\uc9c0 \uc624\ub2e4\ub2c8!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921332
+    m_Localized: "\uc5ec\uae30 \ud770\uac1c\ubbf8\ub294 \uc660\uc9c0 \uc7ac\ube60\ub97c \uac83 \uac19\uc544\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921333
+    m_Localized: "\uc18c\ub984\ub07c\uccd0\u2026 \ube68\ub9ac \ucc3e\uace0 \ub098\uac00\uc790!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921334
+    m_Localized: "\uc5ec\uae30\uc11c \ub300\uccb4 \ubb34\uc2a8 \uc77c\uc774 \uc788\uc5c8\ub358 \uac70\uc9c0\u2026?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921335
+    m_Localized: "\ud770\uac1c\ubbf8\uac00 \ub108\ubb34 \ub9ce\uc796\uc544!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921336
+    m_Localized: "\uc5b4\uc11c \uc2e0\uace0\ub97c\u2026?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921337
+    m_Localized: "\uc815\ub9d0 \uc774\ub798\ub3c4 \ub418\ub294\uac78\uae4c\u2026?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921338
+    m_Localized: "\ud5c9\u2026.\ud5c9"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

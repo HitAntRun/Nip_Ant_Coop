@@ -57,3 +57,69 @@ MonoBehaviour:
     - "\uBB3C\uAC74 \uB4A4\uC5D0 \uC228\uC5B4\uC788\uC744\uC9C0 \uBAB0\uB77C!"
     face: {fileID: 21300000, guid: 1f0c9466aadb74c6d84ebf5297a8ab06, type: 3}
     cooldown: 3
+  - type: 5
+    keys:
+    - emil_alert_stage1_0
+    - emil_alert_stage1_1
+    fallbacks:
+    - "\uB9C8\uC744\uC5D0\uB3C4 \uD770\uAC1C\uBBF8\uAC00 \uC228\uC5B4\uC788\uB2E4\uACE0\u2026?"
+    - "\uD3C9\uC18C\uB791 \uB611\uAC19\uC544 \uBCF4\uC774\uB294\uB370\u2026 \uC5B4\uB514 \uC228\uC740 \uAC70\uC9C0?"
+    face: {fileID: 21300000, guid: 1f0c9466aadb74c6d84ebf5297a8ab06, type: 3}
+    cooldown: 3
+    stageId: Stage1
+    hold: 3
+  - type: 5
+    keys:
+    - emil_alert_stage2_0
+    - emil_alert_stage2_1
+    fallbacks:
+    - "\uC6B0\uB9AC \uC2DD\uB7C9\uC744 \uB178\uB9AC\uB294\uAC74\uAC00?"
+    - "\uC774\uBC88\uC5D0\uB3C4 \uB2E4 \uC2E0\uACE0\uD574\uC8FC\uACA0\uC5B4!"
+    face: {fileID: 21300000, guid: 1f0c9466aadb74c6d84ebf5297a8ab06, type: 3}
+    cooldown: 3
+    stageId: Stage2
+    hold: 3
+  - type: 5
+    keys:
+    - emil_alert_stage3_0
+    - emil_alert_stage3_1
+    fallbacks:
+    - "\uC774\uB7F0 \uAE4A\uC740 \uACF3\uAE4C\uC9C0 \uC624\uB2E4\uB2C8!"
+    - "\uC5EC\uAE30 \uD770\uAC1C\uBBF8\uB294 \uC660\uC9C0 \uC7AC\uBE60\uB97C \uAC83 \uAC19\uC544\u2026"
+    face: {fileID: 21300000, guid: 1f0c9466aadb74c6d84ebf5297a8ab06, type: 3}
+    cooldown: 3
+    stageId: Stage3
+    hold: 3
+  - type: 5
+    keys:
+    - emil_alert_stage4_0
+    - emil_alert_stage4_1
+    fallbacks:
+    - "\uC18C\uB984\uB07C\uCCD0\u2026 \uBE68\uB9AC \uCC3E\uACE0 \uB098\uAC00\uC790!"
+    - "\uC5EC\uAE30\uC11C \uB300\uCCB4 \uBB34\uC2A8 \uC77C\uC774 \uC788\uC5C8\uB358 \uAC70\uC9C0\u2026?"
+    face: {fileID: 21300000, guid: 1f0c9466aadb74c6d84ebf5297a8ab06, type: 3}
+    cooldown: 3
+    stageId: Stage4
+    hold: 3
+  - type: 5
+    keys:
+    - emil_alert_stage5mag_0
+    - emil_alert_stage5mag_1
+    fallbacks:
+    - "\uD770\uAC1C\uBBF8\uAC00 \uB108\uBB34 \uB9CE\uC796\uC544!"
+    - "\uC5B4\uC11C \uC2E0\uACE0\uB97C\u2026?"
+    face: {fileID: 21300000, guid: 1f0c9466aadb74c6d84ebf5297a8ab06, type: 3}
+    cooldown: 3
+    stageId: Stage5_1
+    hold: 3
+  - type: 5
+    keys:
+    - emil_alert_stage5gun_0
+    - emil_alert_stage5gun_1
+    fallbacks:
+    - "\uC815\uB9D0 \uC774\uB798\uB3C4 \uB418\uB294\uAC78\uAE4C\u2026?"
+    - "\uD5C9\u2026.\uD5C9"
+    face: {fileID: 21300000, guid: 1f0c9466aadb74c6d84ebf5297a8ab06, type: 3}
+    cooldown: 3
+    stageId: Stage5_2
+    hold: 3

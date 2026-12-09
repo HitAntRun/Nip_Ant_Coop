@@ -779,6 +779,54 @@ MonoBehaviour:
     m_Key: emil_alert_longsearch_1
     m_Metadata:
       m_Items: []
+  - m_Id: 22517269341921327
+    m_Key: emil_alert_stage1_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921328
+    m_Key: emil_alert_stage1_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921329
+    m_Key: emil_alert_stage2_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921330
+    m_Key: emil_alert_stage2_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921331
+    m_Key: emil_alert_stage3_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921332
+    m_Key: emil_alert_stage3_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921333
+    m_Key: emil_alert_stage4_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921334
+    m_Key: emil_alert_stage4_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921335
+    m_Key: emil_alert_stage5mag_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921336
+    m_Key: emil_alert_stage5mag_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921337
+    m_Key: emil_alert_stage5gun_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22517269341921338
+    m_Key: emil_alert_stage5gun_1
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:
