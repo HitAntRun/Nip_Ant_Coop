@@ -50,6 +50,10 @@ public class TutorialController : MonoBehaviour
     private bool waitingForAction = false;
     private bool showingHint = false;
 
+    [Header("Stage Intro")]
+    [SerializeField] private float stageIntroMinTime = 1.5f;   // 이 시간 동안은 클릭해도 안 넘어감 (대사 못 보고 넘기는 것 방지)
+    private float stepShownAt;
+
     void Awake() { instance = this; }
     void OnDestroy() { if (instance == this) instance = null; }
 
@@ -101,6 +105,7 @@ public class TutorialController : MonoBehaviour
         if (tutorialText != null)  tutorialText.text = Loc.Get(Loc.UI, steps[index].locKey, steps[index].text);
         ShowStepImage(steps[index].image);
         BeginFocusIfNeeded(steps[index]);
+        stepShownAt = Time.time;
     }
 
     void ShowStepImage(Sprite s)
@@ -119,6 +124,7 @@ public class TutorialController : MonoBehaviour
     {
         if (index < 0 || index >= steps.Count) return;
         if (transitioning) return; 
+        if (isStageIntro && Time.time - stepShownAt < stageIntroMinTime) return;
 
         if (showingHint)
         {
