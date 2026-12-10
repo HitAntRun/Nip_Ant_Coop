@@ -50,9 +50,12 @@ public class ProfilePanel : MonoBehaviour
 #if UNITY_EDITOR
             if (useDebugValues) return true;
 #endif
+            // 엔딩을 한 번이라도 봤으면(크레딧 시작 시 기록) 2회차는 CH1_1부터 열림. 프롤로그는 제외
+            if (AchievementStore.HasSeenAnyEnding() && !IsPrologue) return true;
             return GameFlow.HasStageRecord(unlockAfterStage);
         }
     }
+    private static bool IsPrologue => (GameFlow.CurrentStage ?? "").StartsWith("Prologue");
     private RectTransform rect;
     private CanvasGroup group;
     private float shownX;

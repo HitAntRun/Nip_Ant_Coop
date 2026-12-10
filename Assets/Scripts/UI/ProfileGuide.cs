@@ -34,6 +34,7 @@ public class ProfileGuide : MonoBehaviour
     public static bool ShouldShow =>
         ProfilePanel.instance != null
         && ProfilePanel.instance.IsUnlocked
+        && !AchievementStore.HasSeenAnyEnding()   // 2회차에는 Tab 안내 생략
         && SaveManager.Current != null
         && !SaveManager.Current.profileGuideSeen;
 
