@@ -3,6 +3,7 @@ using DG.Tweening;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 // 도전과제 달성 알림 (왼쪽 아래). Resources/AchievementToastCanvas 프리팹을 자동 생성해 모든 씬에서 유지
 public class AchievementToast : MonoBehaviour
@@ -40,6 +41,12 @@ public class AchievementToast : MonoBehaviour
     [SerializeField] private string loreBulkUpdateKey = "lore_toast_bulk_update";
     [SerializeField] private string loreBulkUpdateFallback = "세계관 {0}건 갱신";
 
+    [Header("Hold")]
+    [SerializeField] private string[] holdScenes = { "SC_EndCredits" };   // 이 씬에서는 알림을 쌓아만 둠
+    [SerializeField] private float releaseDelay = 0.8f;                   // 다음 씬 로드 후 이만큼 뒤에 재생
+
+    private bool IsHeld => System.Array.IndexOf(holdScenes, SceneManager.GetActiveScene().name) >= 0;
+
     private readonly Queue<(string text, Sprite icon)> queue = new Queue<(string, Sprite)>();
     private Vector2 shownPos;
     private bool playing;
@@ -66,6 +73,7 @@ public class AchievementToast : MonoBehaviour
         icon.preserveAspect = true;
         AchievementStore.OnUnlocked += Enqueue;
         LoreRules.OnUnlocked += EnqueueLore;
+        SceneManager.sceneLoaded += OnSceneLoaded;
     }
 
     void OnDestroy()
@@ -73,6 +81,17 @@ public class AchievementToast : MonoBehaviour
         if (instance != this) return;
         AchievementStore.OnUnlocked -= Enqueue;
         LoreRules.OnUnlocked -= EnqueueLore;
+        SceneManager.sceneLoaded -= OnSceneLoaded;
+    }
+
+    // 보류 씬(엔딩 크레딧)에서 쌓인 알림을 다음 씬(메인)에서 재생
+    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        if (IsHeld || playing || queue.Count == 0) return;
+        DOVirtual.DelayedCall(releaseDelay, () =>
+        {
+            if (!playing && !IsHeld) PlayNext();
+        }, true).SetLink(gameObject);
     }
 
     // 아이콘이 박스 왼쪽으로 튀어나와 있어서 넉넉히 화면 밖으로
@@ -88,7 +107,7 @@ public class AchievementToast : MonoBehaviour
     public void EnqueueText(string text, Sprite sprite)
     {
         queue.Enqueue((text, sprite));
-        if (!playing) PlayNext();
+        if (!playing && !IsHeld) PlayNext();
     }
 
     private void EnqueueLore(string trigger, IReadOnlyList<LoreRules.Change> changes)
@@ -119,7 +138,7 @@ public class AchievementToast : MonoBehaviour
 
     private void PlayNext()
     {
-        if (queue.Count == 0) { playing = false; return; }
+        if (queue.Count == 0 || IsHeld) { playing = false; return; }
         playing = true;
 
         var (text, sprite) = queue.Dequeue();

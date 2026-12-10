@@ -96,7 +96,7 @@ public class GameTimer : MonoBehaviour
         if (!stageStartSaid)
         {
             stageStartSaid = true;
-            EmilAlert.instance?.Say(EmilAlertType.StageStart);
+            EmilAlert.instance?.SayStageStart();
         }
         running = true;
     }

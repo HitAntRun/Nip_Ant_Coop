@@ -1,3 +1,4 @@
+using System.Collections;
 using System.Collections.Generic;
 using DG.Tweening;
 using TMPro;
@@ -30,6 +31,7 @@ public class EmilAlert : MonoBehaviour
     [Header("Triggers")]
     [SerializeField] private float longSearchTime = 15f;   // 이 시간 동안 못 찾으면 LongSearch
     [SerializeField] private int wrongStreakCount = 3;     // 연속 잘못 신고 횟수
+    [SerializeField] private float stageStartDelay = 0.3f; // 확대 설명이 있었을 때 확대가 풀리는 연출을 기다릴 시간
 
     private readonly Queue<(string text, Sprite face, float hold)> queue = new Queue<(string, Sprite, float)>();
     private readonly Dictionary<EmilAlertType, float> lastTime = new Dictionary<EmilAlertType, float>();
@@ -62,6 +64,28 @@ public class EmilAlert : MonoBehaviour
             lastFoundElapsed = timer.Elapsed;   // 계속 못 찾으면 다시 longSearchTime 뒤에
             Say(EmilAlertType.LongSearch);
         }
+    }
+
+    // 스테이지 시작 대사: stage intro(확대 설명)가 끝난 뒤에 띄움 (GameTimer.Begin에서 호출)
+    public void SayStageStart() => StartCoroutine(StageStartRoutine());
+
+    private IEnumerator StageStartRoutine()
+    {
+        var tc = TutorialController.instance;
+        bool hadIntro = false;
+
+        // TutorialController가 꺼질 때까지 대기
+        // (intro 없는 스테이지는 1프레임 뒤, Stage2_1은 확대가 풀린 뒤에 꺼짐)
+        while (tc != null && tc.enabled)
+        {
+            if (tc.IsBlocking) hadIntro = true;
+            yield return null;
+        }
+
+        if (hadIntro && stageStartDelay > 0f)
+            yield return new WaitForSeconds(stageStartDelay);
+
+        Say(EmilAlertType.StageStart);
     }
 
     // AntCounter.AddFound에서 호출
