@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using DG.Tweening;
 using TMPro;
 using UnityEngine;
 using UnityEngine.Localization;
@@ -26,6 +27,15 @@ public class MainMenu : MonoBehaviour
     [SerializeField] private GameObject confirmRoot;
     [SerializeField] private PanelPopup confirmPopup;
 
+    [Header("Backdrop")]
+    [SerializeField] private RectTransform menuBackdrop;
+    [SerializeField] private float settingsBackdropWidth = 1500f;
+    [SerializeField] private float backdropTweenTime = 0.25f;
+    private float defaultBackdropWidth = -1f;
+
+    [Header("Title")]
+    [SerializeField] private GameObject titleImage;
+
     public bool IsPlayOpen => playPanel != null && playPanel.activeSelf;
 
     private bool HasProgress => SaveManager.HasSave && GameFlow.LastStoryStage != startStage;
@@ -33,6 +43,16 @@ public class MainMenu : MonoBehaviour
     private void Start()
     {
         Time.timeScale = 1f;
+
+        if (menuBackdrop == null)
+        {
+            var go = GameObject.Find("MenuBackdrop");
+            if (go != null) menuBackdrop = go.transform as RectTransform;
+        }
+        if (menuBackdrop != null) defaultBackdropWidth = menuBackdrop.sizeDelta.x;
+
+        if (titleImage == null) titleImage = GameObject.Find("TitleImage");
+
         ShowMain();
     }
     
@@ -63,6 +83,23 @@ public class MainMenu : MonoBehaviour
         if (mainPanel != null) mainPanel.SetActive(mainPanel == target);
         if (playPanel != null) playPanel.SetActive(playPanel == target);
         if(settingsPanel != null) settingsPanel.SetActive(settingsPanel == target);
+        bool settingsOpen = settingsPanel != null && settingsPanel == target;
+        UpdateBackdrop(settingsOpen);
+        if (titleImage != null) titleImage.SetActive(!settingsOpen);
+    }
+
+    private void UpdateBackdrop(bool wide)
+    {
+        if (menuBackdrop == null || defaultBackdropWidth < 0f) return;
+
+        float target = wide ? settingsBackdropWidth : defaultBackdropWidth;
+        menuBackdrop.DOKill();
+        DOTween.To(() => menuBackdrop.sizeDelta.x,
+                   x => menuBackdrop.sizeDelta = new Vector2(x, menuBackdrop.sizeDelta.y),
+                   target, backdropTweenTime)
+               .SetTarget(menuBackdrop)
+               .SetEase(Ease.OutQuad)
+               .SetUpdate(true);
     }
 
     public void ShowMain()
