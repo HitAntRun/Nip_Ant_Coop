@@ -15,6 +15,7 @@ public class MainMenu : MonoBehaviour
     [SerializeField] private GameObject settingsPanel;
     [SerializeField] private GameObject confirmPanel;
     [SerializeField] private GameObject achievementPanel;
+    [SerializeField] private GameObject lorePanel;
     
     [Header("Play Panel")]
     [SerializeField] private GameObject continueButton;
@@ -32,6 +33,7 @@ public class MainMenu : MonoBehaviour
     [SerializeField] private RectTransform menuBackdrop;
     [SerializeField] private float settingsBackdropWidth = 1500f;
     [SerializeField] private float achievementBackdropWidth = 2000f;
+    [SerializeField] private float loreBackdropWidth = 2000f;
     [SerializeField] private float backdropTweenTime = 0.25f;
     private float defaultBackdropWidth = -1f;
 
@@ -71,6 +73,7 @@ public class MainMenu : MonoBehaviour
         if (playPanel != null && playPanel.activeSelf)     { ShowMain(); return; }
         if (settingsPanel != null && settingsPanel.activeSelf) { ShowMain(); return; }
         if (achievementPanel != null && achievementPanel.activeSelf) { ShowMain(); return; }
+        if (lorePanel != null && lorePanel.activeSelf) { ShowMain(); return; }
     }
     
     void OnEnable()  { LocalizationSettings.SelectedLocaleChanged += OnLocaleChanged; }
@@ -87,15 +90,18 @@ public class MainMenu : MonoBehaviour
         if (playPanel != null) playPanel.SetActive(playPanel == target);
         if(settingsPanel != null) settingsPanel.SetActive(settingsPanel == target);
         if (achievementPanel != null) achievementPanel.SetActive(achievementPanel == target);
+        if (lorePanel != null) lorePanel.SetActive(lorePanel == target);
 
         bool settingsOpen    = settingsPanel != null && settingsPanel == target;
         bool achievementOpen = achievementPanel != null && achievementPanel == target;
+        bool loreOpen        = lorePanel != null && lorePanel == target;
 
         float width = settingsOpen    ? settingsBackdropWidth
                     : achievementOpen ? achievementBackdropWidth
+                    : loreOpen        ? loreBackdropWidth
                     : defaultBackdropWidth;
         UpdateBackdrop(width);
-        if (titleImage != null) titleImage.SetActive(!(settingsOpen || achievementOpen));
+        if (titleImage != null) titleImage.SetActive(!(settingsOpen || achievementOpen || loreOpen));
     }
 
     private void UpdateBackdrop(float target)
@@ -130,6 +136,11 @@ public class MainMenu : MonoBehaviour
     public void ShowAchievements()
     {
         ShowOnly(achievementPanel);
+    }
+
+    public void ShowLore()
+    {
+        ShowOnly(lorePanel);
     }
     
     public void RefreshPlayPanel()
