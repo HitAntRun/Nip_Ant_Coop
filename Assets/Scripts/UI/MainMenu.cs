@@ -14,6 +14,7 @@ public class MainMenu : MonoBehaviour
     [SerializeField] private GameObject playPanel;
     [SerializeField] private GameObject settingsPanel;
     [SerializeField] private GameObject confirmPanel;
+    [SerializeField] private GameObject achievementPanel;
     
     [Header("Play Panel")]
     [SerializeField] private GameObject continueButton;
@@ -30,6 +31,7 @@ public class MainMenu : MonoBehaviour
     [Header("Backdrop")]
     [SerializeField] private RectTransform menuBackdrop;
     [SerializeField] private float settingsBackdropWidth = 1500f;
+    [SerializeField] private float achievementBackdropWidth = 2000f;
     [SerializeField] private float backdropTweenTime = 0.25f;
     private float defaultBackdropWidth = -1f;
 
@@ -68,6 +70,7 @@ public class MainMenu : MonoBehaviour
 
         if (playPanel != null && playPanel.activeSelf)     { ShowMain(); return; }
         if (settingsPanel != null && settingsPanel.activeSelf) { ShowMain(); return; }
+        if (achievementPanel != null && achievementPanel.activeSelf) { ShowMain(); return; }
     }
     
     void OnEnable()  { LocalizationSettings.SelectedLocaleChanged += OnLocaleChanged; }
@@ -83,16 +86,22 @@ public class MainMenu : MonoBehaviour
         if (mainPanel != null) mainPanel.SetActive(mainPanel == target);
         if (playPanel != null) playPanel.SetActive(playPanel == target);
         if(settingsPanel != null) settingsPanel.SetActive(settingsPanel == target);
-        bool settingsOpen = settingsPanel != null && settingsPanel == target;
-        UpdateBackdrop(settingsOpen);
-        if (titleImage != null) titleImage.SetActive(!settingsOpen);
+        if (achievementPanel != null) achievementPanel.SetActive(achievementPanel == target);
+
+        bool settingsOpen    = settingsPanel != null && settingsPanel == target;
+        bool achievementOpen = achievementPanel != null && achievementPanel == target;
+
+        float width = settingsOpen    ? settingsBackdropWidth
+                    : achievementOpen ? achievementBackdropWidth
+                    : defaultBackdropWidth;
+        UpdateBackdrop(width);
+        if (titleImage != null) titleImage.SetActive(!(settingsOpen || achievementOpen));
     }
 
-    private void UpdateBackdrop(bool wide)
+    private void UpdateBackdrop(float target)
     {
         if (menuBackdrop == null || defaultBackdropWidth < 0f) return;
 
-        float target = wide ? settingsBackdropWidth : defaultBackdropWidth;
         menuBackdrop.DOKill();
         DOTween.To(() => menuBackdrop.sizeDelta.x,
                    x => menuBackdrop.sizeDelta = new Vector2(x, menuBackdrop.sizeDelta.y),
@@ -116,6 +125,11 @@ public class MainMenu : MonoBehaviour
     public void ShowSettings()
     {
         ShowOnly(settingsPanel);
+    }
+
+    public void ShowAchievements()
+    {
+        ShowOnly(achievementPanel);
     }
     
     public void RefreshPlayPanel()

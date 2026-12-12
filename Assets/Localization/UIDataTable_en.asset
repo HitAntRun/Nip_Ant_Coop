@@ -1096,6 +1096,210 @@ MonoBehaviour:
     m_Localized: On
     m_Metadata:
       m_Items: []
+  - m_Id: 31529309825916929
+    m_Localized: "{0:D2} / {1:D2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916930
+    m_Localized: "A Thrilling First Report"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916931
+    m_Localized: "Report your first termite"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916932
+    m_Localized: "Easy, right?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916933
+    m_Localized: "Oops!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916934
+    m_Localized: "Click a black ant"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916935
+    m_Localized: "No false reports\u2026 please!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916936
+    m_Localized: "Level Up!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916937
+    m_Localized: "Earn your first new title"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916938
+    m_Localized: "Getting the hang of it!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916939
+    m_Localized: "Perfectionist"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916940
+    m_Localized: "Find every termite in a stage without a single mistake"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916941
+    m_Localized: "It doesn\u2019t get more perfect than this!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916942
+    m_Localized: "Paranoid"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916943
+    m_Localized: "Earn the \u2018Paranoid\u2019 title"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916944
+    m_Localized: "Maybe being this suspicious isn\u2019t so great\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916945
+    m_Localized: "The Watch Begins"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916946
+    m_Localized: "Clear Chapter 1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916947
+    m_Localized: "Well begun is half done"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916948
+    m_Localized: "The End?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916949
+    m_Localized: "Clear an ending"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916950
+    m_Localized: "What if this isn\u2019t the end\u2026?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916951
+    m_Localized: "End of the End"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916952
+    m_Localized: "Clear every ending"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916953
+    m_Localized: "What would you do\u2026?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916954
+    m_Localized: "Cheetah"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916955
+    m_Localized: "From Chapter 3 on, find every termite with over half the time left"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916956
+    m_Localized: "Could anyone be faster?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916957
+    m_Localized: "Report King"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916958
+    m_Localized: "Earn the \u2018Report King\u2019 title"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916959
+    m_Localized: "I am the king!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916960
+    m_Localized: "Close Call"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916961
+    m_Localized: "Find every termite with 15 seconds or less left"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916962
+    m_Localized: "What a thrill"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916963
+    m_Localized: "Nobody Was There"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916964
+    m_Localized: "Let time run out without reporting a single termite"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916965
+    m_Localized: "Didn\u2019t see them, or didn\u2019t look?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916966
+    m_Localized: "Endlessly Curious"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916967
+    m_Localized: "Interact with an object for the first time"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916968
+    m_Localized: "You have to poke at everything, right?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916969
+    m_Localized: "Slayer"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916970
+    m_Localized: "Hit 10 or more termites in Chapter 5"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916971
+    m_Localized: "I was only\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916972
+    m_Localized: "Quick Eye"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916973
+    m_Localized: "Re-find a relocated termite within 10 seconds"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916974
+    m_Localized: "I\u2019m faster!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916975
+    m_Localized: "All Clear"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916976
+    m_Localized: "Unlock every achievement"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916977
+    m_Localized: "Master of all"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916978
+    m_Localized: "???"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916979
+    m_Localized: "New Achievement : {0}"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

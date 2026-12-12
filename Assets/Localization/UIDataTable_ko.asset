@@ -1207,6 +1207,210 @@ MonoBehaviour:
     m_Localized: "\uCF2C"
     m_Metadata:
       m_Items: []
+  - m_Id: 31529309825916929
+    m_Localized: "{0:D2} / {1:D2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916930
+    m_Localized: "\uc124\ub808\ub294 \uccab \uc2e0\uace0"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916931
+    m_Localized: "\ud770\uac1c\ubbf8 \uccab \uc2e0\uace0 \uc2dc \ub2ec\uc131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916932
+    m_Localized: "\uc26c\uc6b4\ub370?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916933
+    m_Localized: "\uc2e4\uc218!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916934
+    m_Localized: "\uac80\uc740 \uac1c\ubbf8 \ud074\ub9ad\uc2dc \ub2ec\uc131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916935
+    m_Localized: "\ud5c8\uc704 \uc2e0\uace0\ub294\u2026 \uc548\ub3fc!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916936
+    m_Localized: "\ub808\ubca8\uc5c5!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916937
+    m_Localized: "\uccab \uce6d\ud638 \ubcc0\uacbd\uc2dc \ub2ec\uc131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916938
+    m_Localized: "\ub290\ub08c \uc54c\uc558\uc5b4!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916939
+    m_Localized: "\uc644\ubcbd\uc8fc\uc758\uc790"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916940
+    m_Localized: "\ud55c \uc2a4\ud14c\uc774\uc9c0\uc5d0\uc11c \ud770\uac1c\ubbf8\ub97c \uc2e4\uc218 \uc5c6\uc774 \ubaa8\ub450 \ubc1c\uacac"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916941
+    m_Localized: "\uc774\ubcf4\ub2e4 \uc644\ubcbd\ud560\uc218\ub294 \uc5c6\uc5b4!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916942
+    m_Localized: "\uc758\uc2ec\ubcd1\uc790"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916943
+    m_Localized: "\u2018\uc758\uc2ec\ubcd1\uc790\u2019 \uce6d\ud638 \ud68d\ub4dd"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916944
+    m_Localized: "\uc758\uc2ec\uc774 \ub108\ubb34 \ub9ce\uc740 \uac83\ub3c4 \uc88b\uc9c0 \uc54a\uc740 \ub4ef\ud558\ub2e4\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916945
+    m_Localized: "\uac10\uc2dc\uc758 \uc2dc\uc791"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916946
+    m_Localized: "\ucc55\ud130 1 \ud074\ub9ac\uc5b4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916947
+    m_Localized: "\uc2dc\uc791\uc774 \ubc18\uc774\ub2e4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916948
+    m_Localized: "The End?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916949
+    m_Localized: "\uc5d4\ub529 \ud558\ub098 \ud074\ub9ac\uc5b4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916950
+    m_Localized: "\uc774\uac8c \ub05d\uc774 \uc544\ub2c8\ub77c\uba74\u2026?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916951
+    m_Localized: "\ub05d\uc758 \ub05d"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916952
+    m_Localized: "\ubaa8\ub4e0 \uc5d4\ub529 \ud074\ub9ac\uc5b4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916953
+    m_Localized: "\ub2f9\uc2e0\uc774\ub77c\uba74\u2026?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916954
+    m_Localized: "\uce58\ud0c0"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916955
+    m_Localized: "\ucc55\ud130 3\uc774\uc0c1\uc5d0\uc11c \uc2dc\uac04 \uc808\ubc18 \uc774\uc0c1 \ub0a8\uae30\uace0 \ud770\uac1c\ubbf8 \uc804\ubd80 \ubc1c\uacac"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916956
+    m_Localized: "\uc774\uac83\ubcf4\ub2e4 \ube60\ub97c \uc218 \uc788\uc744\uae4c?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916957
+    m_Localized: "\uc2e0\uace0\uc655"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916958
+    m_Localized: "\uce6d\ud638 \u2018\uc2e0\uace0\uc655\u2019 \uc5bb\uae30"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916959
+    m_Localized: "\ub0b4\uac00 \ubc14\ub85c \uc655!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916960
+    m_Localized: "\uc704\uae30\uc77c\ubc1c"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916961
+    m_Localized: "\ub0a8\uc740 \uc2dc\uac04 15\ucd08 \uc774\ub0b4\uc5d0 \ud770\uac1c\ubbf8 \uc804\ubd80 \ubc1c\uacac"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916962
+    m_Localized: "\uc2a4\ub9b4\uc774 \ub118\uce5c\ub2e4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916963
+    m_Localized: "\uc544\ubb34\ub3c4 \uc5c6\uc5c8\ub2e4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916964
+    m_Localized: "\ud770\uac1c\ubbf8\ub97c \ud558\ub098\ub3c4 \uc2e0\uace0\ud558\uc9c0 \uc54a\uace0 \uc2dc\uac04 \uc885\ub8cc"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916965
+    m_Localized: "\ubabb \ubcf8 \uac78\uae4c, \uc548 \ubcf8 \uac78\uae4c."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916966
+    m_Localized: "\ud638\uae30\uc2ec \ub300\ub9c8\uc655"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916967
+    m_Localized: "\ubb3c\uccb4\uc640 \uccab \uc0c1\ud638\uc791\uc6a9 \uc2dc \ub2ec\uc131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916968
+    m_Localized: "\ubb50\ub4e0 \uac74\ub4dc\ub824 \ubd10\uc57c \ud558\uc9c0 \uc54a\uaca0\uc5b4?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916969
+    m_Localized: "\ud559\uc0b4\uc790"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916970
+    m_Localized: "\ucc55\ud130 5\uc5d0\uc11c \ud770\uac1c\ubbf8 10\ub9c8\ub9ac \uc774\uc0c1 \uba85\uc911"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916971
+    m_Localized: "\ub098\ub294 \ub2e8\uc9c0\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916972
+    m_Localized: "\uc7ac\ube60\ub978 \ub208"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916973
+    m_Localized: "\uc704\uce58 \ubcc0\uacbd\ud55c \ud770\uac1c\ubbf8 10\ucd08\uc548\uc5d0 \uc7ac\ubc1c\uacac"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916974
+    m_Localized: "\ub0b4\uac00 \ub354 \ube68\ub77c!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916975
+    m_Localized: "All Clear"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916976
+    m_Localized: "\ubaa8\ub4e0 \uc5c5\uc801 \ub2ec\uc131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916977
+    m_Localized: "\ubaa8\ub4e0 \uac78 \ud1b5\ub2ec\ud55c\uc790"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916978
+    m_Localized: "???"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31529309825916979
+    m_Localized: "\uc0c8 \uc5c5\uc801 : {0}"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

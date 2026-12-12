@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -9,6 +10,11 @@ public class AchievementTab : MonoBehaviour
     [SerializeField] private Transform content;
     [SerializeField] private ScrollRect scroll;
 
+    [Header("Progress (비우면 무시)")]
+    [SerializeField] private TMP_Text progressText;
+    [SerializeField] private string progressKey = "ach_progress";
+    [SerializeField] private string progressFallback = "{0:D2} / {1:D2}";
+
     private readonly List<AchievementSlot> slots = new();
 
     void OnEnable()                       // Menu3 클릭 → MenuTab이 SetActive(true)
@@ -16,8 +22,17 @@ public class AchievementTab : MonoBehaviour
         while (slots.Count < table.items.Length)
             slots.Add(Instantiate(slotPrefab, content));
 
+        int got = 0;
         for (int i = 0; i < table.items.Length; i++)
-            slots[i].Bind(table.items[i], AchievementStore.IsUnlocked(table.items[i].id));
+        {
+            bool on = AchievementStore.IsUnlocked(table.items[i].id);
+            if (on) got++;
+            slots[i].Bind(table.items[i], on);
+        }
+
+        if (progressText != null)
+            progressText.text = string.Format(
+                Loc.Get(Loc.UI, progressKey, progressFallback), got, table.items.Length);
 
         Canvas.ForceUpdateCanvases();
         scroll.verticalNormalizedPosition = 1f;     // 항상 맨 위부터
