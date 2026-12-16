@@ -186,7 +186,6 @@ public class InputManager : MonoBehaviour
 
         Ray ray = cam.ScreenPointToRay(mouse);
         var hits = Physics.RaycastAll(ray, 2000f, clickMask);
-        if (hits.Length == 0) return;
         System.Array.Sort(hits, (a, b) => a.distance.CompareTo(b.distance));
 
         for (int i = 0; i < hits.Length; i++)
@@ -208,6 +207,30 @@ public class InputManager : MonoBehaviour
             }
             AchievementRules.OnObjectInteract();
             box.Toggle();
+            return;
+        }
+
+        TryClickProp(cam);
+    }
+
+    void TryClickProp(Camera cam)
+    {
+        Vector2 aim = Input.mousePosition;
+        if (_magnifier != null) _magnifier.GetJudgeCircle(out aim, out _);
+
+        Ray ray = cam.ScreenPointToRay(aim);
+        var hits = Physics.RaycastAll(ray, 2000f, clickMask);
+        System.Array.Sort(hits, (a, b) => a.distance.CompareTo(b.distance));
+
+        foreach (var h in hits)
+        {
+            var prop = h.collider.GetComponentInParent<EmilProp>();
+            if (prop == null) continue;
+
+            if (_magnifier != null && Physics.Raycast(ray, h.distance - 0.3f,
+                    _magnifier.floorLayer, QueryTriggerInteraction.Ignore)) return;
+
+            EmilAlert.instance?.SayProp(prop.Type);
             return;
         }
     }

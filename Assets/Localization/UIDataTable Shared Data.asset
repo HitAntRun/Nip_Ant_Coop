@@ -1039,6 +1039,30 @@ MonoBehaviour:
     m_Key: ach_toast_format
     m_Metadata:
       m_Items: []
+  - m_Id: 33399920248479744
+    m_Key: emil_prop_bottle_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33399920248479745
+    m_Key: emil_prop_dropping_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33399920248479746
+    m_Key: emil_prop_snack_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33399920248479747
+    m_Key: emil_prop_carcass_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33399920248479748
+    m_Key: emil_prop_carcass_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33399920248479749
+    m_Key: emil_prop_carcass_2
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

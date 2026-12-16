@@ -1411,6 +1411,30 @@ MonoBehaviour:
     m_Localized: "\uc0c8 \uc5c5\uc801 : {0}"
     m_Metadata:
       m_Items: []
+  - m_Id: 33399920248479744
+    m_Localized: "\ubb3c\uc740 \uc5c6\ub294 \uac83 \uac19\uc544..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33399920248479745
+    m_Localized: "\uc73d... \ub0c4\uc0c8\uac00 \uc9c0\ub3c5\ud574.."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33399920248479746
+    m_Localized: "\ub9db\uc788\uc5b4\ubcf4\uc774\ub294 \uac78?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33399920248479747
+    m_Localized: "\uc18c\ub984\ub07c\uccd0..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33399920248479748
+    m_Localized: "\uc5b4\uca4c\ub2e4\uac00 \uc774\ub807\uac8c..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33399920248479749
+    m_Localized: "\ub290\ub08c\uc774 \uc88b\uc9c0 \uc54a\uc544..."
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

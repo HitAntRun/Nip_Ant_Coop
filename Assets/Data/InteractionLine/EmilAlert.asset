@@ -136,3 +136,43 @@ MonoBehaviour:
     cooldown: 3
     stageId: Stage5_2
     hold: 3
+  - type: 6
+    keys:
+    - emil_prop_bottle_0
+    fallbacks:
+    - "\uBB3C\uC740 \uC5C6\uB294 \uAC83 \uAC19\uC544..."
+    face: {fileID: 21300000, guid: 1f0c9466aadb74c6d84ebf5297a8ab06, type: 3}
+    cooldown: 3
+    stageId: 
+    hold: 0
+  - type: 7
+    keys:
+    - emil_prop_dropping_0
+    fallbacks:
+    - "\uC73D... \uB0C4\uC0C8\uAC00 \uC9C0\uB3C5\uD574.."
+    face: {fileID: 21300000, guid: e1187f35adba34e39ab1561dc9224329, type: 3}
+    cooldown: 3
+    stageId: 
+    hold: 0
+  - type: 8
+    keys:
+    - emil_prop_snack_0
+    fallbacks:
+    - "\uB9DB\uC788\uC5B4\uBCF4\uC774\uB294 \uAC78?"
+    face: {fileID: 21300000, guid: 1f0c9466aadb74c6d84ebf5297a8ab06, type: 3}
+    cooldown: 3
+    stageId: 
+    hold: 0
+  - type: 9
+    keys:
+    - emil_prop_carcass_0
+    - emil_prop_carcass_1
+    - emil_prop_carcass_2
+    fallbacks:
+    - "\uC18C\uB984\uB07C\uCCD0..."
+    - "\uC5B4\uCA4C\uB2E4\uAC00 \uC774\uB807\uAC8C..."
+    - "\uB290\uB08C\uC774 \uC88B\uC9C0 \uC54A\uC544..."
+    face: {fileID: 21300000, guid: 5e0973564085b4bc69d4d58d3781e3d2, type: 3}
+    cooldown: 3
+    stageId: 
+    hold: 0

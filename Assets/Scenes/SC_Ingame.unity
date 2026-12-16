@@ -3225,6 +3225,7 @@ MonoBehaviour:
     image: {fileID: 21300000, guid: 4be047c3ac44d4187ba969dfaf6bccd0, type: 3}
     focusContainerId: 
     focusEndDelay: 0.6
+  stageIntroMinTime: 1.5
 --- !u!114 &335378076
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12984,6 +12985,7 @@ MonoBehaviour:
   sfxId: 
   longSearchTime: 15
   wrongStreakCount: 3
+  stageStartDelay: 0.3
 --- !u!1 &2098118192
 GameObject:
   m_ObjectHideFlags: 0

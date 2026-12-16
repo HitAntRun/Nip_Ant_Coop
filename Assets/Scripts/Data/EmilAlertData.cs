@@ -1,7 +1,11 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-public enum EmilAlertType { TermiteEscaped, TimeLow, LastOne, WrongStreak, LongSearch, StageStart }
+public enum EmilAlertType
+{
+    TermiteEscaped, TimeLow, LastOne, WrongStreak, LongSearch, StageStart,
+    PropBottle, PropDropping, PropSnack, PropCarcass
+}
 
 [CreateAssetMenu(fileName = "EmilAlertData", menuName = "Termite/Emil Alert Data")]
 public class EmilAlertData : ScriptableObject

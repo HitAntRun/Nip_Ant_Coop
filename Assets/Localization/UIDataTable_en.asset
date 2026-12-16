@@ -1300,6 +1300,30 @@ MonoBehaviour:
     m_Localized: "New Achievement : {0}"
     m_Metadata:
       m_Items: []
+  - m_Id: 33399920248479744
+    m_Localized: "Looks like there's no water in it..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33399920248479745
+    m_Localized: "Ugh... it reeks..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33399920248479746
+    m_Localized: "That looks pretty tasty!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33399920248479747
+    m_Localized: "This gives me chills..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33399920248479748
+    m_Localized: "How did it come to this..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33399920248479749
+    m_Localized: "I have a bad feeling about this..."
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

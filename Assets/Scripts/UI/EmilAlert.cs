@@ -38,6 +38,7 @@ public class EmilAlert : MonoBehaviour
     private Vector2 shownPos;
     private Sequence seq;
     private bool playing;
+    private bool playingProp;
     private float lastFoundElapsed;   // GameTimer.Elapsed 기준 (인트로·일시정지 중엔 안 늘어남)
     private int wrongStreak;
 
@@ -111,20 +112,39 @@ public class EmilAlert : MonoBehaviour
 
     public void Say(EmilAlertType type)
     {
-        if (IsBlocked || data == null) return;
+        if (!TryPick(type, out var line)) return;
+        queue.Enqueue(line);
+        while (queue.Count > maxQueue) queue.Dequeue();   // 밀리면 오래된 것부터 버림
+
+        if (playingProp) { seq?.Kill(); playing = false; }
+        if (!playing) PlayNext();
+    }
+
+    public void SayProp(EmilAlertType type)
+    {
+        if (playing && !playingProp) return;
+        if (!TryPick(type, out var line)) return;
+
+        seq?.Kill();
+        playingProp = true;
+        Play(line);
+    }
+
+    private bool TryPick(EmilAlertType type, out (string text, Sprite face, float hold) line)
+    {
+        line = default;
+        if (IsBlocked || data == null) return false;
         var e = data.Find(type, GameFlow.CurrentStage);
-        if (e == null || e.keys.Count == 0) return;
+        if (e == null || e.keys.Count == 0) return false;
 
         // 같은 종류가 cooldown 안에 또 오면 무시 (도망 연속 클릭 등)
-        if (lastTime.TryGetValue(type, out float t) && Time.time - t < e.cooldown) return;
+        if (lastTime.TryGetValue(type, out float t) && Time.time - t < e.cooldown) return false;
         lastTime[type] = Time.time;
 
         int i = Random.Range(0, e.keys.Count);
         string fb = i < e.fallbacks.Count ? e.fallbacks[i] : "";
-        queue.Enqueue((Loc.Get(Loc.UI, e.keys[i], fb), e.face, e.hold > 0f ? e.hold : holdTime));
-        while (queue.Count > maxQueue) queue.Dequeue();   // 밀리면 오래된 것부터 버림
-
-        if (!playing) PlayNext();
+        line = (Loc.Get(Loc.UI, e.keys[i], fb), e.face, e.hold > 0f ? e.hold : holdTime);
+        return true;
     }
 
     // 스테이지 종료 시 호출: 종료 대사와 겹치지 않게
@@ -133,6 +153,7 @@ public class EmilAlert : MonoBehaviour
         queue.Clear();
         seq?.Kill();
         playing = false;
+        playingProp = false;
         HideImmediate();
     }
 
@@ -147,10 +168,16 @@ public class EmilAlert : MonoBehaviour
 
     private void PlayNext()
     {
+        playingProp = false;
         if (queue.Count == 0 || IsBlocked) { playing = false; return; }
+        Play(queue.Dequeue());
+    }
+
+    private void Play((string text, Sprite face, float hold) line)
+    {
         playing = true;
 
-        var (text, sprite, hold) = queue.Dequeue();
+        var (text, sprite, hold) = line;
         if (face != null) { face.sprite = sprite; face.enabled = sprite != null; }
         label.text = text;
         label.maxVisibleCharacters = 0;
