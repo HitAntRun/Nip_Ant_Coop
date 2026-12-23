@@ -659,7 +659,7 @@
       "locKey": "CH5_3_17",
       "speaker": "선생 개미",
       "text": "그러면 에밀은 검은개미마을의 진짜 영웅이 될 거예요.",
-      "portrait": "Emil-portrait",
+      "portrait": "Teacher-portrait",
       "portraitBrightness": 1.0,
       "next": "n_d51aea5f",
       "jumpTo": null,
