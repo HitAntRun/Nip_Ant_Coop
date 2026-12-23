@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d613020f87e745f48ebd0f798b0b175b, type: 3}
+  m_Name: VP_WhiteOle
+  m_EditorClassIdentifier: 
+  speakerKeys: []
+  portraits:
+  - Ole-portrait
+  syllables:
+  - {fileID: 8300000, guid: ce12f1bcaff740f2b47e32dc949d9d44, type: 3}
+  - {fileID: 8300000, guid: 7fc7159537654e898c91964c7f26acb8, type: 3}
+  - {fileID: 8300000, guid: 0fd1049ed03a4f578592a653c11a0764, type: 3}
+  - {fileID: 8300000, guid: 96036a51886f41e2bbf140cebb7504a9, type: 3}
+  - {fileID: 8300000, guid: 2bf7023c8834402a96b36f1832545f7f, type: 3}
+  - {fileID: 8300000, guid: f425229e99394c95aba88bbc93be1570, type: 3}
+  - {fileID: 8300000, guid: 0cac7ae08df84f92a76722dc2ca314f2, type: 3}
+  - {fileID: 8300000, guid: 6a0cefdf499a40d1962686d0dfe3d117, type: 3}
+  - {fileID: 8300000, guid: c94fe5057cae4034aea6a9e39ae12120, type: 3}
+  - {fileID: 8300000, guid: c84f368f6fe74be981e73088b0248d83, type: 3}
+  - {fileID: 8300000, guid: 18dd839a88d842dfb02a7b111f1eb441, type: 3}
+  - {fileID: 8300000, guid: 3dbe9428343b4424a290289d4f54e03f, type: 3}
+  - {fileID: 8300000, guid: a5dba945e3f341a99b4568f96b3d0d5f, type: 3}
+  - {fileID: 8300000, guid: 7a21b3107ba2434994dace6bb6a4e807, type: 3}
+  - {fileID: 8300000, guid: 5e9940c4be16436591e9374f692c24c4, type: 3}
+  - {fileID: 8300000, guid: a20ce228a1f64aa2ab7abc764ef7a4ad, type: 3}
+  volume: 0.6
+  basePitch: 1
+  pitchJitter: 0.03
+  everyNChars: 1

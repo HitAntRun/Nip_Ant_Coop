@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d613020f87e745f48ebd0f798b0b175b, type: 3}
+  m_Name: VP_SoldierChief
+  m_EditorClassIdentifier: 
+  speakerKeys:
+  - char_soldier_chief
+  portraits: []
+  syllables:
+  - {fileID: 8300000, guid: bdd2cdc048b24bfb9fb38c363ec89d4d, type: 3}
+  - {fileID: 8300000, guid: 0eda45c683404718abad7e92f287dab2, type: 3}
+  - {fileID: 8300000, guid: 2b054868b129426981c89c77f88878ca, type: 3}
+  - {fileID: 8300000, guid: 68cf72e7a12a4df9b1a7686adea434db, type: 3}
+  - {fileID: 8300000, guid: 460e3e83ebea4229b293a77619f6df8d, type: 3}
+  - {fileID: 8300000, guid: f83e6c883fde4c34a567928ba5121baa, type: 3}
+  - {fileID: 8300000, guid: de4fe4567b81498dbef99c3d0be8ddbe, type: 3}
+  - {fileID: 8300000, guid: e1db1abbc1254e4ab336738f54e62dd3, type: 3}
+  - {fileID: 8300000, guid: ee144a2d58bb473f8a7f3f7e56fcc8c7, type: 3}
+  - {fileID: 8300000, guid: 60874d87ea6f4bdcb2aeb0db6fbd3a8a, type: 3}
+  - {fileID: 8300000, guid: ed52ceff71774c05868482be11603614, type: 3}
+  - {fileID: 8300000, guid: 87304a70640948fc941853ef81b452e4, type: 3}
+  volume: 0.6
+  basePitch: 0.9
+  pitchJitter: 0.03
+  everyNChars: 2

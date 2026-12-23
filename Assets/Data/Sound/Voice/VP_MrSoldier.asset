@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d613020f87e745f48ebd0f798b0b175b, type: 3}
+  m_Name: VP_MrSoldier
+  m_EditorClassIdentifier: 
+  speakerKeys:
+  - char_aphid
+  portraits:
+  - mr-soldier-portrait
+  syllables:
+  - {fileID: 8300000, guid: 05fa0f985ec840caabf47a8f3154a80d, type: 3}
+  - {fileID: 8300000, guid: 56fb4a171e47482589fa27dfb83e055d, type: 3}
+  - {fileID: 8300000, guid: 288af78bf9ff4debba13f405dbf50fd2, type: 3}
+  - {fileID: 8300000, guid: 64ff6f6fc05f48e3a16c28f36fa3a6c2, type: 3}
+  - {fileID: 8300000, guid: ab40f0f7ffc040fa801eeb2fd5ed874e, type: 3}
+  - {fileID: 8300000, guid: 978d18fd63d3458ca38bcdee280a8f26, type: 3}
+  - {fileID: 8300000, guid: 953c20cfd51b4138bb89cca8eedad347, type: 3}
+  - {fileID: 8300000, guid: 0a45466de2c2440b92e826dd81d5aee0, type: 3}
+  - {fileID: 8300000, guid: d4209825e1bc45eab128bcbec0899af4, type: 3}
+  - {fileID: 8300000, guid: a04f3633116743a6a4d006b5b420084c, type: 3}
+  - {fileID: 8300000, guid: a2c7211a769a44748a3427b7a3e05aae, type: 3}
+  - {fileID: 8300000, guid: efecc53f796d4b778203691e83200f82, type: 3}
+  - {fileID: 8300000, guid: 23baea2537f849e9842d0717b6a4be7c, type: 3}
+  - {fileID: 8300000, guid: 4fa53c6b4bd245cfaa773da98652cae0, type: 3}
+  - {fileID: 8300000, guid: c6f4291b5f604ff68ddfb0c1baf2d4d6, type: 3}
+  - {fileID: 8300000, guid: e6061447e90741ff80343aea69edcd36, type: 3}
+  - {fileID: 8300000, guid: 9165ac1cf34f48d78b69a5f1c63ed150, type: 3}
+  - {fileID: 8300000, guid: 1f38b485c00f495db18ff7c19a8428aa, type: 3}
+  - {fileID: 8300000, guid: 3a80407bc7054d6e8527aadb0089fd08, type: 3}
+  - {fileID: 8300000, guid: 59b84c930d774d1893d265114ef18dc9, type: 3}
+  - {fileID: 8300000, guid: 7b5b83c62d94473393a32ef0ef2f7588, type: 3}
+  volume: 0.6
+  basePitch: 1
+  pitchJitter: 0.02
+  everyNChars: 1

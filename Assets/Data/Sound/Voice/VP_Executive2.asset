@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d613020f87e745f48ebd0f798b0b175b, type: 3}
+  m_Name: VP_Executive2
+  m_EditorClassIdentifier: 
+  speakerKeys:
+  - char_official2
+  portraits:
+  - executive2-portrait
+  syllables:
+  - {fileID: 8300000, guid: 378c26fa9b694b89b18b851dab9e2a63, type: 3}
+  - {fileID: 8300000, guid: f5a61928673441b281063e2e7b48d846, type: 3}
+  - {fileID: 8300000, guid: c1ffa8515b854803a330a89e98445184, type: 3}
+  - {fileID: 8300000, guid: fa6cdabedc834522b71212ae01762e7d, type: 3}
+  - {fileID: 8300000, guid: 55198ff35ea9492b9c51d62c5a0a0904, type: 3}
+  - {fileID: 8300000, guid: 14e9344cf24141239c66b69690020427, type: 3}
+  - {fileID: 8300000, guid: 1de31aa42d5d4c32bca9dfedeb9b1a73, type: 3}
+  - {fileID: 8300000, guid: 4adfc5220ad8433ca3669c78731b7341, type: 3}
+  - {fileID: 8300000, guid: c299e35170f3491a8eca80b135918445, type: 3}
+  - {fileID: 8300000, guid: c5344a91ed0a402489e45b161caa611f, type: 3}
+  - {fileID: 8300000, guid: 267d1c57b2f244bd8b14d86c1fb69b1c, type: 3}
+  - {fileID: 8300000, guid: 82816da65eac4e05afa3ef1f2dd495b2, type: 3}
+  - {fileID: 8300000, guid: 5a1d36d9038345818940806695d69003, type: 3}
+  - {fileID: 8300000, guid: 4d5fd68a4ccd4c9bae0b6a4a706660a3, type: 3}
+  - {fileID: 8300000, guid: aeb8dd5a60464db0b39841951a841688, type: 3}
+  - {fileID: 8300000, guid: ea6bf595ae55475bbbdbb71ed39a8f5e, type: 3}
+  - {fileID: 8300000, guid: 3bdb66a6246e4a579830bcf5cbd3f313, type: 3}
+  volume: 0.6
+  basePitch: 1
+  pitchJitter: 0.03
+  everyNChars: 2

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d613020f87e745f48ebd0f798b0b175b, type: 3}
+  m_Name: VP_Teacher
+  m_EditorClassIdentifier: 
+  speakerKeys:
+  - char_teacher
+  portraits:
+  - Teacher-portrait
+  syllables:
+  - {fileID: 8300000, guid: 81e17ec1d6f44b49ba379d0375e03156, type: 3}
+  - {fileID: 8300000, guid: 2efec5f4360c42d89bef50f43aeb11e9, type: 3}
+  - {fileID: 8300000, guid: a8c4920a0864463197480f13da86df9f, type: 3}
+  - {fileID: 8300000, guid: abd8bdd857ca433d84412ac09656e8e7, type: 3}
+  - {fileID: 8300000, guid: 4fdf61da99d64827bb082a9a5afe5668, type: 3}
+  - {fileID: 8300000, guid: ea61551810984be4ada78dd0cd79c055, type: 3}
+  - {fileID: 8300000, guid: fb78425029bc48d3a4dc722fe573c9c6, type: 3}
+  - {fileID: 8300000, guid: f299e60859e84a7f851557ce804ce65e, type: 3}
+  - {fileID: 8300000, guid: dadadd9bf240411d9de2146f8c9be8af, type: 3}
+  - {fileID: 8300000, guid: e323233c78e743cc84e6e5c759eb039f, type: 3}
+  - {fileID: 8300000, guid: 94f64d104de0447ab3208e1e2a7f31a1, type: 3}
+  - {fileID: 8300000, guid: d4d41918fff74547a404fe6ec6364e84, type: 3}
+  - {fileID: 8300000, guid: b3c1eb4cb90343e386e81557168a0741, type: 3}
+  - {fileID: 8300000, guid: 2b0980b6b7164c77b46e0b892642e64a, type: 3}
+  - {fileID: 8300000, guid: 765fafb758e34f10982972f5e7a4be16, type: 3}
+  - {fileID: 8300000, guid: 7d5aac7993824bd296aa7046fa1382a3, type: 3}
+  volume: 0.6
+  basePitch: 1
+  pitchJitter: 0.02
+  everyNChars: 1

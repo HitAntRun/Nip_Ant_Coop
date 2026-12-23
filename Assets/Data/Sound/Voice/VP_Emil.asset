@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d613020f87e745f48ebd0f798b0b175b, type: 3}
+  m_Name: VP_Emil
+  m_EditorClassIdentifier: 
+  speakerKeys:
+  - char_emil
+  portraits:
+  - Emil-portrait
+  syllables:
+  - {fileID: 8300000, guid: 38153153c9a749ab92a6287bf1c929cd, type: 3}
+  - {fileID: 8300000, guid: 30612c8f8a7048f49c25e975105165af, type: 3}
+  - {fileID: 8300000, guid: 8b9c8bca9fbb4a1ab87a5a0ee3b68e49, type: 3}
+  - {fileID: 8300000, guid: c7cabecbf77c4e698462a0daed00fe52, type: 3}
+  - {fileID: 8300000, guid: 6bfdd6e252224bd49db407be492027d6, type: 3}
+  - {fileID: 8300000, guid: 2b23a92b4b65466aa2110b198384e215, type: 3}
+  - {fileID: 8300000, guid: 1546a78516754199a911d06a263a4878, type: 3}
+  - {fileID: 8300000, guid: 41d4b54f66fb4b4489c3ea3231430d4e, type: 3}
+  - {fileID: 8300000, guid: 04a5c25bfc054bf7b59fa15891321c77, type: 3}
+  - {fileID: 8300000, guid: 327f3fd2f6bb44c28d90fdfb7dadacf0, type: 3}
+  - {fileID: 8300000, guid: 8a14f219b39a4ce085c0e5157837a604, type: 3}
+  - {fileID: 8300000, guid: b22fd46ac69242bab18146028292be15, type: 3}
+  volume: 0.6
+  basePitch: 1
+  pitchJitter: 0.03
+  everyNChars: 1
