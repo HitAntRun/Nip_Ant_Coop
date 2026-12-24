@@ -36,6 +36,7 @@ public class DialogueNode
     public List<Choice> choices = new List<Choice>();
     public List<ActorState> actors = new List<ActorState>();
     public bool shake;
+    public bool noVoice;      // true면 이 대사는 보이스·타자음 없이 글자만 나옴
     public string bgm;
     public string sfx;
     public bool keepSfx;

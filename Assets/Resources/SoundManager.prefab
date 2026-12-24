@@ -58,4 +58,17 @@ MonoBehaviour:
   typingClip: {fileID: 8300000, guid: 05fdd3e9a686c441583fe42c0dc63ba0, type: 3}
   typingVolume: 0.3
   typingPitchJitter: 0.08
-  typingMinInterval: 0.055
+  typingMinInterval: 0.035
+  voiceProfiles:
+  - {fileID: 11400000, guid: 87265b8531e44873ba42c4e1235ec5bd, type: 2}
+  - {fileID: 11400000, guid: 188096cc51024ae894a95890f954d4c3, type: 2}
+  - {fileID: 11400000, guid: 9909946554c3478785f2abf8f30f5155, type: 2}
+  - {fileID: 11400000, guid: 5050360f2de2467d8b4e2e7e624afc23, type: 2}
+  - {fileID: 11400000, guid: a8fda1770c8c41d38a2050befbb9453a, type: 2}
+  - {fileID: 11400000, guid: 55318fd56525443aa6e9fc6b1279d851, type: 2}
+  - {fileID: 11400000, guid: f75fbdb369d242409ad5ecb02e3f19ed, type: 2}
+  - {fileID: 11400000, guid: 354ac94dc45e467cb152d0f77b6cc560, type: 2}
+  - {fileID: 11400000, guid: 8fd325e4e8634b1badaef9be13e9f4c3, type: 2}
+  - {fileID: 11400000, guid: f4d243d8020d4362a59e816ec53a5c25, type: 2}
+  - {fileID: 11400000, guid: 52d7ab9068f94a8cb033024f75dfbbad, type: 2}
+  - {fileID: 11400000, guid: 1b7a6b2f077140c9bb4741e038e95a1b, type: 2}

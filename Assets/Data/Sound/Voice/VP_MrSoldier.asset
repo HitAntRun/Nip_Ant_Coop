@@ -38,7 +38,7 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 3a80407bc7054d6e8527aadb0089fd08, type: 3}
   - {fileID: 8300000, guid: 59b84c930d774d1893d265114ef18dc9, type: 3}
   - {fileID: 8300000, guid: 7b5b83c62d94473393a32ef0ef2f7588, type: 3}
-  volume: 0.6
+  volume: 0.8
   basePitch: 1
   pitchJitter: 0.02
   everyNChars: 1

@@ -1,5 +1,6 @@
 using System;
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Audio;
 using UnityEngine.SceneManagement;
@@ -35,8 +36,15 @@ public class SoundManager : MonoBehaviour
     [SerializeField] private AudioClip typingClip;
     [SerializeField, Range(0f, 1f)] private float typingVolume = 0.3f;
     [SerializeField] private float typingPitchJitter = 0.08f;
-    [SerializeField] private float typingMinInterval = 0.055f;
-    
+    [SerializeField] private float typingMinInterval = 0.035f;
+
+    [Header("Character Voice")]
+    [Tooltip("캐릭터별 대사 보이스. 맞는 프로필이 없으면 위의 Typing Clip이 재생됨")]
+    [SerializeField] private VoiceProfile[] voiceProfiles;
+    private Dictionary<string, VoiceProfile> voiceBySpeaker;
+    private Dictionary<string, VoiceProfile> voiceByPortrait;
+    private readonly Dictionary<VoiceProfile, ShuffleBag<AudioClip>> voiceBags = new Dictionary<VoiceProfile, ShuffleBag<AudioClip>>();
+
     private AudioSource bgmSource;
     private AudioSource[] sfxSources;
     private AudioSource typingSource;
@@ -254,6 +262,57 @@ public class SoundManager : MonoBehaviour
     public void StopTyping()
     {
         if (typingSource != null) typingSource.Stop();
+    }
+
+    // ------------------------------------------------------------- 캐릭터 보이스
+
+    // 화자 키(char_emil 등)로 먼저 찾고, 없으면 초상화 이름으로 찾는다. 둘 다 없으면 null(기존 타자음).
+    public VoiceProfile GetVoice(string speakerKey, string portrait)
+    {
+        if (voiceBySpeaker == null) BuildVoiceMaps();
+
+        if (!string.IsNullOrEmpty(speakerKey) && voiceBySpeaker.TryGetValue(speakerKey.Trim(), out var v)) return v;
+        if (!string.IsNullOrEmpty(portrait) && voiceByPortrait.TryGetValue(portrait.Trim(), out v)) return v;
+        return null;
+    }
+
+    private void BuildVoiceMaps()
+    {
+        voiceBySpeaker = new Dictionary<string, VoiceProfile>();
+        voiceByPortrait = new Dictionary<string, VoiceProfile>();
+        if (voiceProfiles == null) return;
+
+        foreach (var p in voiceProfiles)
+        {
+            if (p == null) continue;
+            if (p.speakerKeys != null)
+                foreach (var k in p.speakerKeys)
+                    if (!string.IsNullOrEmpty(k)) voiceBySpeaker[k.Trim()] = p;
+            if (p.portraits != null)
+                foreach (var k in p.portraits)
+                    if (!string.IsNullOrEmpty(k)) voiceByPortrait[k.Trim()] = p;
+        }
+    }
+
+    // 프로필의 음절 중 하나를 랜덤으로(같은 음절 연속 없이) 재생. 프로필이 없으면 기존 타자음.
+    public void PlayVoice(VoiceProfile v)
+    {
+        if (v == null || v.syllables == null || v.syllables.Length == 0) { PlayTyping(); return; }
+        if (typingSource == null) return;
+        if (Time.unscaledTime - lastTypingTime < typingMinInterval) return;
+        lastTypingTime = Time.unscaledTime;
+
+        if (!voiceBags.TryGetValue(v, out var bag))
+        {
+            bag = new ShuffleBag<AudioClip>(v.syllables, true);
+            voiceBags[v] = bag;
+        }
+
+        var clip = bag.Next();
+        if (clip == null) return;
+
+        typingSource.pitch = v.basePitch + Random.Range(-v.pitchJitter, v.pitchJitter);
+        typingSource.PlayOneShot(clip, v.volume);
     }
     
     private IEnumerator FadeTo(float target, float dur)

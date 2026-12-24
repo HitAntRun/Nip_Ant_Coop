@@ -13495,6 +13495,9 @@ MonoBehaviour:
     type: 3}
   content: {fileID: 1297866201}
   scroll: {fileID: 1203818023}
+  progressText: {fileID: 0}
+  progressKey: ach_progress
+  progressFallback: '{0:D2} / {1:D2}'
 --- !u!1 &1281907414
 GameObject:
   m_ObjectHideFlags: 0

@@ -41,4 +41,4 @@ MonoBehaviour:
   volume: 0.6
   basePitch: 1
   pitchJitter: 0.02
-  everyNChars: 2
+  everyNChars: 1

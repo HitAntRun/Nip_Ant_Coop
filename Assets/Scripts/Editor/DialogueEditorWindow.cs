@@ -166,6 +166,7 @@ public class DialogueEditorWindow : EditorWindow
                 n.portraitBrightness = EditorGUILayout.Slider("초상화 밝기", n.portraitBrightness, 0f, 1f,
                                                               GUILayout.Width(innerW));
                 n.shake = EditorGUILayout.Toggle("화면 흔들기", n.shake, GUILayout.Width(innerW));
+                n.noVoice = EditorGUILayout.Toggle("보이스 없음", n.noVoice, GUILayout.Width(innerW));
 
                 EditorGUILayout.Space(2);
                 EditorGUILayout.LabelField("컷씬 연출", EditorStyles.boldLabel, GUILayout.Width(innerW));

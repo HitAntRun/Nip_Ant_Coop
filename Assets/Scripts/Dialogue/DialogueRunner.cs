@@ -122,6 +122,18 @@ public class DialogueRunner : MonoBehaviour
 
     static bool IsPunct(char c) => c is '.' or ',' or '!' or '?' or '…' or '·' or '"' or '\'' or '(' or ')' or '\n';
 
+    // (저벅저벅), (탕탕)처럼 괄호 안이 효과음·행동인 줄은 소리 없이 글자만 나온다.
+    // (갑자기 이건 왜 물어보시는 거지?)처럼 괄호 안이 문장부호로 끝나는 속마음은 효과음이 아니라 화자 목소리로 나온다.
+    static bool IsActionLine(string s)
+    {
+        if (string.IsNullOrEmpty(s)) return false;
+        s = s.Trim();
+        if (s.Length < 2 || s[0] != '(' || s[s.Length - 1] != ')') return false;
+
+        char last = s[s.Length - 2];   // 닫는 괄호 바로 앞 글자
+        return !(last is '.' or '?' or '!' or '…' or '~');
+    }
+
     private string currentMode = "dialogue";
     private Coroutine showCo;
     private bool transitioning;
@@ -198,7 +210,17 @@ public class DialogueRunner : MonoBehaviour
         var name = raw.Trim();
         return speakerKeys.TryGetValue(name, out var k) ? Loc.Get(Loc.UI, k, raw) : raw;
     }
-    
+
+    // 화자 이름(에밀, 선생 개미 …) → 화자 키(char_emil …). 키가 없는 이름(??)은 이름 그대로 돌려준다.
+    public static string GetSpeakerKey(string raw)
+    {
+        if (string.IsNullOrEmpty(raw)) return null;
+        if (speakerKeys == null || speakerKeys.Count == 0) BuildSpeakerKeys();
+
+        var name = raw.Trim();
+        return speakerKeys.TryGetValue(name, out var k) ? k : name;
+    }
+
     // -------------------- 재생 --------------------
     public void Play(string storyId, int startIndex = 0)
     {
@@ -680,7 +702,17 @@ public class DialogueRunner : MonoBehaviour
         isTyping = true;
         var t = Target;
         bool typingSfxOn = currentMode != "narration" && !string.IsNullOrEmpty(full)
-                                                      && t.gameObject.activeInHierarchy;
+                                                      && t.gameObject.activeInHierarchy
+                                                      && !IsActionLine(full)    // 효과음·행동 줄은 아예 무음
+                                                      && !(current != null && current.noVoice);   // '보이스 없음' 체크한 줄도 무음
+
+        // 이번 대사 화자의 목소리 (화자 키 → 초상화 순으로 찾음, 없으면 null = 기존 타자음)
+        VoiceProfile voice = null;
+        if (typingSfxOn && current != null && SoundManager.instance != null)
+            voice = SoundManager.instance.GetVoice(GetSpeakerKey(current.speaker), current.portrait);
+        int every  = voice != null ? Mathf.Max(1, voice.everyNChars) : Mathf.Max(1, typingSfxEvery);
+        int spoken = 0;   // 공백·문장부호를 뺀 '말하는 글자' 수
+
         t.maxVisibleCharacters = 0;
         t.text = full;
         t.ForceMeshUpdate();
@@ -689,16 +721,17 @@ public class DialogueRunner : MonoBehaviour
         {
             t.maxVisibleCharacters = i;
 
-            if (typingSfxOn && i > 0 && i % typingSfxEvery == 0)
+            if (typingSfxOn && i > 0)
             {
                 char c = t.textInfo.characterInfo[i - 1].character;
-                if (!char.IsWhiteSpace(c) && !IsPunct(c))
-                    SoundManager.instance?.PlayTyping();
+                if (!char.IsWhiteSpace(c) && !IsPunct(c) && spoken++ % every == 0)
+                    SoundManager.instance?.PlayVoice(voice);
             }
 
             yield return new WaitForSeconds(typeSpeed);
         }
-        SoundManager.instance?.StopTyping(); 
+        // 자연스럽게 끝났을 때는 멈추지 않는다 (마지막 음절이 뚝 끊기지 않게).
+        // 클릭으로 건너뛰거나 다음 대사로 넘어갈 때는 기존대로 StopTyping()이 불린다.
         isTyping = false;
 
         if (current.choices != null && current.choices.Count > 0) { ShowChoices(); yield break; }
