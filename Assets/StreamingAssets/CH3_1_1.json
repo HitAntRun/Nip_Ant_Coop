@@ -35,6 +35,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -66,6 +67,7 @@
       "choices": [],
       "actors": [],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -108,6 +110,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -150,6 +153,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -181,6 +185,7 @@
       "choices": [],
       "actors": [],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -233,6 +238,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -275,6 +281,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -327,6 +334,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -379,6 +387,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -410,6 +419,7 @@
       "choices": [],
       "actors": [],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -462,6 +472,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -514,6 +525,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -556,6 +568,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -608,6 +621,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -660,6 +674,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -691,6 +706,7 @@
       "choices": [],
       "actors": [],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -743,6 +759,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -795,6 +812,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -847,6 +865,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -899,6 +918,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -941,6 +961,7 @@
         }
       ],
       "shake": true,
+      "noVoice": true,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -983,6 +1004,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -1025,6 +1047,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -1056,6 +1079,7 @@
       "choices": [],
       "actors": [],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -1108,6 +1132,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -1160,6 +1185,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -1202,6 +1228,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -1254,6 +1281,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -1285,6 +1313,7 @@
       "choices": [],
       "actors": [],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -1316,6 +1345,7 @@
       "choices": [],
       "actors": [],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -1347,6 +1377,7 @@
       "choices": [],
       "actors": [],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -1389,6 +1420,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -1431,6 +1463,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -1462,6 +1495,7 @@
       "choices": [],
       "actors": [],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -1493,6 +1527,7 @@
       "choices": [],
       "actors": [],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -1524,6 +1559,7 @@
       "choices": [],
       "actors": [],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -1566,6 +1602,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -1608,6 +1645,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -1639,6 +1677,7 @@
       "choices": [],
       "actors": [],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -1681,6 +1720,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -1712,6 +1752,7 @@
       "choices": [],
       "actors": [],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -1754,8 +1795,9 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
-      "sfx": "",
+      "sfx": "footsteps",
       "keepSfx": false,
       "location": "",
       "day": 0,
@@ -1796,6 +1838,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -1827,6 +1870,7 @@
       "choices": [],
       "actors": [],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -1869,8 +1913,9 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
-      "sfx": "",
+      "sfx": "footsteps",
       "keepSfx": false,
       "location": "",
       "day": 0,
@@ -1921,6 +1966,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -1973,6 +2019,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -2025,6 +2072,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -2077,6 +2125,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -2129,6 +2178,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -2181,6 +2231,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -2233,6 +2284,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -2264,6 +2316,7 @@
       "choices": [],
       "actors": [],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -2316,6 +2369,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -2347,6 +2401,7 @@
       "choices": [],
       "actors": [],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -2378,6 +2433,7 @@
       "choices": [],
       "actors": [],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -2409,6 +2465,7 @@
       "choices": [],
       "actors": [],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -2461,6 +2518,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -2492,6 +2550,7 @@
       "choices": [],
       "actors": [],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -2544,6 +2603,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -2596,6 +2656,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -2648,6 +2709,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -2700,6 +2762,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -2752,6 +2815,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -2783,6 +2847,7 @@
       "choices": [],
       "actors": [],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -2835,6 +2900,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -2877,6 +2943,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -2908,6 +2975,7 @@
       "choices": [],
       "actors": [],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -2950,6 +3018,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -2992,6 +3061,7 @@
         }
       ],
       "shake": false,
+      "noVoice": false,
       "bgm": "BGM_Story_School",
       "sfx": "",
       "keepSfx": false,
@@ -3023,6 +3093,7 @@
       "choices": [],
       "actors": [],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
@@ -3054,6 +3125,7 @@
       "choices": [],
       "actors": [],
       "shake": false,
+      "noVoice": false,
       "bgm": "",
       "sfx": "",
       "keepSfx": false,
