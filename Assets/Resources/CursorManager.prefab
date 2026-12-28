@@ -49,3 +49,4 @@ MonoBehaviour:
   mode: 0
   hiddenScenes:
   - SC_Ingame
+  - SC_Intro

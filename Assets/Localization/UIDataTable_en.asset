@@ -1324,6 +1324,10 @@ MonoBehaviour:
     m_Localized: "I have a bad feeling about this..."
     m_Metadata:
       m_Items: []
+  - m_Id: 33399920248479750
+    m_Localized: "This is a work of fiction, unrelated to\nany real person, group, race, or event."
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
