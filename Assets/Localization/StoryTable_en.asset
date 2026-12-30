@@ -19,7 +19,7 @@ MonoBehaviour:
     m_Items: []
   m_TableData:
   - m_Id: 4407004487680
-    m_Localized: Deep in a lush forest, the Black Ant Village and the Termite Village
+    m_Localized: Deep in a lush forest, the Black Ant Village and the White Ant Village
       stood side by side.
     m_Metadata:
       m_Items: []
@@ -38,7 +38,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 4407033847811
-    m_Localized: The Termite Queen had savagely bitten two young black ants to death.
+    m_Localized: The White Ant Queen had savagely bitten two young black ants to death.
     m_Metadata:
       m_Items: []
   - m_Id: 4407033847812
@@ -47,7 +47,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 4407033847813
-    m_Localized: The Black Ant Village demanded an apology, but the Termite Village
+    m_Localized: The Black Ant Village demanded an apology, but the White Ant Village
       would not give one.
     m_Metadata:
       m_Items: []
@@ -64,12 +64,12 @@ MonoBehaviour:
   - m_Id: 676906218283008
     m_Localized: "Another peaceful day in the Black Ant Village! But the village
       carries a sad history. 162 years ago by the ant calendar, it went to war with
-      the Termite Village \u2014 once a close friend \u2014 and the two have been
-      under truce ever since. The termites, who started it all, still have not apologized
+      the White Ant Village \u2014 once a close friend \u2014 and the two have been
+      under truce ever since. The white ants, who started it all, still have not apologized
       to the black ants. Very bad ants indeed.\nAnd as if that weren't enough, it
-      seems those wicked ones are scheming again! Termites have been sneaking into
+      seems those wicked ones are scheming again! White ants have been sneaking into
       the Black Ant Village to disturb its order. For the peace of the Black Ant
-      Village, let's find and report every <b>termite</b>. Report enough of them
+      Village, let's find and report every <b>white ant</b>. Report enough of them
       and the school will even give you a special award!"
     m_Metadata:
       m_Items: []
@@ -93,11 +93,11 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 676906218283013
     m_Localized: If you don't learn history properly, you end up as stubborn as a
-      termite.
+      white ant.
     m_Metadata:
       m_Items: []
   - m_Id: 676906218283014
-    m_Localized: The reason the termites still haven't apologized to us is their
+    m_Localized: The reason the white ants still haven't apologized to us is their
       distorted history education.
     m_Metadata:
       m_Items: []
@@ -107,7 +107,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 676906218283016
-    m_Localized: Why do you suppose the Termite Village teaches such a distorted
+    m_Localized: Why do you suppose the White Ant Village teaches such a distorted
       history~?
     m_Metadata:
       m_Items: []
@@ -116,7 +116,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 676906218283018
-    m_Localized: It's because termites are abnormal mutants, unlike us black ants!!
+    m_Localized: It's because white ants are abnormal mutants, unlike us black ants!!
     m_Metadata:
       m_Items: []
   - m_Id: 676906218283019
@@ -155,7 +155,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 676906218283027
-    m_Localized: <b>Lately, termites have been sneaking into the Black Ant Village.</b>
+    m_Localized: <b>Lately, white ants have been sneaking into the Black Ant Village.</b>
     m_Metadata:
       m_Items: []
   - m_Id: 676906218283028
@@ -168,7 +168,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 676906218283030
-    m_Localized: They are spies sent by the Termite Village.
+    m_Localized: They are spies sent by the White Ant Village.
     m_Metadata:
       m_Items: []
   - m_Id: 676906218283031
@@ -190,12 +190,12 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 676906218283035
-    m_Localized: And over the past few days, reports keep coming in of termites spotted
+    m_Localized: And over the past few days, reports keep coming in of white ants spotted
       in tunnels all over the village.
     m_Metadata:
       m_Items: []
   - m_Id: 676906218283036
-    m_Localized: The termites are already working from deep inside the Black Ant
+    m_Localized: The white ants are already working from deep inside the Black Ant
       Village to undermine our order.
     m_Metadata:
       m_Items: []
@@ -209,7 +209,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 676906222477312
-    m_Localized: <b>If you spot a termite, do not approach it. Report it at once.</b>
+    m_Localized: <b>If you spot a white ant, do not approach it. Report it at once.</b>
     m_Metadata:
       m_Items: []
   - m_Id: 676906222477313
@@ -230,11 +230,11 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 676906222477317
-    m_Localized: Reporting termites, huh... Doesn't sound too hard.
+    m_Localized: Reporting white ants, huh... Doesn't sound too hard.
     m_Metadata:
       m_Items: []
   - m_Id: 676906222477318
-    m_Localized: I'll catch those bad termites and become the village's hero!
+    m_Localized: I'll catch those bad white ants and become the village's hero!
     m_Metadata:
       m_Items: []
   - m_Id: 676906222477319
@@ -243,7 +243,7 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 676906222477320
     m_Localized: Starting today, I'm going to go all over the village and look for
-      termites.
+      white ants.
     m_Metadata:
       m_Items: []
   - m_Id: 676906222477322
@@ -286,7 +286,7 @@ MonoBehaviour:
     m_Localized: Apparently, the pheromones given off by living ants and dead ants
       have different chemical properties. The lesson was hard, so I'd better listen
       closely in class and review whenever I can. By the way, my friend searched
-      for termites so hard that they got sick and couldn't come to school!
+      for white ants so hard that they got sick and couldn't come to school!
     m_Metadata:
       m_Items: []
   - m_Id: 4015424214654976
@@ -312,7 +312,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 4015424218849284
-    m_Localized: It seems they searched for termites so hard that they wore themselves
+    m_Localized: It seems they searched for white ants so hard that they wore themselves
       out~
     m_Metadata:
       m_Items: []
@@ -339,7 +339,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 4015424218849290
-    m_Localized: Every living ant gives this off, whether it's a black ant or a termite.
+    m_Localized: Every living ant gives this off, whether it's a black ant or a white ant.
     m_Metadata:
       m_Items: []
   - m_Id: 4015424218849291
@@ -486,7 +486,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 4015424223043584
-    m_Localized: But first, I need to look for termites even harder!
+    m_Localized: But first, I need to look for white ants even harder!
     m_Metadata:
       m_Items: []
   - m_Id: 4015424223043585
@@ -503,13 +503,13 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 4015424223043588
-    m_Localized: This time, I'll look for termites at the village food storehouse.
+    m_Localized: This time, I'll look for white ants at the village food storehouse.
     m_Metadata:
       m_Items: []
   - m_Id: 4015424223043589
     m_Localized: After school, I was going to visit my sick friend, but on the way
       I ran into another friend. And guess what, they made me a tempting offer. They
-      said they'd found a secret passage the termites use to sneak in! Now they want
+      said they'd found a secret passage the white ants use to sneak in! Now they want
       me to come along... Ahh, visiting my friend or the secret passage, where should
       I go?!
     m_Metadata:
@@ -569,7 +569,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 4015424223043603
-    m_Localized: ... I think I found the termites' secret passage.
+    m_Localized: ... I think I found the white ants' secret passage.
     m_Metadata:
       m_Items: []
   - m_Id: 4015424223043604
@@ -590,7 +590,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 4015424223043608
-    m_Localized: <b>Or we could invade the Termite Village instead.</b>
+    m_Localized: <b>Or we could invade the White Ant Village instead.</b>
     m_Metadata:
       m_Items: []
   - m_Id: 4015424223043609
@@ -744,7 +744,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 8703697491058698
-    m_Localized: They told me termite guerrillas ambushed him on patrol and he died.
+    m_Localized: They told me white ant guerrillas ambushed him on patrol and he died.
     m_Metadata:
       m_Items: []
   - m_Id: 8703697491058699
@@ -889,7 +889,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 8703697495253004
-    m_Localized: Not at all. Getting them to report 'termites' is nothing.
+    m_Localized: Not at all. Getting them to report 'white ants' is nothing.
     m_Metadata:
       m_Items: []
   - m_Id: 8703697495253005
@@ -902,12 +902,12 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 8703697495253007
-    m_Localized: "Why <b>\u300CMother\u300D</b>keeps protecting the Termite Queen
+    m_Localized: "Why <b>\u300CMother\u300D</b>keeps protecting the White Ant Queen
       even now..."
     m_Metadata:
       m_Items: []
   - m_Id: 8703697495253008
-    m_Localized: Well, our Queen and the Termite Queen have always been especially
+    m_Localized: Well, our Queen and the White Ant Queen have always been especially
       close.
     m_Metadata:
       m_Items: []
@@ -981,7 +981,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 8703697495253024
-    m_Localized: There were quite a few termites here too.
+    m_Localized: There were quite a few white ants here too.
     m_Metadata:
       m_Items: []
   - m_Id: 8703697495253025
@@ -1002,11 +1002,11 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 8703697499447298
-    m_Localized: Gasp! There's still a termite left!
+    m_Localized: Gasp! There's still a white ant left!
     m_Metadata:
       m_Items: []
   - m_Id: 8703697499447299
-    m_Localized: Guard! There's a termite left over here!
+    m_Localized: Guard! There's a white ant left over here!
     m_Metadata:
       m_Items: []
   - m_Id: 8703697499447300
@@ -1039,7 +1039,7 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 8703697499447307
     m_Localized: I followed my friend to the waste disposal site. I thought they'd
-      already found the termites' secret passage, but now they say we're going to
+      already found the white ants' secret passage, but now they say we're going to
       look for it together. Huh!
     m_Metadata:
       m_Items: []
@@ -1082,7 +1082,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 8703697499447317
-    m_Localized: Still, isn't this the perfect place for guys like the termites to
+    m_Localized: Still, isn't this the perfect place for guys like the white ants to
       hide?
     m_Metadata:
       m_Items: []
@@ -1105,11 +1105,11 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 8703697499447322
-    m_Localized: While I'm at it, I should check for any hidden termites too.
+    m_Localized: While I'm at it, I should check for any hidden white ants too.
     m_Metadata:
       m_Items: []
   - m_Id: 8703697499447323
-    m_Localized: I put up with the awful smell, reported every termite I spotted,
+    m_Localized: I put up with the awful smell, reported every white ant I spotted,
       and searched for the secret passage, but came up with nothing much. Even more
       ridiculous, my friend went home before me, even though they were the one who
       dragged me there! Next time I see them at school, I want to give them a good
@@ -1117,7 +1117,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 8703697503641600
-    m_Localized: There were quite a few termites here too, but...
+    m_Localized: There were quite a few white ants here too, but...
     m_Metadata:
       m_Items: []
   - m_Id: 8703697503641601
@@ -1280,16 +1280,16 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 8703697507835917
-    m_Localized: I'll go search for more passages the termites might use.
+    m_Localized: I'll go search for more passages the white ants might use.
     m_Metadata:
       m_Items: []
   - m_Id: 14880629920358400
-    m_Localized: "Even more of my friends came down sick from searching for termites.
+    m_Localized: "Even more of my friends came down sick from searching for white ants.
       Too bad I can't give my friend that bonk on the head. \nAnyway, the teacher
       found out that I visited my sick friend and went to the waste disposal site.
-      The teacher urged me to be careful around termites, since I could get hurt
+      The teacher urged me to be careful around white ants, since I could get hurt
       just like my other friends. \nBut...... that only makes me want to expose the
-      termites for sure!"
+      white ants for sure!"
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552704
@@ -1301,7 +1301,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552706
-    m_Localized: But I couldn't find a passage the termites might use, or the place
+    m_Localized: But I couldn't find a passage the white ants might use, or the place
       called 'the Underground'...
     m_Metadata:
       m_Items: []
@@ -1315,7 +1315,7 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 14880629924552709
     m_Localized: It seems everyone has been working a little too hard at catching
-      termites.
+      white ants.
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552710
@@ -1323,7 +1323,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552711
-    m_Localized: (Looks like I'm not the only one who's been out hunting for termites.)
+    m_Localized: (Looks like I'm not the only one who's been out hunting for white ants.)
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552712
@@ -1418,7 +1418,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552734
-    m_Localized: And as I've stressed before, even when you report a termite, you
+    m_Localized: And as I've stressed before, even when you report a white ant, you
       must never go near those things.
     m_Metadata:
       m_Items: []
@@ -1435,7 +1435,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552738
-    m_Localized: Your father was hurt because of the termites too, in a way, Emil,
+    m_Localized: Your father was hurt because of the white ants too, in a way, Emil,
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552739
@@ -1467,21 +1467,21 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552746
-    m_Localized: ...I still want to find every last termite.
+    m_Localized: ...I still want to find every last white ant.
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552747
-    m_Localized: I just can't forgive those termites for hurting Dad and my friends.
+    m_Localized: I just can't forgive those white ants for hurting Dad and my friends.
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552748
-    m_Localized: ...... Yeah, it has to be the termites..! All of this must be happening
+    m_Localized: ...... Yeah, it has to be the white ants..! All of this must be happening
       because of them.
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552749
     m_Localized: ...Maybe the place called 'the Underground' is where they treat
-      the ones who got hurt by the termites?
+      the ones who got hurt by the white ants?
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552750
@@ -1499,7 +1499,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552753
-    m_Localized: so this time I'll look for termites and the secret passage somewhere
+    m_Localized: so this time I'll look for white ants and the secret passage somewhere
       more out of the way.
     m_Metadata:
       m_Items: []
@@ -1512,7 +1512,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552756
-    m_Localized: That awful stench coming off those termites... it felt different
+    m_Localized: That awful stench coming off those white ants... it felt different
       from plain garbage smell.
     m_Metadata:
       m_Items: []
@@ -1522,7 +1522,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552758
-    m_Localized: Maybe that's where the termites are sneaking in.
+    m_Localized: Maybe that's where the white ants are sneaking in.
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552759
@@ -1530,12 +1530,12 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552760
-    m_Localized: Just as I thought, that rotten stench coming off the termites really
+    m_Localized: Just as I thought, that rotten stench coming off the white ants really
       was the smell of corpses!
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552761
-    m_Localized: Could the termites' secret passage really be hidden somewhere around
+    m_Localized: Could the white ants' secret passage really be hidden somewhere around
       here?
     m_Metadata:
       m_Items: []
@@ -1544,7 +1544,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552763
-    m_Localized: ...And if things go wrong and the termites attack me too,
+    m_Localized: ...And if things go wrong and the white ants attack me too,
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552764
@@ -1556,13 +1556,13 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552766
-    m_Localized: "Even more of my friends came down sick from searching for termites.
+    m_Localized: "Even more of my friends came down sick from searching for white ants.
       Looks like the friend who dragged me to the waste disposal site came down sick
       too. Too bad, now I won't get to give them that bonk on the head. \nAnyway,
       that awful smell at the waste disposal site felt a little different from the
-      smell coming off the termites. It was more like...... the smell of a corpse,
+      smell coming off the white ants. It was more like...... the smell of a corpse,
       the one I once smelled from Dad's coffin. \nIt's a little scary, but today
-      I'm going to the corpse disposal site to look for the termites' secret passage."
+      I'm going to the corpse disposal site to look for the white ants' secret passage."
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552767
@@ -1575,7 +1575,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552769
-    m_Localized: I couldn't find a single passage entrance the termites might use...
+    m_Localized: I couldn't find a single passage entrance the white ants might use...
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552770
@@ -1588,7 +1588,7 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 14880629924552772
     m_Localized: It seems everyone has been working a little too hard at catching
-      termites.
+      white ants.
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552773
@@ -1596,7 +1596,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552774
-    m_Localized: (Looks like I'm not the only one who's been out hunting for termites.)
+    m_Localized: (Looks like I'm not the only one who's been out hunting for white ants.)
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552775
@@ -1605,7 +1605,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552776
-    m_Localized: I can't believe everyone was this serious about reporting termites...
+    m_Localized: I can't believe everyone was this serious about reporting white ants...
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552777
@@ -1617,7 +1617,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552779
-    m_Localized: Where might the termites be coming out from...
+    m_Localized: Where might the white ants be coming out from...
     m_Metadata:
       m_Items: []
   - m_Id: 14880629924552780
@@ -1719,7 +1719,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 14880629928747019
-    m_Localized: and was killed when termite guerrillas suddenly sprang out from
+    m_Localized: and was killed when white ant guerrillas suddenly sprang out from
       behind the grass and ambushed him.
     m_Metadata:
       m_Items: []
@@ -1729,7 +1729,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 14880629928747021
-    m_Localized: the termites pounced on him.
+    m_Localized: the white ants pounced on him.
     m_Metadata:
       m_Items: []
   - m_Id: 14880629928747022
@@ -1768,7 +1768,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 14880629928747030
-    m_Localized: Maybe that's where the termites are sneaking in.
+    m_Localized: Maybe that's where the white ants are sneaking in.
     m_Metadata:
       m_Items: []
   - m_Id: 14880629928747031
@@ -1776,22 +1776,22 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 14880629928747032
-    m_Localized: Some of those termites' faces looked kind of familiar... I'm just
+    m_Localized: Some of those white ants' faces looked kind of familiar... I'm just
       imagining it, right?
     m_Metadata:
       m_Items: []
   - m_Id: 14880629928747033
-    m_Localized: I have been hunting termites nonstop lately... I feel like I see
+    m_Localized: I have been hunting white ants nonstop lately... I feel like I see
       them more often than my friends.
     m_Metadata:
       m_Items: []
   - m_Id: 14880629928747034
-    m_Localized: Anyway, just as I thought, that rotten stench coming off the termites
+    m_Localized: Anyway, just as I thought, that rotten stench coming off the white ants
       really was the smell of corpses!
     m_Metadata:
       m_Items: []
   - m_Id: 14880629928747035
-    m_Localized: Could the termites' secret passage really be hidden somewhere around
+    m_Localized: Could the white ants' secret passage really be hidden somewhere around
       here?
     m_Metadata:
       m_Items: []
@@ -1800,7 +1800,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 14880629928747037
-    m_Localized: ...And if things go wrong and the termites attack me too,
+    m_Localized: ...And if things go wrong and the white ants attack me too,
     m_Metadata:
       m_Items: []
   - m_Id: 14880629928747038
@@ -1813,7 +1813,7 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 19314104819769344
     m_Localized: "I spent days wandering all over the village, but I still couldn't
-      find the outside passage the termites use, or the place called 'the Underground.'
+      find the outside passage the white ants use, or the place called 'the Underground.'
       \nMy friends still don't seem to have recovered. Not a single one has come
       back to school."
     m_Metadata:
@@ -1823,7 +1823,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 19314104823963649
-    m_Localized: and I still haven't found a secret passage the termites could be
+    m_Localized: and I still haven't found a secret passage the white ants could be
       using.
     m_Metadata:
       m_Items: []
@@ -1868,7 +1868,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 19314104823963660
-    m_Localized: For your hard work finding and reporting termites,
+    m_Localized: For your hard work finding and reporting white ants,
     m_Metadata:
       m_Items: []
   - m_Id: 19314104823963661
@@ -1892,7 +1892,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 19314104828157952
-    m_Localized: But... I didn't search for termites so hard that I got sick, like
+    m_Localized: But... I didn't search for white ants so hard that I got sick, like
       my other friends did,
     m_Metadata:
       m_Items: []
@@ -1901,7 +1901,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 19314104828157954
-    m_Localized: I was also looking for a secret passage the termites might be using,
+    m_Localized: I was also looking for a secret passage the white ants might be using,
     m_Metadata:
       m_Items: []
   - m_Id: 19314104828157955
@@ -2197,7 +2197,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 19314104828158025
-    m_Localized: There are so many termites gathered here!!
+    m_Localized: There are so many white ants gathered here!!
     m_Metadata:
       m_Items: []
   - m_Id: 19314104828158026
@@ -2324,7 +2324,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352265
-    m_Localized: The note you received, Emil, was written by termite spies.
+    m_Localized: The note you received, Emil, was written by white ant spies.
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352266
@@ -2370,7 +2370,7 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 19314104832352276
     m_Localized: "I spent days wandering all over the village, but I still couldn't
-      find the outside passage the termites use. \nMy friends still don't seem to
+      find the outside passage the white ants use. \nMy friends still don't seem to
       have recovered. Not a single one has come back to school."
     m_Metadata:
       m_Items: []
@@ -2379,7 +2379,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352278
-    m_Localized: and I still haven't found a secret passage the termites could be
+    m_Localized: and I still haven't found a secret passage the white ants could be
       using.
     m_Metadata:
       m_Items: []
@@ -2438,7 +2438,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352292
-    m_Localized: You said you'd give an award for reporting lots of termites, right?
+    m_Localized: You said you'd give an award for reporting lots of white ants, right?
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352293
@@ -2601,7 +2601,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352332
-    m_Localized: <b>Now, shoot every termite you see in front of you.</b>
+    m_Localized: <b>Now, shoot every white ant you see in front of you.</b>
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352333
@@ -2661,7 +2661,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352347
-    m_Localized: "Are the ants here black ants? Or termites?"
+    m_Localized: "Are the ants here black ants? Or white ants?"
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352348
@@ -2669,7 +2669,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352349
-    m_Localized: "But to the other ants, we might look like termites."
+    m_Localized: "But to the other ants, we might look like white ants."
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352350
@@ -2717,11 +2717,11 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352361
-    m_Localized: "The Termite Queen, still carrying around what she should have shed long ago, is hardly normal either."
+    m_Localized: "The White Ant Queen, still carrying around what she should have shed long ago, is hardly normal either."
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352362
-    m_Localized: "But that's the termites' own business. It's not our place to guess, is it?"
+    m_Localized: "But that's the white ants' own business. It's not our place to guess, is it?"
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352363
@@ -2761,7 +2761,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352372
-    m_Localized: "Everyone... please don't hate the Termite Queen too much."
+    m_Localized: "Everyone... please don't hate the White Ant Queen too much."
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352373
@@ -2781,7 +2781,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352377
-    m_Localized: "The Termite Queen simply grew disillusioned with that life."
+    m_Localized: "The White Ant Queen simply grew disillusioned with that life."
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352378
@@ -2789,7 +2789,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352379
-    m_Localized: "but the Termite Queen wanted to pass her colony to the next queen and fly freely across the world."
+    m_Localized: "but the White Ant Queen wanted to pass her colony to the next queen and fly freely across the world."
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352380
@@ -2901,7 +2901,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352407
-    m_Localized: "All pale and washed-out, like termite zombies. Twice as disgusting."
+    m_Localized: "All pale and washed-out, like white ant zombies. Twice as disgusting."
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352408
@@ -2941,7 +2941,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352417
-    m_Localized: "\"A few days ago, we reported the discovery of a den where termite spies had gathered in droves.\""
+    m_Localized: "\"A few days ago, we reported the discovery of a den where white ant spies had gathered in droves.\""
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352418
@@ -2977,7 +2977,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352426
-    m_Localized: "Someone that young, with that much hostility toward termites,"
+    m_Localized: "Someone that young, with that much hostility toward white ants,"
     m_Metadata:
       m_Items: []
   - m_Id: 19314104832352427

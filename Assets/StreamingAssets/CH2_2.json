@@ -127,7 +127,7 @@
     {
       "id": "n_d985f157",
       "locKey": "CH2_2_5",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "야~~ 에밀~~!",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -205,7 +205,7 @@
     {
       "id": "n_7b07f456",
       "locKey": "CH2_2_7",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "왜 그렇게 놀라? 죄라도 지었냐?",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -244,7 +244,7 @@
     {
       "id": "n_c0656c27",
       "locKey": "CH2_2_8",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "그나저나, 마침 잘 만났다. 너, 나랑 어디 좀 같이 가자.",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -314,7 +314,7 @@
     {
       "id": "n_939dad79",
       "locKey": "CH2_2_10",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "후후, 듣고 놀라지나 말라고.",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -353,7 +353,7 @@
     {
       "id": "n_5c1167cf",
       "locKey": "CH2_2_11",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "(두리번 두리번)",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -384,7 +384,7 @@
     {
       "id": "n_61b7c325",
       "locKey": "CH2_2_12",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "가까이 와 봐.",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -454,7 +454,7 @@
     {
       "id": "n_879452d3",
       "locKey": "CH2_2_14",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "... 내가 말이지, 흰개미들의 비밀 통로를 발견한 것 같아.",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -563,7 +563,7 @@
     {
       "id": "n_86f9556b",
       "locKey": "CH2_2_17",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "쉬이이잇!! 아직 확실한 건 아니야.",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -641,7 +641,7 @@
     {
       "id": "n_2e15d568",
       "locKey": "CH2_2_19",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "<b>반대로 우리가 흰개미마을로 쳐들어갈 수도 있겠지.</b>",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -719,7 +719,7 @@
     {
       "id": "n_1e889fff",
       "locKey": "CH2_2_21",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "그건 나중에 생각하고. 어쩄든, 지금 그 비밀 통로를 찾으러 갈 건데...",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -758,7 +758,7 @@
     {
       "id": "n_a8478eee",
       "locKey": "CH2_2_22",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "시간 되면 너도 같이 비밀 통로 찾으러 가지 않을래?",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -791,7 +791,7 @@
     {
       "id": "n_aa58ffca",
       "locKey": "CH2_2_23",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "하여간 에밀, 넌 너무 착해서 탈이야.",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -830,7 +830,7 @@
     {
       "id": "n_e9d9f627",
       "locKey": "CH2_2_24",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "그럼 오늘 내가 둘러보고 내일 학교에서 알려줄게.",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -891,7 +891,7 @@
     {
       "id": "n_c8dfd523",
       "locKey": "CH2_2_26",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "아아, 맞다. 깜빡했네. 그럼 사흘 뒤에 알려줄게!",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -969,7 +969,7 @@
     {
       "id": "n_1abc8975",
       "locKey": "CH2_2_28",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "역시! 너랑 같이 가면 금방 찾을 수 있을 거야!",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -1047,7 +1047,7 @@
     {
       "id": "n_d8781c3e",
       "locKey": "CH2_2_30",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "발견한 것 '같다'라고 했지, 발견했다고는 안 했잖아?",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -1125,7 +1125,7 @@
     {
       "id": "n_668ea36d",
       "locKey": "CH2_2_32",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "한 입으로 두 말 하기 없기~~ 얼른 따라오라고!",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,

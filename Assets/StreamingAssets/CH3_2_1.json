@@ -51,7 +51,7 @@
     {
       "id": "n_f6200624",
       "locKey": "CH3_2_1_2",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "너 쓰레기처리장 처음 와 봐?",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -129,7 +129,7 @@
     {
       "id": "n_6f0dc962",
       "locKey": "CH3_2_1_4",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "우리 아빠가 예전에 여기서 일하셨거든. 아빠 퇴근 시간 맞춰서 몇 번 놀러온 적 있어.",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -207,7 +207,7 @@
     {
       "id": "n_ce33e62e",
       "locKey": "CH3_2_1_6",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "자, 그럼 이제 비밀 통로를 찾아볼까?",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -246,7 +246,7 @@
     {
       "id": "n_898d7954",
       "locKey": "CH3_2_1_7",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "난 이쪽을 살펴볼 테니까, 에밀 넌 저쪽을 봐줘.",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -338,7 +338,7 @@
     {
       "id": "n_ca5313cb",
       "locKey": "CH3_2_1_10",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "그래도 흰개미 같은 놈들이 숨기에는 최적의 장소 아니냐?",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -377,7 +377,7 @@
     {
       "id": "n_9b4dcd7f",
       "locKey": "CH3_2_1_11",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "그리고 너도 맡았을지 모르겠지만, 그 녀석들한테서 지독한 냄새가 나잖아.",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -399,7 +399,7 @@
     {
       "id": "n_cd101f51",
       "locKey": "CH3_2_1_12",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "그거, 딱 이런 데 숨어 있다가 몸에 밴 걸 거야.",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -460,7 +460,7 @@
     {
       "id": "n_e0bc8323",
       "locKey": "CH3_2_1_14",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "당연하지. 이 앞에서 다시 만나자고.",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,

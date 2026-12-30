@@ -107,15 +107,15 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 2139869861109761
-    m_Localized: Find a termite and report it!
+    m_Localized: Find a white ant and report it!
     m_Metadata:
       m_Items: []
   - m_Id: 2139869861109762
-    m_Localized: Let's go find a termite, shall we?
+    m_Localized: Let's go find a white ant, shall we?
     m_Metadata:
       m_Items: []
   - m_Id: 2139869861109763
-    m_Localized: There was a termite right in front! Left-click to report it!
+    m_Localized: There was a white ant right in front! Left-click to report it!
     m_Metadata:
       m_Items: []
   - m_Id: 2139869861109764
@@ -124,7 +124,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 2139869861109765
-    m_Localized: A termite was hiding there! Report it the same way!
+    m_Localized: A white ant was hiding there! Report it the same way!
     m_Metadata:
       m_Items: []
   - m_Id: 2139869861109766
@@ -173,7 +173,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 2139869861109777
-    m_Localized: We have to hurry and catch the termite before it gets away!
+    m_Localized: We have to hurry and catch the white ant before it gets away!
     m_Metadata:
       m_Items: []
   - m_Id: 2139869861109778
@@ -209,15 +209,15 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 2139869861109786
-    m_Localized: We termites are...!
+    m_Localized: We white ants are...!
     m_Metadata:
       m_Items: []
   - m_Id: 2139869861109787
-    m_Localized: A termite, hiding somewhere in the village?
+    m_Localized: A white ant, hiding somewhere in the village?
     m_Metadata:
       m_Items: []
   - m_Id: 2139869861109788
-    m_Localized: Termites are savage and vicious.
+    m_Localized: White ants are savage and vicious.
     m_Metadata:
       m_Items: []
   - m_Id: 2139869861109789
@@ -233,24 +233,24 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 2143471572869120
-    m_Localized: "TMI: Long ago, termites and ants are said to have gotten along
+    m_Localized: "TMI: Long ago, white ants and ants are said to have gotten along
       just fine\u2026"
     m_Metadata:
       m_Items: []
   - m_Id: 2143539789029376
-    m_Localized: 'Tips: Spotted a termite? Report it right away!'
+    m_Localized: 'Tips: Spotted a white ant? Report it right away!'
     m_Metadata:
       m_Items: []
   - m_Id: 2143600497385472
-    m_Localized: 'Tips: Sometimes a very tiny termite shows up. Try zooming in!'
+    m_Localized: 'Tips: Sometimes a very tiny white ant shows up. Try zooming in!'
     m_Metadata:
       m_Items: []
   - m_Id: 2143639126925312
-    m_Localized: "TMI: Maybe\u2026 there's a termite somewhere near you right now..?"
+    m_Localized: "TMI: Maybe\u2026 there's a white ant somewhere near you right now..?"
     m_Metadata:
       m_Items: []
   - m_Id: 2143718751592448
-    m_Localized: 'Tips: Click certain objects and they''ll move! Termites have been
+    m_Localized: 'Tips: Click certain objects and they''ll move! White ants have been
       hiding lately...'
     m_Metadata:
       m_Items: []
@@ -263,11 +263,11 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 2145212414550016
-    m_Localized: Student Ant1
+    m_Localized: Evo
     m_Metadata:
       m_Items: []
   - m_Id: 2145257989857280
-    m_Localized: Student Ant2
+    m_Localized: Hans
     m_Metadata:
       m_Items: []
   - m_Id: 10160429249585152
@@ -295,7 +295,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 11705510293135360
-    m_Localized: A termite might be hiding inside something this time! Try clicking
+    m_Localized: A white ant might be hiding inside something this time! Try clicking
       anything suspicious!
     m_Metadata:
       m_Items: []
@@ -320,7 +320,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 16052106875101184
-    m_Localized: Find {0} hidden termites!
+    m_Localized: Find {0} hidden white ants!
     m_Metadata:
       m_Items: []
   - m_Id: 16052220540739584
@@ -400,7 +400,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 2139869861109797
-    m_Localized: These termites are making me so anxious!
+    m_Localized: These white ants are making me so anxious!
     m_Metadata:
       m_Items: []
   - m_Id: 2139869861109798
@@ -480,7 +480,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 2139869861109817
-    m_Localized: Dad died because of the termites
+    m_Localized: Dad died because of the white ants
     m_Metadata:
       m_Items: []
   - m_Id: 2139869861109818
@@ -492,7 +492,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 2139869861109820
-    m_Localized: Termites and dead black ants are hard to tell apart
+    m_Localized: White ants and dead black ants are hard to tell apart
     m_Metadata:
       m_Items: []
   - m_Id: 2139869861109821
@@ -576,11 +576,11 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 2139869861109841
-    m_Localized: There are too many termites. I can't report them all...
+    m_Localized: There are too many white ants. I can't report them all...
     m_Metadata:
       m_Items: []
   - m_Id: 2139869861109842
-    m_Localized: The termites... they were all looking at me.
+    m_Localized: The white ants... they were all looking at me.
     m_Metadata:
       m_Items: []
   - m_Id: 2139869861109843
@@ -592,7 +592,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 19584347160961025
-    m_Localized: Where could the termites be?
+    m_Localized: Where could the white ants be?
     m_Metadata:
       m_Items: []
   - m_Id: 19584347160961026
@@ -1001,7 +1001,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 22517269341921317
-    m_Localized: The termite moved somewhere else!
+    m_Localized: The white ant moved somewhere else!
     m_Metadata:
       m_Items: []
   - m_Id: 22517269341921318
@@ -1041,7 +1041,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 22517269341921327
-    m_Localized: "Termites hiding in our village too\u2026?"
+    m_Localized: "White ants hiding in our village too\u2026?"
     m_Metadata:
       m_Items: []
   - m_Id: 22517269341921328
@@ -1061,7 +1061,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 22517269341921332
-    m_Localized: "The termites here feel extra quick\u2026"
+    m_Localized: "The white ants here feel extra quick\u2026"
     m_Metadata:
       m_Items: []
   - m_Id: 22517269341921333
@@ -1073,7 +1073,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 22517269341921335
-    m_Localized: There are way too many termites!
+    m_Localized: There are way too many white ants!
     m_Metadata:
       m_Items: []
   - m_Id: 22517269341921336
@@ -1105,7 +1105,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 31529309825916931
-    m_Localized: "Report your first termite"
+    m_Localized: "Report your first white ant"
     m_Metadata:
       m_Items: []
   - m_Id: 31529309825916932
@@ -1141,7 +1141,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 31529309825916940
-    m_Localized: "Find every termite in a stage without a single mistake"
+    m_Localized: "Find every white ant in a stage without a single mistake"
     m_Metadata:
       m_Items: []
   - m_Id: 31529309825916941
@@ -1201,7 +1201,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 31529309825916955
-    m_Localized: "From Chapter 3 on, find every termite with over half the time left"
+    m_Localized: "From Chapter 3 on, find every white ant with over half the time left"
     m_Metadata:
       m_Items: []
   - m_Id: 31529309825916956
@@ -1225,7 +1225,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 31529309825916961
-    m_Localized: "Find every termite with 15 seconds or less left"
+    m_Localized: "Find every white ant with 15 seconds or less left"
     m_Metadata:
       m_Items: []
   - m_Id: 31529309825916962
@@ -1237,7 +1237,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 31529309825916964
-    m_Localized: "Let time run out without reporting a single termite"
+    m_Localized: "Let time run out without reporting a single white ant"
     m_Metadata:
       m_Items: []
   - m_Id: 31529309825916965
@@ -1261,7 +1261,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 31529309825916970
-    m_Localized: "Hit 10 or more termites in Chapter 5"
+    m_Localized: "Hit 10 or more white ants in Chapter 5"
     m_Metadata:
       m_Items: []
   - m_Id: 31529309825916971
@@ -1273,7 +1273,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 31529309825916973
-    m_Localized: "Re-find a relocated termite within 10 seconds"
+    m_Localized: "Re-find a relocated white ant within 10 seconds"
     m_Metadata:
       m_Items: []
   - m_Id: 31529309825916974

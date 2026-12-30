@@ -14,7 +14,7 @@
     {
       "id": "n_c035a044",
       "locKey": "CH1_1_1",
-      "speaker": "학생 개미1",
+      "speaker": "에보",
       "text": "선생님, 그런데 전쟁은 둘이 막 싸우는 거잖아요.",
       "portrait": "Student1-portrait",
       "portraitBrightness": 1.0,
@@ -66,7 +66,7 @@
     {
       "id": "n_449fd604",
       "locKey": "CH1_1_2",
-      "speaker": "학생 개미1",
+      "speaker": "에보",
       "text": "그러면 먼저 잘못한 쪽이 사과하면 화해할 수 있는 거 아닌가요?",
       "portrait": "Student1-portrait",
       "portraitBrightness": 1.0,
@@ -315,7 +315,7 @@
     {
       "id": "n_f65e763b",
       "locKey": "CH1_1_9",
-      "speaker": "학생 개미1",
+      "speaker": "에보",
       "text": "저요! 저 알아요!",
       "portrait": "Student1-portrait",
       "portraitBrightness": 1.0,
@@ -367,7 +367,7 @@
     {
       "id": "n_dbce2f9e",
       "locKey": "CH1_1_10",
-      "speaker": "학생 개미1",
+      "speaker": "에보",
       "text": "그건 바로 흰개미들이 우리 검은개미와 달리 비정상적인 돌연변이이기 때문입니다!!",
       "portrait": "Student1-portrait",
       "portraitBrightness": 1.0,
@@ -554,7 +554,7 @@
     {
       "id": "n_f8acc9c1",
       "locKey": "CH1_1_15",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "네? 선생님, 그게 무슨 말씀이세요??",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -761,7 +761,7 @@
     {
       "id": "n_f0a1a2d4",
       "locKey": "CH1_1_20",
-      "speaker": "학생 개미1",
+      "speaker": "에보",
       "text": "네?? 아니, 어떻게 그런 일이!!",
       "portrait": "Student1-portrait",
       "portraitBrightness": 1.0,
@@ -813,7 +813,7 @@
     {
       "id": "n_a1154c28",
       "locKey": "CH1_1_21",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "몰래 침입해서 뭘 하려는 거죠?? 설마 우리를 몰래 죽이려는 건가요?!",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -979,7 +979,7 @@
     {
       "id": "n_74a5912f",
       "locKey": "CH1_1_25",
-      "speaker": "학생 개미1",
+      "speaker": "에보",
       "text": "그런 잔인한...!",
       "portrait": "Student1-portrait",
       "portraitBrightness": 1.0,
@@ -1031,7 +1031,7 @@
     {
       "id": "n_97f0bda3",
       "locKey": "CH1_1_26",
-      "speaker": "학생 개미2",
+      "speaker": "한스",
       "text": "이...! 나쁜 놈들!",
       "portrait": "Student2-portrait",
       "portraitBrightness": 1.0,
@@ -1166,7 +1166,7 @@
     {
       "id": "n_a856c4c2",
       "locKey": "CH1_1_29",
-      "speaker": "학생 개미1",
+      "speaker": "에보",
       "text": "그럼 어떡해요? 빨리 그 녀석들을 잡아야 하잖아요!",
       "portrait": "Student1-portrait",
       "portraitBrightness": 1.0,

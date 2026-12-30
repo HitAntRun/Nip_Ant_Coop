@@ -58,9 +58,9 @@ public class EndingCredits : MonoBehaviour
     {
         new CastEntry("char_emil",      "에밀",          "Emil"),
         new CastEntry("char_teacher",   "선생 개미",      "Teacher Ant"),
-        new CastEntry("char_student1",  "학생 개미1",     "Student Ant1"),
-        new CastEntry("char_student2",  "학생 개미2",     "Student Ant2"),
-        new CastEntry("",               "흰개미",        "Termite"),
+        new CastEntry("char_student1",  "에보",     "Evo"),
+        new CastEntry("char_student2",  "한스",     "Hans"),
+        new CastEntry("",               "흰개미",        "White Ant"),
         new CastEntry("char_soldier",   "병정 개미",      "Soldier Ant"),
         new CastEntry("char_official1", "간부 개미1",     "Official Ant1"),
         new CastEntry("char_official2", "간부 개미2",     "Official Ant2"),
@@ -321,7 +321,7 @@ public class EndingCredits : MonoBehaviour
         // 플레이 기록
         string[] labelTexts =
         {
-            L("신고한 흰개미 수", "Termites Reported"),
+            L("신고한 흰개미 수", "White Ants Reported"),
             L("잘못 신고한 횟수", "False Reports"),
             L("신고 정확도", "Report Accuracy"),
             L("칭호", "Title"),
