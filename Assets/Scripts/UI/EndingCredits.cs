@@ -162,7 +162,7 @@ public class EndingCredits : MonoBehaviour
         yield return new WaitForSeconds(0.6f);
 
         // 6. 클리어: 세이브 초기화 → 메인에는 새 게임만 남음
-        SaveManager.DeleteSave();
+        SaveManager.StartNewGame("Prologue");
         SceneRouter.LoadDirect(mainSceneName);
     }
 
